@@ -1,0 +1,86 @@
+{
+  "task_id": "task-20261222-001",
+  "task_type": "ingest",
+  "created_at": "2026-12-22T09:42:54+08:00",
+  "updated_at": "2026-12-22T09:44:10+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14844《WordPress 性能优化：从请求处理到内容交付》",
+  "input": {
+    "post_id": "14844",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress 性能优化：从请求处理到内容交付",
+    "url": "/technology/homedatacenter14844/",
+    "source_version": "v1",
+    "summary_title_matched": true
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261222-001/backups/index.md.bak",
+      "sha256": "07814cdf828c646e1d4a079596c7c5687c907409684c1aa10aa8629c3807abc1"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261222-001/backups/knowledge-map.md.bak",
+      "sha256": "2a988ba9b9e32bd301f698638e4de542aeea8f89c2e236843ae8cc392e5d80e7"
+    }
+  ],
+  "planned_changes": [
+    "knowledge/pages/wordpress-request-processing-and-performance.md",
+    "knowledge/pages/wordpress-performance-optimization.md",
+    "knowledge/index.md",
+    "knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 动态页面请求的处理链路及各环节性能开销来源",
+      "内部优化与外部优化的划分及组合原则",
+      "OPcache、Redis 对象缓存、页面缓存和插件治理的复用层次、收益条件与边界",
+      "静态资源外置、CDN、源站位置和多活部署对内容交付的作用及成本",
+      "在动态生成、缓存复用和静态交付之间依据瓶颈与内容特点取舍"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md",
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "请求处理机制与优化方案分别成页：前者作为可复用的机制认识，后者承载具体手段、条件与取舍；两页双向关联。",
+    "internal_relations": [
+      "wordpress-request-processing-and-performance.md -> wordpress-performance-optimization.md",
+      "wordpress-performance-optimization.md -> wordpress-request-processing-and-performance.md"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Wiki 首次形成正式知识页面，需要呈现实际初始知识方向、请求处理到内容交付的知识脉络，以及原文明确留下的数据库优化缺口。",
+    "exploration_directions": [
+      "数据库层面的 WordPress 性能诊断与优化"
+    ],
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "duplicate_pages": false,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "original_inputs_modified": false,
+      "workflow_and_template_modified": false
+    },
+    "limitations": [
+      "输入 URL 为站内相对路径，页面按原值记录，未推定站点域名或完整外部 URL。",
+      "原文提及的其他文章、产品功能与作者实践未作为独立来源摄入，未进行外部核实。",
+      "数据库优化仅作为原文明确留下的探索线索，未形成正式知识结论。",
+      "工作目录不是 Git 仓库；修改前版本保存在任务备份目录。"
+    ],
+    "input_record_sha256": "e715d47ee0442030333d5b13c5f6ada01ec0df9024f7e3267204a28973b6b74d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-request-processing-and-performance.md": "a23070fdc0ca5b825c0b61392f955c8d3fb4f45f7eb547821e46a9ef1eed42f3",
+      "knowledge/pages/wordpress-performance-optimization.md": "67737c5e27b880639f357a12190a79c8414662df1bf9225da2d27a0358c550e6",
+      "knowledge/index.md": "494d30710df3472f63b014c8f6499fe1cd4419c14f86d96289f5d2a9dca39b4e",
+      "knowledge/knowledge-map.md": "ef8f1860940dcd920e33c7ed150bf3208916a5f81d14dbd9150fdd319343b579"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "task_id": "task-20261222-003",
+  "task_type": "ingest",
+  "created_at": "2026-12-22T10:48:23+08:00",
+  "updated_at": "2026-12-22T10:50:05+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13070《构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南》",
+  "input": {
+    "post_id": "13070",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南",
+    "url": "/technology/homedatacenter13070/",
+    "source_version": "v1",
+    "summary_title_matched": true
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261222-003/backups/index.md.bak",
+      "sha256": "cb9222603b29cfdb6dfae865c89667a2d62a6a4eb1b1cbef8ab3a2f1d1e16497"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261222-003/backups/knowledge-map.md.bak",
+      "sha256": "d7223d0dd1954c4b3d6e47fc37b32f9bac5bb68f054fe0d500e56a37e6a1250c"
+    }
+  ],
+  "planned_changes": [
+    "knowledge/pages/cloudflare-edge-random-image-api.md",
+    "knowledge/pages/edge-image-api-access-control-and-caching.md",
+    "knowledge/index.md",
+    "knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "随机图片 API 在 VPS/PHP 与 Cloudflare Worker 边缘方案之间的选择条件，以及作者已有 Cloudflare/R2 技术栈下的选型",
+      "Worker、R2、KV 在请求计算与响应、图片对象存储、短期计数状态上的职责划分",
+      "利用 R2 绑定和目录上传取代 URL 清单的资源管理设计",
+      "v1.0 基础随机返回、v2.0 访问控制与降级增强、v3.0 未验证配额保护的版本演进和实践状态",
+      "User-Agent 爬虫过滤、KV 按 IP 限流、静态路径路由、备用图、缓存控制、DDoS 边界和配额感知 CDN 缓存设想",
+      "PageSpeed 80 分只是作者观察，缺少因果对照；文章中的额度、计费和规则优先级属于当时产品背景"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-edge-random-image-api.md",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "existing_pages_updated": [],
+    "existing_pages_reviewed": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md",
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/pages/wp-cli-wordpress-command-line.md"
+    ],
+    "page_organization": "按可复用知识层组织为两页：架构与版本演进承载方案选择、组件职责、资源组织和实践状态；访问控制与缓存承载跨版本的通用安全/缓存问题及边界。未按 Worker、R2、KV 产品名称机械拆页，也未把整篇实践压成摘要。",
+    "internal_relations": [
+      "cloudflare-edge-random-image-api.md -> edge-image-api-access-control-and-caching.md：架构页给出版本与组件背景，控制页展开安全、缓存、配额降级细节",
+      "edge-image-api-access-control-and-caching.md -> cloudflare-edge-random-image-api.md：控制页依赖架构页的 Worker/R2/KV 职责与版本上下文"
+    ],
+    "external_links_to_existing_pages": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "文章形成独立于现有 WordPress 知识方向的 Cloudflare 边缘应用与架构积累，新增领域及两页知识脉络；记录边缘图片 API 配额耗尽与攻击流量下的可靠降级探索线索。保留既有领域、关联和数据库探索方向。",
+    "exploration_directions": [
+      "边缘图片 API 在配额耗尽与攻击流量下的可靠降级"
+    ],
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "duplicate_pages": false,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "original_inputs_modified": false,
+      "workflow_and_template_modified": false,
+      "agents_modified": false
+    },
+    "limitations": [
+      "输入 URL 为站内相对路径，页面按原值记录，未推定完整域名。",
+      "正文清洗后代码块、实际路由地址和部分截图内容缺失；未用模型知识补写代码或路由。",
+      "Worker 免费额度、计费、Polish/Mirage 条件和流量规则优先级属于文章当时的实践背景，未核实现行 Cloudflare 产品状态。",
+      "v3.0 核心配额保护机制尚未验证；作者博客虽使用 v3.0 代码，但作者一般推荐 v2.0，不能把部署状态等同于机制已验证。",
+      "PageSpeed Insights 最高 80 分是作者观察，缺少改造前后对照，不能归因为随机图片 API。",
+      "工作目录不是 Git 仓库；修改前版本保存在本任务备份目录。"
+    ],
+    "input_record_sha256": "2bdf38ba31da93404f2fa1e6c5f7cd076c96276e38db88a2c63763a21600be8d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-edge-random-image-api.md": "15f187dd74a43a43f985e40fbd3d1d0b371b8708efc7ba395dfff0265c6014bd",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md": "297935e0d4573f72e13a2ad6f8624afa8650f245481d556ba5435b2a1b2e56cb",
+      "knowledge/index.md": "0c96092cfbdb70e50797f4eaddec493fdf4556bb082f06dabdc19ef19ec0683e",
+      "knowledge/knowledge-map.md": "c295e16abe9b6ed7e6252413bd337913691c981a404fafc57e09b8b5d0e19515"
+    }
+  }
+}

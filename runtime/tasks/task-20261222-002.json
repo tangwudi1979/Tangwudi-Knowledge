@@ -1,0 +1,99 @@
+{
+  "task_id": "task-20261222-002",
+  "task_type": "ingest",
+  "created_at": "2026-12-22T10:00:43+08:00",
+  "updated_at": "2026-12-22T10:02:31+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13517《WordPress 也能玩命令行：wp-cli 入门与实战》",
+  "input": {
+    "post_id": "13517",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress 也能玩命令行：wp-cli 入门与实战",
+    "url": "/technology/homedatacenter13517/",
+    "source_version": "v1",
+    "summary_title_matched": true
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261222-002/backups/index.md.bak",
+      "sha256": "494d30710df3472f63b014c8f6499fe1cd4419c14f86d96289f5d2a9dca39b4e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261222-002/backups/knowledge-map.md.bak",
+      "sha256": "ef8f1860940dcd920e33c7ed150bf3208916a5f81d14dbd9150fdd319343b579"
+    },
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261222-002/backups/wordpress-performance-optimization.md.bak",
+      "sha256": "67737c5e27b880639f357a12190a79c8414662df1bf9225da2d27a0358c550e6"
+    }
+  ],
+  "planned_changes": [
+    "knowledge/pages/wp-cli-wordpress-command-line.md",
+    "knowledge/index.md",
+    "knowledge/knowledge-map.md",
+    "knowledge/pages/wordpress-performance-optimization.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WP-CLI 作为 WordPress 命令行管理与脚本自动化入口的定位和适用场景",
+      "WP-CLI 对图形界面、OAuth、复杂插件配置及绕过 UI 校验的边界",
+      "宿主机或应用容器直接部署与官方 wordpress:cli 镜像独立部署的取舍，以及 Docker 常驻、临时运行方式",
+      "按插件、主题、用户、配置、缓存、数据库和核心等对象归纳的命令能力",
+      "Simply Static Pro 全站静态导出自动化的插件前提、长任务耗时不确定性和保守等待、状态轮询两种策略",
+      "作者对 WP-CLI 作为自动化控制台及数据库导出方式的判断与尚未验证事项"
+    ],
+    "created_files": [
+      "knowledge/pages/wp-cli-wordpress-command-line.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "WP-CLI 的知识主体独立于现有性能页面，因此单独成页；其中全站静态导出与交付能实质补充性能页的静态交付取舍，仅在该页增加特定实现小节和来源。",
+    "existing_pages_updated": {
+      "knowledge/pages/wordpress-performance-optimization.md": "补充全站静态导出的实现路径、插件条件和自动化完成判断，并加入来自 13517 的来源及双向关联。"
+    },
+    "existing_pages_unchanged": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md"
+    ],
+    "internal_relations": [
+      "wp-cli-wordpress-command-line.md -> wordpress-performance-optimization.md：静态导出自动化属于静态交付实现路径，受性能取舍与内容边界约束",
+      "wordpress-performance-optimization.md -> wp-cli-wordpress-command-line.md：性能页记录静态导出的位置，WP-CLI 页说明如何触发并等待导出完成"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "新增独立的 WordPress 运维与自动化知识方向；更新 Web 应用性能的积累状态；记录运维自动化与静态交付之间的实际关联。现有数据库优化探索线索保留，未新增缺乏依据的方向。",
+    "exploration_directions": [],
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "duplicate_pages": false,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "original_inputs_modified": false,
+      "workflow_and_template_modified": false,
+      "agents_modified": false
+    },
+    "limitations": [
+      "输入 URL 为站内相对路径，页面按原值记录，未推定完整域名。",
+      "正文清洗后丢失代码块、命令示例和部分表格单元格；未使用模型知识补写缺失命令，正式使用精确语法前需回查原文或官方文档。",
+      "文章中的静态导出自动化是作者研究中的方案；作者当时仍手动导出，免费版不受支持，Simply Static Pro 的 CLI 直接推送 GitHub 能力尚未验证。",
+      "文中提及的其他文章、插件和产品能力未作为独立外部来源摄入或核实。",
+      "工作目录不是 Git 仓库；修改前版本保存在本任务备份目录。"
+    ],
+    "input_record_sha256": "f10ec7fccc0d28485df7a5602be9a91fc82eedc8f789bff67195c398571da9c3",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wp-cli-wordpress-command-line.md": "475558603a1e1559ce5df995566b9106511cd69d179a6a20cc345f9aa16c26ea",
+      "knowledge/index.md": "cb9222603b29cfdb6dfae865c89667a2d62a6a4eb1b1cbef8ab3a2f1d1e16497",
+      "knowledge/knowledge-map.md": "d7223d0dd1954c4b3d6e47fc37b32f9bac5bb68f054fe0d500e56a37e6a1250c",
+      "knowledge/pages/wordpress-performance-optimization.md": "0b7902c4d7f57d1d70846b3e352a3d9024083c0142d4749d341efa7f01c84cbe"
+    }
+  }
+}

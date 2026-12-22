@@ -1,0 +1,99 @@
+{
+  "task_id": "task-20261222-008",
+  "task_type": "infrastructure-maintenance",
+  "created_at": "2026-12-22T21:15:04+08:00",
+  "updated_at": "2026-12-22T21:22:02+08:00",
+  "status": "completed",
+  "goal": "将共享同步状态升级为 schema v2，新增本机备份索引，调整迁移、提交、恢复和清理逻辑",
+  "backups": [
+    {
+      "original": "scripts/sync-blog-data.sh",
+      "backup": "runtime/tasks/task-20261222-008/backups/sync-blog-data.sh.bak",
+      "sha256": "f5f3bc209592787254f49fb16fac719c81166c239b077f8e3ab362a8885ae0eb"
+    },
+    {
+      "original": "runtime/state/sync-blog-data/state.json",
+      "backup": "runtime/tasks/task-20261222-008/backups/state.json.bak",
+      "sha256": "ab7a50122949fb9924837dca9e6266490fcc1eff77f0f7be3b63a53dbeb8281e"
+    }
+  ],
+  "result": {
+    "modified_files": [
+      "scripts/sync-blog-data.sh",
+      "runtime/state/sync-blog-data/state.json",
+      ".gitignore",
+      "runtime/state/sync-blog-data/local-backups.json"
+    ],
+    "sha256": {
+      "scripts/sync-blog-data.sh": "e608c42e0a1384ded69f6009f2ff9dffdd23d5ad7ec92b43fbca57ff25d8a481",
+      "runtime/state/sync-blog-data/state.json": "4372c8327b19b8c3ec8eb823305c2aa179a291522f0faa9e749c7ee9387490ad",
+      ".gitignore": "8cbaa79b99b48e83410d46da967a65f900cbc48015c132bb36ed50a1192c8cbf",
+      "runtime/state/sync-blog-data/local-backups.json": "8885f6d27dc950393c82394d61d49b96c7ec137c7b18045b63355e405b442ce1"
+    },
+    "backups": [
+      {
+        "original": "scripts/sync-blog-data.sh",
+        "backup": "runtime/tasks/task-20261222-008/backups/sync-blog-data.sh.bak",
+        "sha256": "f5f3bc209592787254f49fb16fac719c81166c239b077f8e3ab362a8885ae0eb"
+      },
+      {
+        "original": "runtime/state/sync-blog-data/state.json",
+        "backup": "runtime/tasks/task-20261222-008/backups/state.json.bak",
+        "sha256": "ab7a50122949fb9924837dca9e6266490fcc1eff77f0f7be3b63a53dbeb8281e"
+      }
+    ],
+    "migration_archive": [
+      "runtime/state/sync-blog-data/migrations/state-v1-20261222T132127Z-695cc6fa58f23a21.json"
+    ],
+    "implementation": [
+      "共享 state.json 升级 schema_version=2，仅保留 initialized_at、updated_at、initialization、files 等共享字段",
+      "新增本机 local-backups.json，保存本机历史快照索引",
+      "事务记录增加 local_backups_after_sha256、snapshot_entry、旧索引哈希等，提交顺序调整为本机索引→共享状态→manifest→事务 COMMITTED",
+      "回滚使用事务自己的旧文件、旧 state 和旧 local-backups 备份；向前补记要求文件、共享状态、当前本机索引哈希和 txid 全部匹配",
+      "v1 迁移支持空/非空 snapshots、索引缺失/一致/不一致与 backups 目录边界；--recover 可重建本机索引",
+      "备份清理只删除旧本机索引中明确淘汰且未被保护集合引用的目录，未知/回滚备份不自动删除",
+      ".gitignore 排除本机索引、损坏索引归档、migrations、事务、备份、锁、日志、系统临时文件与凭据"
+    ],
+    "tests": {
+      "simulated_total": 53,
+      "simulated_passed": 53,
+      "simulated_failed": 0,
+      "coverage": [
+        "fresh v2 init/no-op/change/10 snapshot retention",
+        "v1 empty/nonempty migration",
+        "valid/invalid/unindexed backup boundary",
+        "existing equal/inconsistent/corrupt local index",
+        "new clone missing index behavior",
+        "corrupt/missing index recovery",
+        "unknown backup preservation",
+        "rollforward with expected index hash",
+        "missing/mismatch index rollback",
+        "RECOVERY_REQUIRED when rollback backup missing",
+        "index write/state write failure rollback",
+        "SIGTERM after index before state rollback",
+        "title mismatch warning and empty-title block",
+        "acquire/release lock regression"
+      ],
+      "gitignore_temp_git_check": "passed"
+    },
+    "formal_migration": {
+      "recover_exit": 0,
+      "state_schema": 2,
+      "state_contains_remote_host": false,
+      "state_contains_snapshots": false,
+      "local_backups_snapshots": 0,
+      "backups_directory_exists": false,
+      "check_exit": 0,
+      "summary_source_sha256": "d9ac4ea16f3c990e52d112d72bd41c3d6424b29ba7e61bd3cc103f0cb06cbf00",
+      "summary_index_sha256": "54bac7cadf4b5b788392e5c221a00990bc1dbae4283bc44ea348b34cf48028a7",
+      "knowledge_and_existing_tasks_unchanged": true
+    },
+    "git_initialized": false,
+    "remote_pushed": false,
+    "remaining_risks": [
+      "未重新执行真实远程同步；本轮仅本地迁移与模拟同步验证",
+      "local-backups.json 为本机文件，Git 克隆后首次同步会建立空索引",
+      "备份目录重建依据 manifest.snapshot_entry；旧格式无该字段的未知备份需人工处理"
+    ]
+  }
+}

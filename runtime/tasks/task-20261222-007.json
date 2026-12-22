@@ -1,0 +1,58 @@
+{
+  "task_id": "task-20261222-007",
+  "task_type": "infrastructure-maintenance",
+  "created_at": "2026-12-22T20:53:37+08:00",
+  "updated_at": "2026-12-22T20:54:40+08:00",
+  "status": "completed",
+  "goal": "将摘要标题与原文标题不一致从阻断错误改为 WARNING，明确以 summary-source.json 标题为正式标题",
+  "backups": [
+    {
+      "original": "scripts/sync-blog-data.sh",
+      "backup": "runtime/tasks/task-20261222-007/backups/sync-blog-data.sh.bak",
+      "sha256": "f0d5e87a809164ec47ffe9d04a3fdc953c765e4d6db5da5d5d4d08bc55a4f6c9"
+    },
+    {
+      "original": "workflows/ingest.md",
+      "backup": "runtime/tasks/task-20261222-007/backups/ingest.md.bak",
+      "sha256": "3659eb32f656293872e9dbb21bc4195d5c5509f778c1894b106cb1a599badd6f"
+    }
+  ],
+  "result": {
+    "modified_files": [
+      "scripts/sync-blog-data.sh",
+      "workflows/ingest.md"
+    ],
+    "modified_sha256": {
+      "scripts/sync-blog-data.sh": "f5f3bc209592787254f49fb16fac719c81166c239b077f8e3ab362a8885ae0eb",
+      "workflows/ingest.md": "ff6312a395d4c3d9a75a2c11c144e05e100727dd0f46f5d24dbc684bf31371fc"
+    },
+    "changes": [
+      "摘要标题与原文标题不一致改为收集并输出WARNING，不再抛出阻断错误",
+      "WARNING包含Post ID、原文标题和摘要标题，并明确正式标题以summary-source.json为准",
+      "摘要标题仍必须存在且为非空字符串；摘要ID关联、原文ID唯一、必要字段、JSON解析及重复键校验保持不变",
+      "ingest.md明确通过Post ID关联摘要，不要求标题字符串一致，正式标题取原文，摘要标题仅辅助且不得自动修改摘要索引"
+    ],
+    "tests": {
+      "bash_syntax": "passed",
+      "direct_help": "passed",
+      "simulated_total": 21,
+      "simulated_passed": 21,
+      "simulated_failed": 0,
+      "coverage": [
+        "标题不一致首次初始化成功并输出WARNING",
+        "--check输出WARNING并通过",
+        "摄入锁校验输出WARNING并取得锁",
+        "内容变更在标题不一致时正常同步且不修改摘要标题",
+        "无变化不创建重复备份",
+        "摘要标题空/缺失/非字符串仍阻断",
+        "孤立摘要ID、重复原文ID、重复JSON键、损坏JSON仍阻断",
+        "标题完全一致不输出WARNING"
+      ]
+    },
+    "formal_sync_run": false,
+    "formal_json_unchanged": true,
+    "formal_summary_source_sha256": "d9ac4ea16f3c990e52d112d72bd41c3d6424b29ba7e61bd3cc103f0cb06cbf00",
+    "formal_summary_index_sha256": "54bac7cadf4b5b788392e5c221a00990bc1dbae4283bc44ea348b34cf48028a7",
+    "knowledge_and_tasks_modified": false
+  }
+}

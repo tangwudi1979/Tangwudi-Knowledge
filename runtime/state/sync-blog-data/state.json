@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "status": "COMMITTED",
+  "initialized_at": "2026-12-22T12:56:45Z",
+  "updated_at": "2026-12-22T12:56:45Z",
+  "initialization": "local_and_remote_hash_match",
+  "files": {
+    "summary-source.json": {
+      "sha256": "d9ac4ea16f3c990e52d112d72bd41c3d6424b29ba7e61bd3cc103f0cb06cbf00",
+      "records": 271,
+      "size": 4932971
+    },
+    "summary-index.json": {
+      "sha256": "54bac7cadf4b5b788392e5c221a00990bc1dbae4283bc44ea348b34cf48028a7",
+      "records": 264,
+      "size": 242315
+    }
+  }
+}

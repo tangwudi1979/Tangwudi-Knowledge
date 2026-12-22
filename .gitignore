@@ -1,0 +1,48 @@
+# macOS / system files
+.DS_Store
+**/.DS_Store
+._*
+Thumbs.db
+
+# Editors and temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.tmp
+.sync-tmp.*/
+.sync-tmp.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Runtime logs
+runtime/logs/
+
+# Sync lock, transaction and recovery data
+runtime/state/sync-blog-data/lock/
+runtime/state/sync-blog-data/stale-locks/
+runtime/state/sync-blog-data/released-locks/
+runtime/state/sync-blog-data/transaction.json
+runtime/state/sync-blog-data/backups/
+
+# Local sync backup index and migration/corrupt archives
+runtime/state/sync-blog-data/local-backups.json
+runtime/state/sync-blog-data/local-backups.corrupt-*.json
+runtime/state/sync-blog-data/migrations/
+
+# Per-task recovery copies
+runtime/tasks/*/backups/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.ssh/
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.p12

@@ -1,0 +1,112 @@
+{
+  "task_id": "task-20261222-004",
+  "task_type": "ingest",
+  "created_at": "2026-12-22T10:56:51+08:00",
+  "updated_at": "2026-12-22T10:59:05+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13710《声音的觉醒（一）：身体里的乐器——重新认识唱歌的本质》",
+  "input": {
+    "post_id": "13710",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒（一）：身体里的乐器——重新认识唱歌的本质",
+    "url": "/technology/innerlight13710/",
+    "source_version": "v1",
+    "summary_title_matched": true
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261222-004/backups/index.md.bak",
+      "sha256": "0c96092cfbdb70e50797f4eaddec493fdf4556bb082f06dabdc19ef19ec0683e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261222-004/backups/knowledge-map.md.bak",
+      "sha256": "c295e16abe9b6ed7e6252413bd337913691c981a404fafc57e09b8b5d0e19515"
+    }
+  ],
+  "planned_changes": [
+    "knowledge/pages/singing-as-emotional-expression.md",
+    "knowledge/pages/body-as-instrument-vocal-system-model.md",
+    "knowledge/pages/body-awareness-and-singing-learning-paths.md",
+    "knowledge/index.md",
+    "knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "作者把唱歌从发声技巧和高音竞赛重新定位为情感表达的个人认知，以及技巧在控制、色彩和作者所认为的保护方面的作用",
+      "作者以“身体里的乐器”组织呼吸、发声、共鸣、咬字与情绪意识的解释模型，以及学习是减少阻碍、恢复协调的教学判断",
+      "作者从追求高音和术语转向身体觉察的个人认识演进，以及错误发力受伤的自述经验",
+      "喉咙发力、气息脱节、咬字干扰、共鸣意识不足等经验性问题解释和身体反馈线索",
+      "觉察型与学院派两种理想学习路径、觉察三阶段及融合学习、理解先于练习的教学主张"
+    ],
+    "created_files": [
+      "knowledge/pages/singing-as-emotional-expression.md",
+      "knowledge/pages/body-as-instrument-vocal-system-model.md",
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "existing_pages_updated": [],
+    "existing_pages_reviewed": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md",
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/pages/wp-cli-wordpress-command-line.md",
+      "knowledge/pages/cloudflare-edge-random-image-api.md",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md"
+    ],
+    "page_organization": "按知识功能组织为三页：目的与价值判断（为什么唱）、身体解释模型（用什么发声与如何协作）、觉察与学习路径（普通人如何学与修正）。未按呼吸、声带、共鸣、咬字四个系统拆页，也未把个人观点和简化生理描述写成科学定论。",
+    "knowledge_nature_distinction": {
+      "scientific_or_technical_claims": "呼吸、喉头声带、会厌、共鸣腔和咬字动作的说明均来自原文概括，未提供文献，页面统一标明为作者解释模型及待核实描述",
+      "explanatory_models": "身体乐器、动力源、振源、放大器、指挥及绘画等作为比喻保留，不视作严格解剖或声学定义",
+      "personal_judgments": "唱歌本质是情感表达、技巧服务表达、觉察比技巧重要、两条学习路径等保留为作者个人认识与方法立场",
+      "practical_experience": "错误发力受伤、咬字个例、身体感受和练习线索标明为作者自述或经验，不泛化到所有歌者",
+      "unverified_ideas": "觉察三阶段、路径效果、日常说话状态等缺少实证或长期教学数据，保留为作者框架和待研究方向"
+    },
+    "external_sources_introduced": [],
+    "internal_relations": [
+      "singing-as-emotional-expression.md <-> body-as-instrument-vocal-system-model.md：目的与价值判断对应身体协作解释模型",
+      "singing-as-emotional-expression.md <-> body-awareness-and-singing-learning-paths.md：情感与技巧观为觉察和学习路径提供目的尺度",
+      "body-as-instrument-vocal-system-model.md <-> body-awareness-and-singing-learning-paths.md：四系统协作模型是身体反馈、错误修正和学习方法的理论基础"
+    ],
+    "external_links_to_existing_pages": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "文章形成与技术方向独立的声乐与身体觉察领域，新增领域及三页目的—基础—应用脉络，并记录科学依据与学习路径效果两项探索线索。保留现有技术领域、关联与探索方向。",
+    "exploration_directions": [
+      "歌唱发声模型与身体觉察方法的科学依据",
+      "觉察型与学院派学习路径的适用条件和效果边界"
+    ],
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "duplicate_pages": false,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "original_inputs_modified": false,
+      "workflow_and_template_modified": false,
+      "agents_modified": false
+    },
+    "limitations": [
+      "输入 URL 为站内相对路径，页面按原值记录，未推定完整域名。",
+      "原文未附生理学、解剖学、声学或声乐教育文献；页面没有使用模型已有知识补写或纠正医学与声学结论。",
+      "作者自述的咽壁损伤和慢性咽炎属于个人经历，不是医学诊断；页面内容不能替代嗓音医疗或专业声乐指导。",
+      "文中歌手事例、其他博客文章和佛教故事未作为独立外部资料核实，也未为未摄入文章虚构内部链接。",
+      "觉察型、学院派、三阶段和身体感受规则均缺少实证或长期教学数据，保留为作者个人框架与待研究方向。",
+      "工作目录不是 Git 仓库；修改前版本保存在本任务备份目录。"
+    ],
+    "input_record_sha256": "81c15c45318b44ec651dc502da40a14614f5e13a191c81ab7f0dfbade0ba2ceb",
+    "knowledge_file_sha256": {
+      "knowledge/pages/singing-as-emotional-expression.md": "5a230670522bceb38b15a5b2e91a69d4fb9cb0c6ac74262ec727456312f1022d",
+      "knowledge/pages/body-as-instrument-vocal-system-model.md": "d38f27531addaa6e7eb41893d0eb36050190d6af555af8c2c39faa8489433eac",
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md": "ebe5905698421fb1701b764fe71b4ba560a1b1aa0e3f4db92d50f53a36d956ce",
+      "knowledge/index.md": "56520c58bdeadf7bfae4b983e7a9924348dedf9569204c4242058f08f58148fd",
+      "knowledge/knowledge-map.md": "61beef48857d59d5d75564eee3fd09691b7a3083726ec5ad63b1c9b1e5bb1d96"
+    }
+  }
+}

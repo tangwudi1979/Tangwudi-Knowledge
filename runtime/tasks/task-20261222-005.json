@@ -1,0 +1,128 @@
+{
+  "task_id": "task-20261222-005",
+  "task_type": "ingest",
+  "created_at": "2026-12-22T11:06:38+08:00",
+  "updated_at": "2026-12-22T11:09:01+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14860《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》",
+  "input": {
+    "post_id": "14860",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Cloudflare AI Search 实战：从博客知识库搭建到实际应用",
+    "url": "/technology/homedatacenter14860/",
+    "source_version": "v1",
+    "summary_title_matched": true
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261222-005/backups/index.md.bak",
+      "sha256": "56520c58bdeadf7bfae4b983e7a9924348dedf9569204c4242058f08f58148fd"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261222-005/backups/knowledge-map.md.bak",
+      "sha256": "61beef48857d59d5d75564eee3fd09691b7a3083726ec5ad63b1c9b1e5bb1d96"
+    },
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261222-005/backups/wordpress-performance-optimization.md.bak",
+      "sha256": "0b7902c4d7f57d1d70846b3e352a3d9024083c0142d4749d341efa7f01c84cbe"
+    },
+    {
+      "original": "knowledge/pages/edge-image-api-access-control-and-caching.md",
+      "backup": "runtime/tasks/task-20261222-005/backups/edge-image-api-access-control-and-caching.md.bak",
+      "sha256": "297935e0d4573f72e13a2ad6f8624afa8650f245481d556ba5435b2a1b2e56cb"
+    }
+  ],
+  "planned_changes": [
+    "knowledge/pages/cloudflare-ai-search-managed-rag.md",
+    "knowledge/pages/blog-ai-knowledge-base-practice.md",
+    "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md",
+    "knowledge/index.md",
+    "knowledge/knowledge-map.md",
+    "knowledge/pages/wordpress-performance-optimization.md",
+    "knowledge/pages/edge-image-api-access-control-and-caching.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "托管式 RAG 的摄取、解析、分块、Embedding、关键词/向量索引、混合检索、重排序和生成链路，以及 AI Search 与 Vectorize 的能力层次差异",
+      "Cloudflare AI Search 的数据源、配置维度、实例指标和 Search/Chat 小规模测试结果，包括回答混入模型自身知识的来源边界",
+      "多节点 WordPress 博客作为知识源的需求，以及 Sitemap/Discover、反向代理协议、爬虫安全规则、索引状态、同步与摄入成本的实践经验",
+      "Public Endpoint、UI Snippets、MCP、Search for Agents 的接入方式、实际验证及接口能力边界",
+      "公开知识检索的滥用、文本块暴露、CORS 授权主机限制、WAF/速率限制、Access 和查询/Agent 调用成本",
+      "最终不向公众开放而保留为个人知识库的决策，以及尚未实施的 R2 Markdown 数据源与 rclone 同步比较"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-ai-search-managed-rag.md",
+      "knowledge/pages/blog-ai-knowledge-base-practice.md",
+      "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md"
+    ],
+    "existing_pages_content_updated": [],
+    "existing_pages_related_links_updated": {
+      "knowledge/pages/wordpress-performance-optimization.md": "新增到博客知识库实践的关联，说明同一一写两读多节点架构影响共享知识索引选择；原正文和来源未改。",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md": "新增到 AI 知识库对外供给页的关联，对照公开 API 的访问治理、保护对象和资源消耗；原正文和来源未改。"
+    },
+    "page_organization": "按知识主体组织为三页：托管式 RAG/AI Search 能力与边界；博客知识源的接入、维护、成本与最终决策；AI 知识库的对外接口、Agent 接入与访问治理。RAG 作为必要技术背景而非独立教材，MCP/Search for Agents 作为知识供给方式而非产品清单，未按 Cloudflare 功能或 WordPress/MCP 名词机械拆页。",
+    "source_nature_distinction": {
+      "technical_principles": "RAG、Embedding、混合检索、重排序、MCP 等由原文技术说明提供，页面不扩展成通用教程",
+      "product_capabilities": "AI Search 数据源、配置、接口、同步和配额均为文章当时描述，未核实现行产品状态",
+      "author_practice": "博客建库、Search/Chat 测试、Search Bar、MCP 调用、索引排错与账单观察作为作者具体实践记录",
+      "author_judgments": "最终保留为个人知识库、R2 较适合个人用途、公开风险与访客收益判断均保留为作者取舍",
+      "unverified_ideas": "R2 Markdown 数据源、rclone 同步、未来成本分担机制未在本文实施或解决，明确标注"
+    },
+    "external_sources_introduced": [],
+    "internal_relations": [
+      "cloudflare-ai-search-managed-rag.md <-> blog-ai-knowledge-base-practice.md：AI Search 的能力/边界对应具体博客知识源的接入、维护和决策",
+      "cloudflare-ai-search-managed-rag.md <-> ai-knowledge-access-mcp-public-endpoints.md：Search/Chat 等能力对应外部接口、MCP 和 Agent 供给",
+      "blog-ai-knowledge-base-practice.md <-> ai-knowledge-access-mcp-public-endpoints.md：索引/摄入成本与最终个人用途决策对应公开查询成本与接口治理",
+      "blog-ai-knowledge-base-practice.md <-> wordpress-performance-optimization.md：同一多节点博客架构影响性能设计与共享知识索引选择",
+      "ai-knowledge-access-mcp-public-endpoints.md <-> edge-image-api-access-control-and-caching.md：公开 API 访问治理案例的对照，保护对象与消耗资源不同"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "形成独立 AI 检索与个人知识库领域，新增三页“能力与边界—知识源实践与决策—对外供给与治理”脉络；新增两项跨领域关联和两项探索线索。保留原有四个领域，未重组其内部结构。",
+    "exploration_directions": [
+      "个人知识库的增量同步、来源关联与检索保真",
+      "公开 AI 知识检索服务的访问治理与成本收益边界"
+    ],
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "duplicate_pages": false,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "original_inputs_modified": false,
+      "workflow_and_template_modified": false,
+      "agents_modified": false
+    },
+    "limitations": [
+      "输入 URL 为站内相对路径，页面按原值记录，未推定完整域名。",
+      "Cloudflare 产品能力、配额、价格、同步间隔、接口和 Search for Agents 状态均具时间背景；未查阅官方文档核实现行状态。",
+      "Search/Chat 测试只覆盖少量问题；Chat 可能混用模型知识，无法仅凭答案确认来源。",
+      "45.22M 摄入令牌、理论约 30.17 美元、实际约五分之一及 Workers Paid 条件均为作者当时观察；理论计量与实际账单差异原因未明。",
+      "R2 Markdown 数据源、rclone 同步和 Search for Agents 成本分担均未在本文实施或解决，保留为建议或探索。",
+      "输入中的界面截图、部分代码和 URL 缺失，页面未重建具体配置或接口地址。",
+      "工作目录不是 Git 仓库；修改前版本保存在本任务备份目录。"
+    ],
+    "input_record_sha256": "1daddeecb6fe32fbc1bd3698e4499e6d8051f079362d277da2c2be91f6c80729",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-ai-search-managed-rag.md": "393d3618838f2d009630ad9441715b7e0fae9effd8f6efd18822d1cab8cf577e",
+      "knowledge/pages/blog-ai-knowledge-base-practice.md": "b6f8b2ef08450daa407fd9e9c0d84960c59e93df45a53226598dcb82e1bdb692",
+      "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md": "07ccffda27d96ba9b85076de382aed9ef94ca0e148ec8c674246bce22b7e077e",
+      "knowledge/index.md": "d9f060f92b244f2410ead0882e28e4fe23483ea1ef6fb3f0fd91cff213cea7ec",
+      "knowledge/knowledge-map.md": "db15347d992190ee7f968683dc896c4bd42bfa0624ea6029859c4885befe0e73",
+      "knowledge/pages/wordpress-performance-optimization.md": "c3ed7e44ae3180973e0798561e292a853596c7139c6cb3697b049b01c4cc185e",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md": "c89370f7e77cd491a003507e79bde3897f507b21781ab14f69193ac3e13f8faf"
+    }
+  }
+}

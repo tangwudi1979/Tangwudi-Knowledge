@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261222-006",
+  "task_type": "infrastructure-maintenance",
+  "created_at": "2026-12-22T20:37:47+08:00",
+  "updated_at": "2026-12-22T20:44:07+08:00",
+  "status": "completed",
+  "goal": "改进博客数据同步脚本的事务、锁、备份、校验和恢复机制，并补充摄入流程的锁与前置检查规则",
+  "backups": [
+    {
+      "original": "scripts/sync-blog-data.sh",
+      "backup": "runtime/tasks/task-20261222-006/backups/sync-blog-data.sh.bak",
+      "sha256": "42f4ea1c9a1e685254b77a087266eeef18c89b18ee2db620d63c7cf3f3ee7103"
+    },
+    {
+      "original": "workflows/ingest.md",
+      "backup": "runtime/tasks/task-20261222-006/backups/ingest.md.bak",
+      "sha256": "da440e7571920716cafee409375ef3fd18636e7e66b25031d3f27f602144936f"
+    }
+  ],
+  "result": {
+    "modified_files": [
+      "scripts/sync-blog-data.sh",
+      "workflows/ingest.md"
+    ],
+    "modified_sha256": {
+      "scripts/sync-blog-data.sh": "f0d5e87a809164ec47ffe9d04a3fdc953c765e4d6db5da5d5d4d08bc55a4f6c9",
+      "workflows/ingest.md": "3659eb32f656293872e9dbb21bc4195d5c5509f778c1894b106cb1a599badd6f"
+    },
+    "implementation": [
+      "脚本改为位于首字节的 Bash shebang，并由内嵌 Python 3 实现 macOS 可用的原子目录锁、事务、持久备份和恢复",
+      "默认 SSH 主机为 debian-wiki，保留 BLOG_SYNC_HOST 覆盖",
+      "增加默认同步、--check、--recover、--acquire-ingest-lock、--release-ingest-lock",
+      "首次初始化仅当本地与远程两个哈希一致时写入 COMMITTED，不修改 JSON、不创建历史备份",
+      "加强 JSON 校验：必要字段、类型、非空、ID 唯一、摘要键关联、标题一致和重复对象键",
+      "使用 PREPARED/SOURCE_INSTALLED/INDEX_INSTALLED/COMMITTED/ROLLED_BACK/RECOVERY_REQUIRED 事务阶段",
+      "持久备份保存于 runtime/state/sync-blog-data/backups，保留最近10个成功变更快照，未完成事务依赖不清理",
+      "同步锁通过 PID 与进程启动时间判断；摄入锁通过 task_id 对应任务状态判断；失效锁仅由 --recover 归档，不静默删除",
+      "ingest.md 增加同步/摄入互斥锁、摄入前状态检查、任务结束释放和失败停用规则"
+    ],
+    "tests": {
+      "bash_syntax": "passed",
+      "direct_execution_help": "passed",
+      "invalid_option_exit_2": "passed",
+      "simulated_total": 47,
+      "simulated_passed": 47,
+      "simulated_failed": 0,
+      "coverage": [
+        "首次初始化一致与不一致",
+        "无变化不写文件不建备份",
+        "备份旧文件与哈希",
+        "最近10快照保留",
+        "六类JSON校验失败不改状态",
+        "默认主机与覆盖",
+        "摄入独占锁冲突与释放",
+        "失效/有效/未知锁",
+        "第二文件替换前故障实际回滚",
+        "SIGTERM中断实际回滚",
+        "手工未完成事务恢复回滚",
+        "已完整提交事务补记COMMITTED",
+        "备份缺失恢复失败并标记RECOVERY_REQUIRED",
+        "恢复失败后--check阻断"
+      ]
+    },
+    "formal_checks": {
+      "formal_sync_run": false,
+      "production_state_directory": "absent",
+      "production_check_exit": 1,
+      "production_check_reason": "尚未初始化；符合本轮未运行正式同步的预期",
+      "summary_source_sha256": "d9ac4ea16f3c990e52d112d72bd41c3d6424b29ba7e61bd3cc103f0cb06cbf00",
+      "summary_index_sha256": "54bac7cadf4b5b788392e5c221a00990bc1dbae4283bc44ea348b34cf48028a7",
+      "knowledge_pages_modified": false,
+      "existing_ingest_tasks_modified": false
+    },
+    "remaining_risks": [
+      "尚未通过真实 SSH/SCP 和真实 JSON 执行默认同步初始化",
+      "沙箱环境中 ps 启动时间探测可能不可用；脚本会退化为仅检查 PID 是否存活并保守拒绝，不绕过有效锁",
+      "SIGKILL、断电等不可捕获中断依靠持久事务与备份在后续 --recover 中恢复，未在真实进程崩溃场景验证"
+    ]
+  }
+}
