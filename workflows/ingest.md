@@ -72,6 +72,12 @@ AI 摘要单独保存在 `summary-index.json` 中，不属于原始文章记录�
 
 但这不代表外部资料成为新的独立摄入任务，也不意味着可以脱离当前文章和已有知识体系，任意扩展新的知识主题。
 
+博客文章排除规则：
+
+- 以下 URI slug 对应的博客中的地图或导航类文章，不属于 LLM Wiki 的正式知识摄入对象：me、map、cloudflaremap、aimap、singingmap、roadmap 和 wordpressmap。
+- 摄入文章时，应从文章 url 中解析出 URI slug，并进行精确匹配。命中上述列表的文章应直接跳过，不进入后续的文章理解、知识识别和知识整合流程。
+- 这些文章仍保留在正式博客数据中，排除规则仅作用于知识摄入阶段，不影响博客数据同步。
+
 ### 2.2 输入数据同步
 
 每次启动正式知识摄入任务前，都必须执行 `scripts/sync-blog-data.sh`，从 Debian 博客数据源获取最新的 `summary-source.json` 和 `summary-index.json`，更新本地 `sources/blog/json/` 目录中的对应文件。
