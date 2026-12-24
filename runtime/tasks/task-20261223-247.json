@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-247",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:27:26+08:00",
+  "updated_at": "2026-12-23T23:27:26+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 464《家庭数据中心-应用发布之反向代理篇（上）》",
+  "input": {
+    "post_id": "464",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭数据中心-应用发布之反向代理篇（上）",
+    "url": "/technology/homedatacenter464/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "公网 IPv4 的反向代理端口映射、三级域名和动态 DNS",
+      "云主机/CDN/Cloudflare 自定义源站端口与备案边界",
+      "公网 IPv6 下反向代理/WAF 仍不可省略",
+      "无公网 IP 时的 Cloudflare Tunnel 路径"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md"
+    ],
+    "page_organization": "在反向代理原理页面补充不同公网条件下的部署模式，与 Host/转发头和多层代理保持连续。",
+    "internal_relations": [
+      "部署模式 ↔ Cloudflare Tunnel：无公网 IP 路径",
+      "部署模式 ↔ Cloudflare Origin Rules：自定义源站端口",
+      "部署模式 ↔ 家庭数据中心访问链路：整体入口"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有反向代理页面补充 IPv4/IPv6/无公网 IP 部署模式，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_153": true,
+      "map_count_240_153": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "ab2ac004e33e766fed855877bdb2d344aca32a5dbc3e585829ff9982aee02d95",
+    "knowledge_file_sha256": {
+      "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md": "1c2d6d9a0242fff6cd44906d950b47a17a4c543f7b90fe26e75de113977b0b8d",
+      "knowledge/knowledge-map.md": "90d8b2bf0b16029d2eef337dc6d94ef0e9bc87a240c434897ac944016bdab16b"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对正向/反向/透明代理、IPv4/IPv6/无公网 IP 发布、CDN/Cloudflare 源站端口、动态 DNS 和安全边界的说明；未补写未保留的配置。",
+      "source_and_inference": "将 Cloudflare 访问体验、端口规避备案和个人安全偏好保留为作者观察，未写成绝对性能或合规结论。",
+      "knowledge_organization": "将上下篇部署模式合并到同一反向代理页面，避免重复拆页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-247/backups/knowledge-map.md",
+      "sha256": "e9ce0f59c642a5cfb8ecb5ed9edcba94a2b824ed41543f0b753bbace37d30cba"
+    },
+    {
+      "original": "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md",
+      "backup": "runtime/tasks/task-20261223-247/backups/reverse-proxy-principles-and-nginx-multisite.md",
+      "sha256": "d0e1b33764db8dc86b3317a96ca4f710970099ace82d8c4aa62b8f83d31e8eba"
+    }
+  ]
+}

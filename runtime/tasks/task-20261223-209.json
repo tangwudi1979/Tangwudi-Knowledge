@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-209",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:24:27+08:00",
+  "updated_at": "2026-12-23T22:24:41+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 7628《使用docker基于chevereto搭建属于自己的图床》",
+  "input": {
+    "post_id": "7628",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于chevereto搭建属于自己的图床",
+    "url": "/technology/docker7628/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Chevereto 自建图床的定位、MariaDB/Docker 部署和表前缀",
+      "Web 安装、管理员设置、HTTPS Automatic/Forced 与反向代理协议头",
+      "相册隐私/ID、批量上传、链接格式和公网发布",
+      "PicGo/Obsidian API 后续配置与 route.api.php 挂载"
+    ],
+    "created_files": [
+      "knowledge/pages/chevereto-self-hosted-image-hosting.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Chevereto 单节点部署页面，与多节点同步、R2 迁移和 Obsidian 自动上传页面形成图床部署/同步/上传链路。",
+    "internal_relations": [
+      "Chevereto 单节点 ↔ 多节点同步：单点部署与灾备",
+      "Chevereto ↔ PicGo/Obsidian：服务端 API 与上传客户端",
+      "Chevereto ↔ R2：自建图床与对象存储迁移"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Chevereto 单节点部署、HTTPS/反向代理、相册/API 和公网发布边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_133": true,
+      "map_count_133_133": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b619d08eb122159ba686fe487d6b793416222672c8e31be1637e6fa9dcef16fe",
+    "knowledge_file_sha256": {
+      "knowledge/pages/chevereto-self-hosted-image-hosting.md": "dde7fc958234e82ac83bf6fb762b2d7fbe0fb6c65727bb4cbcb1b438851ef92d",
+      "knowledge/index.md": "b2f8df5645514cd6a713f90773692b3d0c3b4012b8e58f40160011389766293c",
+      "knowledge/knowledge-map.md": "222b5a03ce00c80028208339bb8b6bb54eac0cc3d419edfe8e938827d425ef10"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 MariaDB/Docker、Web 安装、HTTPS/反向代理、相册/上传、公网发布和 API 后续的说明；保留配置未保留边界。",
+      "source_and_inference": "未补写未保留的 Docker 命令/配置；未把 Automatic/Forced 写成所有反代场景都可用，也未忽略相册隐私/API Key 边界。",
+      "knowledge_organization": "新建 Chevereto 单节点页面，与多节点同步、R2 迁移和 Obsidian 自动上传形成图床部署/同步/上传链路。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-209/backups/index.md",
+      "sha256": "7d1959c5eb878dd559dcb82f8d93ebdb50f46795e054ae010460ff88542c33a2"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-209/backups/knowledge-map.md",
+      "sha256": "e7157c48cd33a54dbabe0cd2bdd4f4b0870183f99c40ce14f68c0d377f25986c"
+    }
+  ]
+}

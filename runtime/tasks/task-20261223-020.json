@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-020",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:33:36+08:00",
+  "updated_at": "2026-12-23T09:34:19+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14729《从知识获取到能力调用：MCP 如何改变 AI 应用架构》",
+  "input": {
+    "post_id": "14729",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从知识获取到能力调用：MCP 如何改变 AI 应用架构",
+    "url": "/technology/homedatacenter14729/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md",
+      "backup": "runtime/tasks/task-20261223-020/backups/ai-knowledge-access-mcp-public-endpoints.md",
+      "sha256": "07ccffda27d96ba9b85076de382aed9ef94ca0e148ec8c674246bce22b7e077e"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-020/backups/index.md",
+      "sha256": "ae63d29b60fded8e1ebb6489352e56e91f0cfcf725e49a3f7c1fa32c63056246"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-020/backups/knowledge-map.md",
+      "sha256": "41dfc3f4eeeab4c97b2e80630d6cea8c8a19eb360455441cde22d43c150bc4a2"
+    }
+  ],
+  "planned_changes": [
+    "新建 MCP 通用协议页面",
+    "为既有 AI 知识库对外供给页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "RAG、Agent 与 MCP 在能力扩展中的分工",
+      "点对点适配与统一协议连接的区别",
+      "MCP Client/Server 以及 Tool、Resource、Prompt 三类能力描述",
+      "Chatbox 内置服务与 GitHub MCP Server 示例",
+      "MCP 降低接入成本但不保证模型、数据、安全和业务效果"
+    ],
+    "created_files": [
+      "knowledge/pages/model-context-protocol.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md"
+    ],
+    "page_organization": "文章以 MCP 通用协议与能力调用架构形成一个独立页面；Cloudflare AI Search 的具体 MCP 公开端点保留在既有实践页面，通过相关知识连接。",
+    "internal_relations": [
+      "MCP 通用协议 ↔ AI 知识库对外供给：通用能力连接与知识库 MCP 端点实践"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向补充 MCP 通用协议页面，并连接知识库对外供给实践。",
+    "checks": {
+      "page_exists": true,
+      "front_matter_title": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_26": true
+    },
+    "input_record_sha256": "f2e53bb8c13797791c4197c55b494cce2345ce91cb5ae240bba5858ebfabd4b1",
+    "knowledge_file_sha256": {
+      "knowledge/pages/model-context-protocol.md": "57c19a039c99756fcc24bd07a03599ed7e614cfa82bc55af1449540d6d7f0217",
+      "knowledge/pages/ai-knowledge-access-mcp-public-endpoints.md": "010ea22b91457d62524f9aa625ae59c63ff6233758e71e80ab6e5966022f2cd1",
+      "knowledge/index.md": "16cb9bb1c3ec2fe0be567613043c5b1c4a82c65f85048b0da7f05e34927185d7",
+      "knowledge/knowledge-map.md": "10b8c25f8995635ff7a03a54b01411dde3471db01e71fe0b702d42c167fb80c8"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 RAG/Agent/MCP、三类能力、Chatbox 示例和效果边界的说明。",
+      "source_and_inference": "保留产品与测试的时效性，不把 MCP 写成模型能力增强或普遍成功保证。",
+      "knowledge_organization": "通用协议页面与具体 Cloudflare 实践页面职责清晰，未重复创建 MCP 端点页面。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

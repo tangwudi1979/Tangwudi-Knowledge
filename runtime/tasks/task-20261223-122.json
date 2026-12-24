@@ -1,0 +1,87 @@
+{
+  "task_id": "task-20261223-122",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:00:15+08:00",
+  "updated_at": "2026-12-23T20:05:00+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12771《破解WordPress AJAX的防护难题：利用Cloudflare Tunnel实现网站正常访问与攻击流量的”分流”防护》",
+  "input": {
+    "post_id": "12771",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "破解WordPress AJAX的防护难题：利用Cloudflare Tunnel实现网站正常访问与攻击流量的”分流”防护",
+    "url": "/technology/homedatacenter12771/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress WAF、Tunnel和可用性页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress admin-ajax 的低频、多 IP、慢速攻击及其绕过全局速率限制的方式",
+      "直接攻击 admin-ajax 与通过 TranslatePress trp-ajax 间接攻击的区别",
+      "Cloudflare Free、内网长亭雷池 WAF 和 Wordfence 免费版的分层作用与边界",
+      "Cloudflare Tunnel Public Hostname 按 URI 路径匹配，将正常页面、admin-ajax 和 TranslatePress AJAX 分流到不同内网站点",
+      "不同站点分别设置 CC/高频请求阈值，以及 Nginx 等替代方案；作者端口、阈值和攻击效果均为环境相关实践"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-ddos-incident-admin-ajax.md",
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-ddos-incident-admin-ajax.md",
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md"
+    ],
+    "page_organization": "将 admin-ajax 攻击、Tunnel 路径分流和分层限速整合到既有 DDoS 事件页，并在 Tunnel 传输页补充 Public Hostname URI 路径用法，避免重复创建同主题页面。",
+    "internal_relations": [
+      "admin-ajax DDoS 事件 ↔ Cloudflare Tunnel：URI 路径分流与站点级限速",
+      "Cloudflare Tunnel 传输协议 ↔ admin-ajax 事件：Tunnel Public Hostname 的实际防护用法"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用方向补充 Tunnel URI 路径分流与 admin-ajax 分层防护，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_87": true,
+      "map_count_87_87": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "5c06282f9a167aa9a3c4ea5eda7951a6460db4fbc530a21908f24fd7d12f194b",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-ddos-incident-admin-ajax.md": "b7e06be100de560c8e14a9d5cedf272d0b5655cb68f4aef945a3e77084ef41c1",
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md": "5ffa6a90c22fcba5e83a28b3cddecebc0aa70a96fc5601a62915c46903a76a62",
+      "knowledge/knowledge-map.md": "9167fce079cf1ab8d39a7d6332744b7cad5268e9d95f3b1ba127766cf2b7f540"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对 12771 原文对低频多 IP 攻击、admin-ajax 与 TranslatePress 间接调用、Cloudflare/内网 WAF/Wordfence 分层、Tunnel URI 路径分流和 Nginx 替代方案的说明；保留作者端口、阈值和穿透观察的环境限制。",
+      "source_and_inference": "未补写未保留的截图、具体阈值或完整配置；将作者实践效果标为特定环境下的缓解，不写成通用防护保证。",
+      "knowledge_organization": "更新既有 admin-ajax 事件页和 Tunnel 页面，按攻击入口、分流机制和限速职责组织，避免重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份、任务状态和输入哈希。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-ddos-incident-admin-ajax.md",
+      "backup": "runtime/tasks/task-20261223-122/backups/cloudflare-ddos-incident-admin-ajax.md",
+      "sha256": "bcf26376a86a4e38a915022a7e11aa333f05f4ad816f3a13fc0ac7079d8b6388"
+    },
+    {
+      "original": "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md",
+      "backup": "runtime/tasks/task-20261223-122/backups/cloudflare-tunnel-transport-quic-http2.md",
+      "sha256": "c57946f4f610e5d4b451513e3d53f015ac04b4c1fe8ba87a91f34414f8cf59bc"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-122/backups/knowledge-map.md",
+      "sha256": "4904c157234e07dc1a7471219fc6dff8f7433f64a4387ef8da0f7ef2e054a464"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "task_id": "task-20261223-093",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:35:15+08:00",
+  "updated_at": "2026-12-23T16:36:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13421《WordPress网站通过Simply Static插件实现站点静态化》",
+  "input": {
+    "post_id": "13421",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress网站通过Simply Static插件实现站点静态化",
+    "url": "/technology/homedatacenter13421/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 静态导出、性能优化和 WP-CLI 页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Simply Static 以爬虫式预渲染生成静态 HTML/CSS/JS 资源，区别于运行时缓存",
+      "静态化的性能、可用性、安全性和自动化收益，以及失去评论/登录/搜索等动态功能的代价",
+      "本地目录、ZIP、远程部署模式与免费版/Pro 边界，作者选择本地目录+Git 的理由",
+      "Absolute/Relative/Offline URL、Scheme/Host、Force URL Replacements 和路径/清空目录设置",
+      "Docker 挂载、目录权限、兼容性诊断和 Redis 插件冲突",
+      "Argon 主题高还原度、动态主题风险、Font Awesome 本地字体导出问题",
+      "自动导出、Git/Cloudflare Pages、按地区跳转设想及合规边界"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "新建 Simply Static 全站静态化页面，承载插件配置、导出/部署和还原边界；与 WordPress 性能页的全站静态导出架构和 WP-CLI 的自动化触发形成实现层次，不重复创建静态站点总论。",
+    "internal_relations": [
+      "Simply Static 静态化 ↔ WordPress 性能优化：全站静态导出在交付架构中的位置",
+      "Simply Static 静态化 ↔ WP-CLI：插件导出与命令行自动化"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向新增 Simply Static 全站静态化配置、部署和还原边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_73": true,
+      "map_count_73_73": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "96ccf375103359fe819558ed6db2f4397b7ef0d6da768294a4a43da4c4b58d9f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md": "d3154d30f753e6324baa656db608b60fb33e1868d99aedb54c3683a5e352bdb4",
+      "knowledge/index.md": "79539834ce3a8a6f92671473c37ead8845bf4e22a6760a7813996fd201b9db2f",
+      "knowledge/knowledge-map.md": "ad914fdf365eb1cbb6b10505bd831d38351e2a3415e41458f4b45cb30b5776e2",
+      "knowledge/pages/wordpress-performance-optimization.md": "77cf2c98b81cab8b16f755374c9e1d9372fdd147acdc8077d50244d905b6e95f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Simply Static 原理、模式、URL/路径设置、Docker 挂载、诊断、主题还原、Font Awesome 和自动化设想的说明；保留静态站点失去动态功能的边界。",
+      "source_and_inference": "插件价格/Pro 功能、主题还原、路径/命令和地区跳转均标为文章背景；未补写未保留配置或命令，也不把地区跳转写成合规方案。",
+      "knowledge_organization": "新页面聚焦插件配置和静态化还原，与性能优化页、WP-CLI 页分工明确，并建立与性能页的双向关联。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-093/backups/index.md",
+      "sha256": "cc5e276436b7ba8c98f4dd47bf5ee3e3f7df40550444f915cb778d6f8ecdcc5f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-093/backups/knowledge-map.md",
+      "sha256": "5b00760af9879108550770dbeeeca77c63f45a4de2fe593fc2ae56a7526d5ea4"
+    },
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-093/backups/wordpress-performance-optimization.md",
+      "sha256": "3fde44d6a0193d407adaf4aa0df295668e6bd35fa5460cf4b18bcb74b5225909"
+    }
+  ]
+}

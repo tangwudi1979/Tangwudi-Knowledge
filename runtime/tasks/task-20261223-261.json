@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-261",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:43:46+08:00",
+  "updated_at": "2026-12-23T23:43:46+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 325《emby系列 为什么我最终选择了emby，而非plex》",
+  "input": {
+    "post_id": "325",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "emby系列 为什么我最终选择了emby，而非plex",
+    "url": "/movie/emby325/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "作者五套 NAS 与两套 Emby 部署环境",
+      "Emby/Plex 4K x265 转码和本地播放边界",
+      "元数据编辑 GUI 的主观差异",
+      "Plex 邀请注册与 Emby 本地账号管理的分享差异"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/emby-playback-selection-and-library-migration.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/emby-playback-selection-and-library-migration.md"
+    ],
+    "page_organization": "在 Emby 播放与迁移页面补充 Emby/Plex 选择依据，保留客户端播放、用户管理和作者环境边界。",
+    "internal_relations": [
+      "Emby/Plex 选择 ↔ Emby 播放链路：客户端和源码输出",
+      "Emby/Plex 选择 ↔ Emby 公开展示：家庭共享与公开展示",
+      "Emby/Plex 选择 ↔ NAS 选型：多套 NAS 与媒体库分布"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Emby 页面补充 Emby/Plex 选择，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_157": true,
+      "map_count_254_157": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "dfdc8c1512091c6fae0b00815f3dce994be7a1d727d6649819fa1eeb28823a4e",
+    "knowledge_file_sha256": {
+      "knowledge/pages/emby-playback-selection-and-library-migration.md": "73028b35fa3b36d1788420dde702443743a8401a179034906f6d589c29280c16",
+      "knowledge/knowledge-map.md": "45b20025dd25461fa13f35d28d86bb4a62bf5d079d4f1497e1d69cb843e01f87"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对五套 NAS、Emby/Plex 转码、GUI/元数据、用户管理和作者选择的说明；未补写未保留的性能数据或客户端截图。",
+      "source_and_inference": "明确将转码、GUI 和用户管理判断限定为作者环境和主观偏好，未把 Emby 写成所有用户的唯一选择。",
+      "knowledge_organization": "将 Emby/Plex 比较并入 Emby 播放/迁移页面，保持同一主题连续。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-261/backups/knowledge-map.md",
+      "sha256": "62929d15f92c05a4863a33c60a31fdc891cdef14c5b0be9789e32350c7014aad"
+    },
+    {
+      "original": "knowledge/pages/emby-playback-selection-and-library-migration.md",
+      "backup": "runtime/tasks/task-20261223-261/backups/emby-playback-selection-and-library-migration.md",
+      "sha256": "9de158df32b752c2130e334ffe46895ee6d9833de366354eae721a12f53c933e"
+    }
+  ]
+}

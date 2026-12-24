@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-238",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:17:24+08:00",
+  "updated_at": "2026-12-23T23:17:25+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 743《搭建tailscale DERP server(中继服务器)之傻瓜书》",
+  "input": {
+    "post_id": "743",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建tailscale DERP server(中继服务器)之傻瓜书",
+    "url": "/technology/skill743/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Go 环境、GOPROXY 与 DERP 服务安装",
+      "域名/TLS 证书、443 与非443、acme.sh fullchain 和反向代理边界",
+      "verify-clients、STUN 3478、systemd 和更新维护",
+      "Access Controls Region ID、DERP 健康检查与家庭宽带映射"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/tailscale-virtual-networking-and-derp.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/tailscale-virtual-networking-and-derp.md"
+    ],
+    "page_organization": "在虚拟组网页面补充自建 DERP 的安装、证书、端口、ACL 和监控边界，保留与 936 使用场景的连续关系。",
+    "internal_relations": [
+      "Tailscale DERP ↔ Uptime/Bark 监控：DERP 健康检查与告警",
+      "Tailscale DERP ↔ 宝塔/Nginx 反向代理：TLS 终止方式",
+      "Tailscale DERP ↔ 家庭宽带映射：内网 DERP 的端口条件"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有虚拟组网页面补充 DERP 自建、ACL 和健康检查，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_149": true,
+      "map_count_231_149": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "3b2c9d246930bba83682214d64dc378d154e710718710780b770b301ea43fce2",
+    "knowledge_file_sha256": {
+      "knowledge/pages/tailscale-virtual-networking-and-derp.md": "cf6e4be96c4915c7ac8759552c9b0330c8ef2a9d39d7d28a7e2396c6ec95868f",
+      "knowledge/knowledge-map.md": "eaeb2cdb06614b6911009b0fefbea47ec08b6193ecbabe326094b472d9fcd3be"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Go/GOPROXY、DERP、域名/TLS、443/非443、acme.sh fullchain、verify-clients、systemd、Region ID、STUN 和健康检查的说明；未补写未保留命令与 ACL JSON。",
+      "source_and_inference": "将国内 VPS 备案/端口限制、家庭宽带映射和证书要求保留为作者环境经验，未写成所有部署的固定前提。",
+      "knowledge_organization": "将 DERP 部署并入已有虚拟组网页面，避免拆成重复网络文章。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-238/backups/knowledge-map.md",
+      "sha256": "323781ea662d6b53ca76901ce72eac69644a40b743ec130311cfd23f7e96eb1d"
+    },
+    {
+      "original": "knowledge/pages/tailscale-virtual-networking-and-derp.md",
+      "backup": "runtime/tasks/task-20261223-238/backups/tailscale-virtual-networking-and-derp.md",
+      "sha256": "4794e47aabd6d2c20f0e4d7dacc77ecfe45dfb699dbdc6745bfd6359383700aa"
+    }
+  ]
+}

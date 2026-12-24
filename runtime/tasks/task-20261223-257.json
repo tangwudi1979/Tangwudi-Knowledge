@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-257",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:40:38+08:00",
+  "updated_at": "2026-12-23T23:40:39+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 370《为什么需要以及如何搭建家庭数据中心？》",
+  "input": {
+    "post_id": "370",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为什么需要以及如何搭建家庭数据中心？",
+    "url": "/technology/homedatacenter370/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "从 HTTPS 发布需求到完整家庭数据中心的发展动因",
+      "家庭硬件性能/电费优势与停电/断网、云上容灾",
+      "Cloudflare 不备案与国内 CDN/备案两条路线",
+      "备案/未备案双域名、虚拟组网回源和免费内部组件原则"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md"
+    ],
+    "page_organization": "在家庭数据中心页面补充建设动因、域名/CDN 路线和容灾，连接整体架构、出口和访问链路。",
+    "internal_relations": [
+      "建设动因 ↔ 家庭数据中心访问链路：域名/CDN/反代路径",
+      "建设动因 ↔ 多拨/出口：公网 IP 与源站条件",
+      "建设动因 ↔ 虚拟组网：无公网 IP 的云主机回源"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有家庭数据中心页面补充建设动因、域名/CDN 与容灾，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_156": true,
+      "map_count_250_156": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "9f3c77d0c33dc77522c0daa0ab5249ab001509b451298c4870192543be5e50b7",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md": "65422b4f29e1a13fe0821307dba48ebae282aef8a622a9c987292d768aeed771",
+      "knowledge/knowledge-map.md": "adc20802ab7d8f043e510a5ff70cbdac560bc8f55399664cf773d82ee619f388"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对建设动因、性能/电费、停电/容灾、Cloudflare/国内 CDN、备案/双域名、虚拟组网回源和免费组件原则的说明；未补写未保留的脚本或配置。",
+      "source_and_inference": "将 Cloudflare 体验、备案成本、家庭性能和免费偏好保留为作者观察，未写成所有地区/用户的普遍结论。",
+      "knowledge_organization": "将建设动因并入家庭数据中心应用地图，保持整体架构与专题文章的层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-257/backups/knowledge-map.md",
+      "sha256": "0b35a7baa76b9f8c767a0c8034f9ee5fb5fcf042ab577b045b05ca79e03f766e"
+    },
+    {
+      "original": "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "backup": "runtime/tasks/task-20261223-257/backups/home-datacenter-architecture-and-application-map.md",
+      "sha256": "4e9633e6cd6fcaa705f5a5d4f1ab5b7a594f3107900a2a38fd15211b8d894573"
+    }
+  ]
+}

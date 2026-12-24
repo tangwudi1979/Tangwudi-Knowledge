@@ -79,3 +79,4 @@ Cloudflare 提供的几种控制手段有不同边界：
 - [Cloudflare AI Search 与托管式 RAG：能力与边界](./cloudflare-ai-search-managed-rag.md)：该页说明 Search、Chat 的检索与生成机制及产品能力；本页进一步说明这些能力如何经接口、MCP 和 Agent 发现机制提供给外部调用方。
 - [博客知识库实践：AI Search 接入、索引维护与个人知识库决策](./blog-ai-knowledge-base-practice.md)：该页记录摄入成本、索引维护和作者最终保留为个人知识库的决定；本页展开公开供给时的查询成本、内容暴露和访问控制边界。
 - [边缘图片 API 的访问控制与缓存策略](./edge-image-api-access-control-and-caching.md)：该页记录随机图片 API 面对公开调用、滥用、KV 限流、WAF 和 DDoS 的实践；本页记录 AI 知识库公开接口的访问控制、内容暴露和查询成本，两者都是公开 API 治理的具体案例，但保护对象和资源消耗机制不同。
+- [Model Context Protocol（MCP）：AI 应用与外部能力的标准化连接](./model-context-protocol.md)：该页说明 MCP 的 Client/Server 架构、Tool/Resource/Prompt 能力描述以及 AI 应用能力调用的通用背景；本页记录 Cloudflare AI Search 将知识库作为 MCP 服务对外开放的具体实践和治理边界。

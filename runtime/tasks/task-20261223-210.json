@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-210",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:25:10+08:00",
+  "updated_at": "2026-12-23T22:25:25+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 7416《通过cloudflare的Origin Rules解决建站有公网IP却没有合法的80、443端口的问题》",
+  "input": {
+    "post_id": "7416",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "通过cloudflare的Origin Rules解决建站有公网IP却没有合法的80、443端口的问题",
+    "url": "/technology/skill7416/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "家庭宽带/未备案云主机无法使用 80/443 的建站场景",
+      "国内 CDN 源站端口/回源 Host 与 Cloudflare 默认 DNS 代理的差异",
+      "Cloudflare Origin Rules 覆盖回源目标端口、Host/SNI/DNS 等参数",
+      "Origin Rules 需要 Cloudflare DNS、国内速度受海外节点影响",
+      "有公网 IP 的 Origin Rules 与无公网 IP 的 Tunnel 方案对比"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-platform-and-access-paths.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-platform-and-access-paths.md"
+    ],
+    "page_organization": "将 Origin Rules 非标准源站端口并入 Cloudflare 平台/接入路径页面，与回源方式、Tunnel 和 SSL 模式形成完整主题。",
+    "internal_relations": [
+      "Origin Rules ↔ Cloudflare 回源：目标端口/Host/SNI",
+      "Origin Rules ↔ Tunnel：有公网 IP 与无公网 IP 方案对比",
+      "Origin Rules ↔ 国内访问：海外节点/备案边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向补充 Origin Rules 非标准回源端口、Tunnel 对比和国内速度边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_133": true,
+      "map_count_133_133": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "e79bc51c6f1162952d3ac64bdfe56a44b7c665b064fb185c273b4cae473e7fa1",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-platform-and-access-paths.md": "9d805d9e5e8146a17c659ce882447ead93b65a6c14febab9ea3e86f73ac2604d",
+      "knowledge/knowledge-map.md": "ede6d3b10e85633d82ab2bf6af7dc6513892bb2a0d531d3bba267293100838aa"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 80/443 端口问题、CDN 源站、Origin Rules 目标端口/Host/SNI、Tunnel 对比和国内速度边界的说明；保留端口/网络环境背景。",
+      "source_and_inference": "未补写未保留的规则/截图；未把 Origin Rules 写成改善国内速度的方案，也未把速度对比写成普遍结论。",
+      "knowledge_organization": "增量并入 Cloudflare 平台/接入路径页面，与回源方式、Tunnel 和 SSL 模式形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-platform-and-access-paths.md",
+      "backup": "runtime/tasks/task-20261223-210/backups/cloudflare-platform-and-access-paths.md",
+      "sha256": "0898f45ba350b52fbd7485130f60572de021a9cafa814ca3b0b960936f0e7fc7"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-210/backups/knowledge-map.md",
+      "sha256": "222b5a03ce00c80028208339bb8b6bb54eac0cc3d419edfe8e938827d425ef10"
+    }
+  ]
+}

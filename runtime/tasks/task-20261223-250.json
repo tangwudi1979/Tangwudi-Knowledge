@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-250",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:31:13+08:00",
+  "updated_at": "2026-12-23T23:31:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 436《家庭数据中心-运维工具篇》",
+  "input": {
+    "post_id": "436",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭数据中心-运维工具篇",
+    "url": "/technology/homedatacenter436/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "CLI/Web 与集中式/分散式运维模型",
+      "Electerm/Termius 的跨平台、同步、SFTP 和移动端差异",
+      "浏览器书签同步、虚拟组网固定访问和远程桌面",
+      "DBeaver/phpMyAdmin 与 Win 运维虚拟机边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md"
+    ],
+    "page_organization": "在家庭数据中心页面补充运维终端和工具链，连接集中堡垒机、分散终端和虚拟组网。",
+    "internal_relations": [
+      "运维工具 ↔ Next-terminal：集中式堡垒机路线",
+      "运维工具 ↔ 虚拟组网：分散终端的固定访问",
+      "运维工具 ↔ 家庭数据中心访问流程：管理入口与公网发布边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有家庭数据中心页面补充运维工具链，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_155": true,
+      "map_count_243_155": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "34116ab7eed5dc4dc51c1b4480e2abbcf54a6cb29d734cd060685803fd40d37c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md": "9eaf9194097a619bccb33c8f56c7c9d4e53dd491c90915275f8bd322775b743f",
+      "knowledge/knowledge-map.md": "aef3e307c3535ff1df3d5d1bae6ec45b1ee368e08a8d9a7f99ab25e7fe5b1cd9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 CLI/Web、集中/分散、Electerm/Termius、浏览器同步、虚拟组网、DBeaver 和 Win 运维机的说明；未补写未保留的软件配置。",
+      "source_and_inference": "将作者对客户端价格、移动端和复杂操作终端的偏好保留为个人经验，未把工具组合写成通用标准。",
+      "knowledge_organization": "将运维工具并入家庭数据中心应用地图，避免单独拆出重复运维页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-250/backups/knowledge-map.md",
+      "sha256": "59c0af74a2682dfe13480315a7aec55405cb8717782667924f88a3f42d6772c2"
+    },
+    {
+      "original": "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "backup": "runtime/tasks/task-20261223-250/backups/home-datacenter-architecture-and-application-map.md",
+      "sha256": "5baf0f711e95fc564d44490c5d095784ace31514814fa3e936fee5af4af37313"
+    }
+  ]
+}

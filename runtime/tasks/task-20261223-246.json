@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-246",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:25:44+08:00",
+  "updated_at": "2026-12-23T23:25:45+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 488《家庭数据中心-应用发布之反向代理篇（下）》",
+  "input": {
+    "post_id": "488",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭数据中心-应用发布之反向代理篇（下）",
+    "url": "/technology/homedatacenter488/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "反向代理按 Host 绑定应用和动态 DNS 前提",
+      "Host 的端口/域名传递方式与空 Host 边界",
+      "X-Real-IP、X-Forwarded-For 和多级代理链路",
+      "WAF/CDN 作为上游与配置代码未保留边界"
+    ],
+    "created_files": [
+      "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建反向代理原理与 Nginx 多站点页面，先纳入 Host/转发头和多层代理，后续并入上下篇概念、部署模式和 PHP 多站点容器。",
+    "internal_relations": [
+      "反向代理原理 ↔ 宝塔/NPM：具体管理方式与通用语义",
+      "反向代理原理 ↔ 家庭数据中心访问链路：入口与 WAF/CDN 层次",
+      "反向代理原理 ↔ Nginx/PHP 多站点：上游应用组织"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增反向代理原理与 Nginx 多站点页面，并更新文章、页面计数和领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_153": true,
+      "map_count_239_153": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "72a92b7073c500192be6735939a09fd3d2ddc3c61f8cd3392e9908c5edbd20dd",
+    "knowledge_file_sha256": {
+      "knowledge/pages/reverse-proxy-principles-and-nginx-multisite.md": "d0e1b33764db8dc86b3317a96ca4f710970099ace82d8c4aa62b8f83d31e8eba",
+      "knowledge/index.md": "415a8643237f281fbbec5a46fcb384b7d7c98930d27370ff882fb979c8bd5554",
+      "knowledge/knowledge-map.md": "e9ce0f59c642a5cfb8ecb5ed9edcba94a2b824ed41543f0b753bbace37d30cba"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对两个配置问题、三级域名、动态 DNS、Host、X-Real-IP/X-Forwarded-For、多层代理和配置边界的说明；未补写未保留的配置代码。",
+      "source_and_inference": "将作者对 Host 赋值和端口一致的习惯保留为配置经验，未把未验证的第3种 Host 方式写成推荐做法。",
+      "knowledge_organization": "新建反向代理原理页面，聚焦 Host/转发头和多层链路，与面板操作页面区分。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-246/backups/index.md",
+      "sha256": "8e7ef406aff8be150b595fe14327b0e0620ecf7ecf49b53a84b6d00df8e47d39"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-246/backups/knowledge-map.md",
+      "sha256": "027aa27b2de862a386bebfb1107f6a4648adbafa37504ecd26bf23f2dfc47a48"
+    }
+  ]
+}

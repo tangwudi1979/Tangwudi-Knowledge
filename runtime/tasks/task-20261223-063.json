@@ -1,0 +1,76 @@
+{
+  "task_id": "task-20261223-063",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:33:21+08:00",
+  "updated_at": "2026-12-23T15:35:37+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13789《博客架构的第三次优化：WordPress双活节点调整与数据库导入注意事项》",
+  "input": {
+    "post_id": "13789",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "博客架构的第三次优化：WordPress双活节点调整与数据库导入注意事项",
+    "url": "/technology/homedatacenter13789/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新 WordPress 性能优化页面，补充多节点第三次调整",
+    "更新 knowledge/knowledge-map.md 中的多活与数据库导入脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Docker Desktop/Keychain/GUI 不适合无人值守服务器节点的结构性问题",
+      "Mac mini 退为只写与控制节点、两台 Debian 读节点对等冗余",
+      "wordpress.sql 导出、rsync、校验、自动导入和 Bark 通知",
+      "评论由 Cloudflare Worker 多点写入及一致性取舍",
+      "MariaDB 10.11.6/10.11.15 特殊注释解析差异与版本统一",
+      "首页静态化/强制缓存作为边界加固",
+      "控制面清晰、数据单向可控、读节点可扩展的多活完整形态"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "第三次多节点调整直接并入 WordPress 性能优化页的多活架构部分，不另建节点运维碎片页；保留原页面缓存、CDN、静态导出等内容。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充一写两读多节点第三次调整、版本一致性和首页静态化边界。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_53": true,
+      "map_count_53_53": true
+    },
+    "input_record_sha256": "be18196d34e623bcddeaf572147c3d971ecebdf3d090e00abbfcd1cceb60a0ca",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-performance-optimization.md": "bf222fa611a7df4fe9786002f8945ef50deb9ff54e068f61a83b501d721c86bd",
+      "knowledge/knowledge-map.md": "c621d5e01d00490996d24f6e405ec3f8bede568ad46297c96e09002da067fd95"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Mac mini 节点问题、写读职责、rsync/导入、评论写入、MariaDB 版本和首页静态化的说明。",
+      "source_and_inference": "明确是作者个人多节点实践，保留版本/环境背景；未写成通用高可用规范。",
+      "knowledge_organization": "并入既有性能优化页的多活部分，不拆成节点、SQL 导入等碎片页；保留原性能知识。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-063/backups/wordpress-performance-optimization.md",
+      "sha256": "c3ed7e44ae3180973e0798561e292a853596c7139c6cb3697b049b01c4cc185e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-063/backups/knowledge-map.md",
+      "sha256": "fb0dfd85c11adbe2b37ff612910a3f7bafc5b7b5741fa830965922a7c1093b33"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-152",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:19:08+08:00",
+  "updated_at": "2026-12-23T21:19:20+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12289《适用于家庭环境的威联通(QNAP)可扩展且兼顾高性价比存储方案》",
+  "input": {
+    "post_id": "12289",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "适用于家庭环境的威联通(QNAP)可扩展且兼顾高性价比存储方案",
+    "url": "/technology/homedatacenter12289/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "家庭大容量 NAS 的盘位、扩展接口、硬盘单价和分阶段采购取舍",
+      "群晖/威联通官方扩展柜与 USB 扩展方案的比较",
+      "威联通 TR-004、TL-D800C、TS-564/TS-453Bmini/TVS-951N 等组合案例",
+      "机械硬盘容量价格档位和分阶段升级思路",
+      "TR-004 初始化、存储池/卷、RAID 和共享文件夹边界"
+    ],
+    "created_files": [
+      "knowledge/pages/qnap-nas-storage-expansion.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建家庭 NAS 存储扩展页面，聚焦盘位/扩展柜/硬盘采购；与群晖休眠、Emby 媒体库和家庭网络页面形成存储基础设施关联。",
+    "internal_relations": [
+      "NAS 扩展 ↔ Emby 媒体库：媒体资源增长与存储容量",
+      "NAS 扩展 ↔ 群晖休眠：不同品牌/存储维护主题"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 QNAP NAS 扩展、硬盘采购和 TR-004/TL-D800C 初始化边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_106": true,
+      "map_count_106_106": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "133b89ebc101c6d26b7346119a541c62f7d20e6f0403048c15442ef169247130",
+    "knowledge_file_sha256": {
+      "knowledge/pages/qnap-nas-storage-expansion.md": "fd60c24f5e1a5d4164795d8a56492e9185b589a7529dededd6fa504d799024be",
+      "knowledge/index.md": "9d5995269dbbcff9d1b394bcdf4c87db73eb0a46200074ce743777b52c25e9b8",
+      "knowledge/knowledge-map.md": "f20c2fa75dbecfdbc568c915e8876827b3f68756ea117fee0ab01937991a823f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 NAS 方案、硬盘采购、群晖/威联通扩展柜、TS-564 组合、个人案例和 TR-004 初始化的说明；保留价格/型号时间背景。",
+      "source_and_inference": "未补写未保留的截图和兼容矩阵；未把作者价格、容量和售后体验写成当前采购保证。",
+      "knowledge_organization": "新建 NAS 扩展页，与群晖休眠、Emby 媒体库和家庭网络页面形成存储层关联，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-152/backups/index.md",
+      "sha256": "331b0e818e80fb5efbe87ee7299925cc57174bfef947a470419304cb11331f9b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-152/backups/knowledge-map.md",
+      "sha256": "e40460bd70447223e318f486d4c3ff592809b185eb660ce939e61f0b5502ca63"
+    }
+  ]
+}

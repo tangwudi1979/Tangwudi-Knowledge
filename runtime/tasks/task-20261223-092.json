@@ -1,0 +1,93 @@
+{
+  "task_id": "task-20261223-092",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:33:41+08:00",
+  "updated_at": "2026-12-23T16:35:04+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13434《用 Cloudflare Worker 解决 WordPress 多活架构中的评论同步难题》",
+  "input": {
+    "post_id": "13434",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "用 Cloudflare Worker 解决 WordPress 多活架构中的评论同步难题",
+    "url": "/technology/homedatacenter13434/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 多活、评论链接和邮件页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 多活中评论作为不可控写入的读写分离难点",
+      "跨域写入、反向代理回写和 Cloudflare Worker 中转三种方案的取舍",
+      "Worker 单点写入主节点、从节点备用/观测和主题评论入口差异",
+      "Worker 双写的主节点 await、从节点 ctx.waitUntil 和冗余/复杂度边界",
+      "评论 ID、审核状态、回复关系不同步和低评论量手动整库同步的阶段性方案",
+      "Worker → Flask Webhook → 本地 Bark 脚本的通知隔离与扩展",
+      "第三方评论系统与原生 WordPress 在数据控制、迁移性和一致性上的比较"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-multinode-comment-sync-worker.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/wordpress-multinode-comment-sync-worker.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/wordpress-internal-ip-comment-reply-links.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-internal-ip-comment-reply-links.md"
+    ],
+    "page_organization": "新建 WordPress 多活评论同步页面，承载 Worker 中转/双写、评论 ID/审核状态和通知链路；与评论链接页、WordPress 性能页和邮件控制页分工，不把评论写入塞入架构总览页。",
+    "internal_relations": [
+      "WordPress 多活评论同步 ↔ 评论链接 URL 一致性：评论写入/ID 与链接展示",
+      "WordPress 多活评论同步 ↔ WordPress 性能优化：评论写入与多活架构",
+      "WordPress 多活评论同步 ↔ WordPress 邮件控制：评论通知的不同路径"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增 Worker 评论中转/双写、评论 ID/审核状态和 Webhook 通知主题，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_72": true,
+      "map_count_72_72": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "fb7fd3b3b0ade7d5dd7289941f22af972ede97f926afb03c89d8a58f4a1e3209",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-multinode-comment-sync-worker.md": "9c8af4eeb37141a69cf0bd0f24cc9f2680eab065cd6bfae63f78f1d02720d7dc",
+      "knowledge/index.md": "cc5e276436b7ba8c98f4dd47bf5ee3e3f7df40550444f915cb778d6f8ecdcc5f",
+      "knowledge/knowledge-map.md": "5b00760af9879108550770dbeeeca77c63f45a4de2fe593fc2ae56a7526d5ea4",
+      "knowledge/pages/wordpress-internal-ip-comment-reply-links.md": "dc689e38f0c74b273190aa0a88f28d675f1856ce14b51287b0c008dd14b53cec"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对跨域/反代/Worker 方案、单点写入、双写、评论 ID/审核状态、手动同步、Webhook/Bark 通知和第三方评论比较的说明；保留作者只实现 admin-ajax 的限定。",
+      "source_and_inference": "当前输入未保留完整 Worker/Flask/Bark 代码，未补写实现；Worker 双写不写成强一致，评论量少时手动同步保留阶段性与低评论量边界。",
+      "knowledge_organization": "新页面聚焦评论写入与同步，与评论链接页、多活架构页和邮件通知页形成相邻层次；不重复创建评论 URL 或邮件控制页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-092/backups/index.md",
+      "sha256": "f42da4483ac411827121382a8e83d560913693a4d7a7b2c74c7ad540421b273e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-092/backups/knowledge-map.md",
+      "sha256": "cf0de80d8e09efede46dc386ea0a8c764abb954ac12d925cfa6580bd1c40afe6"
+    },
+    {
+      "original": "knowledge/pages/wordpress-internal-ip-comment-reply-links.md",
+      "backup": "runtime/tasks/task-20261223-092/backups/wordpress-internal-ip-comment-reply-links.md",
+      "sha256": "5700bef24140259710444ef43e9722a2a6b839740144e6c0e29bcdb96cc48c33"
+    }
+  ]
+}

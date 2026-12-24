@@ -1,0 +1,100 @@
+{
+  "task_id": "task-20261223-071",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:53:19+08:00",
+  "updated_at": "2026-12-23T15:54:36+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13704《佛教理论系统梳理（一）：从兴趣到理性理解佛教》",
+  "input": {
+    "post_id": "13704",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "佛教理论系统梳理（一）：从兴趣到理性理解佛教",
+    "url": "/technology/innerlight13704/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与既有佛教理论页面的增量整合",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "作者从精神世界培养出发理解佛教的动机，以及“不要求盲信、强调观察和验证”的表述",
+      "佛教与科学在观察、实践、验证三个环节的对照及方法论差异",
+      "缘起、业力与系统论的多因、互依和反馈类比",
+      "禅修、正念与现代心理学、CBT和神经科学研究的作者式概述及证据边界",
+      "佛教伦理从内在觉察到社会关系的展开",
+      "科学与佛教各自优势、局限和互补关系的明确边界"
+    ],
+    "created_files": [
+      "knowledge/pages/buddhism-and-science-dialogue.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/buddhism-and-science-dialogue.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/buddhist-theory-awakening-tree.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/buddhist-theory-awakening-tree.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md"
+    ],
+    "page_organization": "新建“佛教与科学的对话”页面承载方法论比较和边界讨论；与“觉醒之树”理论页、“缘起性空”本体论页和“系统视角”页分别建立层次关系，不把佛教与科学混为同一知识体系。",
+    "internal_relations": [
+      "佛教与科学对话 ↔ 佛教理论觉醒之树：前置方法论比较与后续佛教内部体系",
+      "佛教与科学对话 ↔ 缘起性空：比较中的缘起概念与专门本体论澄清",
+      "佛教与科学对话 ↔ 系统视角：缘起/业力与系统论、反馈机制的实质对照"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向新增佛教与科学对话主题，并更新领域脉络和全局计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_57": true,
+      "map_count_57_57": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b1560674dbc7816f2df002621265e7d266ea94007a5698b98da1c43a401d7198",
+    "knowledge_file_sha256": {
+      "knowledge/pages/buddhism-and-science-dialogue.md": "7a4b0259a4210812858247f10f005a4cc8dda9607666194874745255071ad680",
+      "knowledge/index.md": "e64f697f90526af520309313ef8f3d2155404542d4bc9c9974e510e50f08efa9",
+      "knowledge/knowledge-map.md": "4c5a8efd2df86f33d165b5ff020b59783a8d1e7ebaf9b48637a238886bd03d85",
+      "knowledge/pages/buddhist-theory-awakening-tree.md": "90d8e4e8f785f5f12998abddb002b801208562935170b4899329c98ad266b2dd",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md": "28660318ddcdb88e542666df1925f3fe95ee747cd6f9b02486de66c55164f01e"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对佛教兴趣、方法论比较、缘起与业力、禅修与正念、伦理及界限的论述；保留作者对科学与佛教关系的限定。",
+      "source_and_inference": "明确将原文中的心理学、神经科学和系统论说法标为作者概述而非已核实研究；没有把佛教与科学简单等同，也未补写文献或实验细节。",
+      "knowledge_organization": "作为佛教系列的前置比较页，与觉醒之树和缘起性空分工清楚；只在系统视角页补充直接相关的对照链接。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-071/backups/index.md",
+      "sha256": "51a9ed5e499d0bf31ed022aabdd1de9e86f89373048e526c2ec229afb08f3e7f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-071/backups/knowledge-map.md",
+      "sha256": "dc64ea171f41065adb6db6daba988c964ef9575651b78181f3a8739a4a1b146c"
+    },
+    {
+      "original": "knowledge/pages/buddhist-theory-awakening-tree.md",
+      "backup": "runtime/tasks/task-20261223-071/backups/buddhist-theory-awakening-tree.md",
+      "sha256": "831d29b5eeefd5894bafde87042aae109a70dfa0b95182cfd6bd16aec675607e"
+    },
+    {
+      "original": "knowledge/pages/systems-thinking-from-parts-to-whole.md",
+      "backup": "runtime/tasks/task-20261223-071/backups/systems-thinking-from-parts-to-whole.md",
+      "sha256": "b330bd4145c68e521d10dd1ad9b9036624a68bf1136ca8ca10a32620cb93a0a4"
+    }
+  ]
+}

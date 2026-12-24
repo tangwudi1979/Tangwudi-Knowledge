@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-181",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:41:12+08:00",
+  "updated_at": "2026-12-23T21:41:23+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12252《独立个人博客搭建及避坑指南》",
+  "input": {
+    "post_id": "12252",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "独立个人博客搭建及避坑指南",
+    "url": "/technology/homedatacenter12252/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "建站前确定国内/国外主要读者和域名选择",
+      "动态 WordPress 与静态 Hexo 的功能、成本、缓存和防护取舍",
+      "国内备案/云主机/CDN/评论限制与国外 Cloudflare/免费托管路线",
+      "写作前的内容方向、布局、图床、访问加速和 DDoS 防护准备",
+      "独立博客的金钱/学习/运维成本和知识整理/逻辑/名片/表达收益",
+      "托管平台替代方案和内容持续输出优先"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/personal-blog-setup-and-argon-theme.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/personal-blog-setup-and-argon-theme.md"
+    ],
+    "page_organization": "将独立博客建站指南并入个人博客搭建页面，与断网/备案、个人博客意义和 WordPress/Argon 基础形成完整建站决策链。",
+    "internal_relations": [
+      "建站指南 ↔ 个人博客搭建：方向、动静态和准备顺序",
+      "建站指南 ↔ ICP 备案/静态托管：国内路线约束",
+      "建站指南 ↔ DDoS/CDN：访问加速与安全成本"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充建站方向、动静态、国内/国外、准备顺序、成本和收益边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_121": true,
+      "map_count_121_121": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "6701b1080f99e454e1d7b9c11aa63983fc7fce6b61dc1cccca6b73f2d777f37f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-blog-setup-and-argon-theme.md": "2e7a691e88f9422675a34c0312b71a40f929d8640f7dd98d6af2a4db1f1e0b06",
+      "knowledge/knowledge-map.md": "0ab9f6f6619cb9af3eb8e773ca67c6c267fca078171d08b47c137fe23631cc36"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对建站方向、动静态、国内/国外、写作前准备、加速/防护、成本和收益的说明；保留作者对 Google/Bing 收录差异的未确认猜测。",
+      "source_and_inference": "未把作者对国内/国外搜索收录差异的猜测写成结论；未把独立博客说成唯一或必然盈利的选择。",
+      "knowledge_organization": "增量并入个人博客搭建页面，与断网/备案、个人博客意义和 WordPress/Argon 基础形成完整决策链。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/personal-blog-setup-and-argon-theme.md",
+      "backup": "runtime/tasks/task-20261223-181/backups/personal-blog-setup-and-argon-theme.md",
+      "sha256": "118b6d4d6e621806063b35b164f82afbffccd6502fba78a899ff2f25711343ec"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-181/backups/knowledge-map.md",
+      "sha256": "08126620779c564357f77afdc0718d5e20b86c9bca2e8b2f5ccc64ec8868c285"
+    }
+  ]
+}

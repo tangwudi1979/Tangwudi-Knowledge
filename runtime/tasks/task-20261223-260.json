@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-260",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:43:31+08:00",
+  "updated_at": "2026-12-23T23:43:31+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 331《强大的局部代理工具：proxychains(cli)》",
+  "input": {
+    "post_id": "331",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "强大的局部代理工具：proxychains(cli)",
+    "url": "/technology/skill331/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Proxychains 的 TCP 局部代理和 SOCKS4/5/HTTP/HTTPS 支持",
+      "配置文件、代理地址/端口和命令前调用",
+      "Tailscale/虚拟组网访问家庭代理及 Docker 拉取验证",
+      "strict/dynamic/random 代理链与动态链推荐"
+    ],
+    "created_files": [
+      "knowledge/pages/proxychains-cli-proxy.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Proxychains 页面，聚焦命令行局部代理和代理链；与 Proxifier/gost 和 Docker daemon 代理页面区分。",
+    "internal_relations": [
+      "Proxychains ↔ Proxifier/gost：命令行与桌面/代理链工具",
+      "Proxychains ↔ Docker 镜像拉取代理：daemon 配置与单命令代理边界",
+      "Proxychains ↔ 虚拟组网：云服务器访问家庭代理"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Proxychains 页面，并更新文章、页面计数和领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_157": true,
+      "map_count_253_157": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "9a5ea82a6d1e9339228672ac1c48c7c3409c82fc614248ecc18cab4754c2311f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/proxychains-cli-proxy.md": "a7ff104209a7423c3a04f38d07feff8b819642953785a70a36fa25ed04d4087c",
+      "knowledge/index.md": "b74fbe5ecfc75889eea1dd25be74d15f0a2bd0bf79631facc3d41df908fe94a1",
+      "knowledge/knowledge-map.md": "62929d15f92c05a4863a33c60a31fdc891cdef14c5b0be9789e32350c7014aad"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Proxychains、TCP 重定向、支持协议、配置、虚拟组网、Docker 拉取和三种代理链的说明；未补写未保留的命令和配置。",
+      "source_and_inference": "将作者的 IP 验证、动态链推荐和随机链用途限定为当时环境/经验，未写成所有代理链场景的保证。",
+      "knowledge_organization": "新建 Proxychains 页面，聚焦命令行局部代理，与 Proxifier/gost 和 Docker daemon 代理分开。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-260/backups/index.md",
+      "sha256": "0901acd94a0ade62ce21ecf8ac6178c961ced1775ef9f1a93936868c707141ed"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-260/backups/knowledge-map.md",
+      "sha256": "59191fba4d07ab8d937c4ca67af10026c2f0a272675f23e8e52a364de0251342"
+    }
+  ]
+}

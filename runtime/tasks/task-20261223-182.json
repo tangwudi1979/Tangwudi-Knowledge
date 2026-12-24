@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-182",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:42:07+08:00",
+  "updated_at": "2026-12-23T21:42:17+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11890《家庭宽带IPv6公网地址入向访问解决方案探讨》",
+  "input": {
+    "post_id": "11890",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭宽带IPv6公网地址入向访问解决方案探讨",
+    "url": "/technology/homedatacenter11890/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "IPv4/IPv6 共存期的双栈、6to4、DNS64+NAT64 过渡方案",
+      "IPv6-only 家宽入向访问和访问端 IPv6/CDN 双栈限制",
+      "路由器中心化（OpenWrt+Lucky）与边缘化（VM/LXC/Docker）两种方案",
+      "IPv6 防火墙、反向代理、TLS、WAF 和最小暴露策略",
+      "IPv6 公网地址适合建站/CDN 源站、个人访问更适合 Tailscale 等虚拟组网"
+    ],
+    "created_files": [
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 IPv6 入向访问页面，先承载过渡方案和路由器中心化/边缘化；后续 11882 的 Lucky Docker 网关继续增量补充。",
+    "internal_relations": [
+      "IPv6 入向 ↔ 家庭软路由：OpenWrt/Lucky/防火墙",
+      "IPv6 入向 ↔ Cloudflare Tunnel：公网 IPv6 与加密隧道回源",
+      "IPv6 入向 ↔ Tailscale：暴露公网端口与虚拟组网替代"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 IPv6 过渡方案、路由器中心化/边缘化、安全策略和虚拟组网替代，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_122": true,
+      "map_count_122_122": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "32b364090b6a329ea3410a1ea7e4a2ec9c9287ad39e0a9235b32f82e8625daee",
+    "knowledge_file_sha256": {
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md": "c2e657e4b7efa068082662336e6617239d7c8ba736433f349bb90d8971208734",
+      "knowledge/index.md": "3e1e0a8926f2b9a3d4ee72bf6f504d707205d8a066ef9c79742a154ca64ab977",
+      "knowledge/knowledge-map.md": "8df1e4ac01793a6523dd2324666a1e0f094a9fa3f0bb18c3fa9dc591f250d5eb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对双栈/6to4/DNS64+NAT64、路由器中心化/边缘化、IPv6 防火墙/反代/TLS/WAF 和虚拟组网替代的说明；保留运营商/设备背景。",
+      "source_and_inference": "未补写未保留的配置/截图；未把 IPv6 公网入向写成比虚拟组网更安全，也未把 DNS64/NAT64 写成家庭个人必选。",
+      "knowledge_organization": "新建 IPv6 入向页面，与家庭软路由、Tunnel 和 Tailscale 页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-182/backups/index.md",
+      "sha256": "0de3b7ce48c34488089335315d6be24eed5789eda72891b15ad292bfe2758c98"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-182/backups/knowledge-map.md",
+      "sha256": "0ab9f6f6619cb9af3eb8e773ca67c6c267fca078171d08b47c137fe23631cc36"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-076",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:00:47+08:00",
+  "updated_at": "2026-12-23T16:01:58+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13659《耳熟能详的老歌，为何比流行新歌更耐听？》",
+  "input": {
+    "post_id": "13659",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "耳熟能详的老歌，为何比流行新歌更耐听？",
+    "url": "/technology/innerlight13659/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与声乐、音乐审美和听觉页面关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "作者对老歌更耐听的个人观察，以及对怀旧、产业变化和青春期音乐依赖等解释的承认",
+      "创作目标从长期打磨、打动人心转向短时抓取、制造爆点的作者式分析",
+      "老歌中低音旋律、完整叙事歌词与部分新歌高音副歌、重复歌词的对比",
+      "老歌演唱的情感诉说和制作平衡，与部分新歌音色刺激、修音和强效果的取舍",
+      "HITA《赤伶》等反例及不能按年代一概而论的边界"
+    ],
+    "created_files": [
+      "knowledge/pages/song-durability-and-creation-context.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/song-durability-and-creation-context.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/singing-as-emotional-expression.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/singing-as-emotional-expression.md"
+    ],
+    "page_organization": "新建歌曲耐听性与创作语境页面，承载创作目标、旋律歌词、演唱制作的分析；与“唱歌的本质”页面分别覆盖作品创作和演唱者表达，不拆成歌曲评论碎片页。",
+    "internal_relations": [
+      "歌曲耐听性 ↔ 唱歌的本质：作品创作/制作与演唱者情感表达的互补层次"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向新增歌曲耐听性与创作制作评论，并更新领域概述、知识脉络和全局计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_62": true,
+      "map_count_62_62": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "a47fd82fd91cbab151cae4602dea948a80b70bbae354872631fdd3fca2240924",
+    "knowledge_file_sha256": {
+      "knowledge/pages/song-durability-and-creation-context.md": "fb9b5a4a10338dead5c37d7912592f73790c65f519d8288bd256ddb8f12727d1",
+      "knowledge/index.md": "4c15d395db76d34bdb494a507da3336f6d768acdf24d30c92c93b0bb82601305",
+      "knowledge/knowledge-map.md": "d20b4fdae17c8547dafe43fa27f426e0154d83e305c454efe7aa5dbf68183455",
+      "knowledge/pages/singing-as-emotional-expression.md": "31c904ba8e07d8dd7b8f0e221ef1eec7d0e8ab39407f1ec73845d4c48fbf1852"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对怀旧解释、创作目标、旋律歌词、演唱制作、具体歌曲例子和总结的论述；保留作者个人听歌经验和反例。",
+      "source_and_inference": "把“老歌/新歌”的总体差异标为作者观察而非普遍规律；未把行业周期、制作效果和听感判断写成已核实统计或技术结论。",
+      "knowledge_organization": "新页面与唱歌本质页形成作品/演唱的层次关系，不机械拆成多个歌曲例子页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-076/backups/index.md",
+      "sha256": "93797ce1667336f59d853027a5b02e9260109aeb50f711a57d466645db75511c"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-076/backups/knowledge-map.md",
+      "sha256": "f0ae44afa60726ee6eb0ae1178a93b954d0cec944e51532f82cf3f27d15c19d6"
+    },
+    {
+      "original": "knowledge/pages/singing-as-emotional-expression.md",
+      "backup": "runtime/tasks/task-20261223-076/backups/singing-as-emotional-expression.md",
+      "sha256": "7acff643975582bbb6aa82577fff6b25756825254300a0df66b6b92025e1b532"
+    }
+  ]
+}

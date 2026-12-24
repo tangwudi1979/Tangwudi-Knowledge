@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-110",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:47:14+08:00",
+  "updated_at": "2026-12-23T19:47:56+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13092《优化网站加载速度：通过 Cloudflare Zaraz 实现第三方脚本的云端加载及管理》",
+  "input": {
+    "post_id": "13092",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "优化网站加载速度：通过 Cloudflare Zaraz 实现第三方脚本的云端加载及管理",
+    "url": "/technology/homedatacenter13092/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Cloudflare 边缘脚本、WordPress 性能页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "TBT 与第三方 JavaScript 对页面交互性的影响，PageSpeed/CDN 测速波动",
+      "Cloudflare Zaraz 的云端脚本加载、模板/Custom HTML、触发器、操作和集中管理",
+      "Font Awesome、Umami、Google AdSense、GA4 的迁移步骤和原脚本/缓存清理",
+      "每个脚本独立工具与单工具多操作、子域名共享配置的取舍",
+      "作者 TBT 约710ms→50ms、阻塞资源0ms 的单站点测试边界",
+      "Zaraz 只适合非核心第三方脚本，且不消除隐私/Cookie/广告合规责任"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-zaraz-third-party-scripts.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/cloudflare-zaraz-third-party-scripts.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare Zaraz 页面，承载第三方脚本云端加载、迁移示例和性能边界；与 WordPress 性能页和 Cloudflare Free/Pro 页形成性能机制和套餐能力关联，不写成 Zaraz 操作手册。",
+    "internal_relations": [
+      "Cloudflare Zaraz ↔ WordPress 性能优化：第三方脚本与 TBT",
+      "Cloudflare Zaraz ↔ Cloudflare Free/Pro：脚本管理能力与套餐边界"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Zaraz 第三方脚本云端加载、迁移和性能边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_81": true,
+      "map_count_81_81": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "101df5f81c44936e7b61d5595363cc5ea1f57b8be053577138707e339f4767cd",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-zaraz-third-party-scripts.md": "7ef4cfb4a8ff72a7eca17eafbc643af0b253aa1296a8ee6c1a41605a62fb9e52",
+      "knowledge/index.md": "a7c3c102ccf6b4212ed559271b80a6b3876a1378a92ea7dbd4a32c57aa89a5f8",
+      "knowledge/knowledge-map.md": "af12cdd350185786c02c9a344cf108d52ef3d6767cd5773e671b1beafce2d050"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 TBT、Zaraz 模板/配置、四类脚本迁移、缓存清理、性能结果和适用边界的说明；保留作者单站点测试和 CDN 分数波动提醒。",
+      "source_and_inference": "未补写未保留的界面/配置；免费额度、模板、性能数字和产品行为标为文章背景，未外部核实；明确 Zaraz 不改变第三方脚本隐私责任。",
+      "knowledge_organization": "新页面聚焦第三方脚本云端管理，与 WordPress 性能优化和 Cloudflare 套餐页分工明确，避免重复缓存/APO页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-110/backups/index.md",
+      "sha256": "285c3f89c40af495cdb9775d732cf9d314f846e4686adf0f69946d532aa7e0d8"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-110/backups/knowledge-map.md",
+      "sha256": "723e0d615c24cbd908c57d826ae0c6b36ff7fe7abe8b073afd18ee137136c324"
+    }
+  ]
+}

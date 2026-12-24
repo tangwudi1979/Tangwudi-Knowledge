@@ -1,0 +1,84 @@
+{
+  "task_id": "task-20261223-108",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:52:06+08:00",
+  "updated_at": "2026-12-23T16:53:14+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13116《Cloudflare Pro 深度体验：从 Free 到 Pro，到底值不值得升级？》",
+  "input": {
+    "post_id": "13116",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Cloudflare Pro 深度体验：从 Free 到 Pro，到底值不值得升级？",
+    "url": "/technology/homedatacenter13116/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Cloudflare 套餐、WAF和运维页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Cloudflare Free 与 Pro 在 Anycast IP、TTFB 测速和国内访问上的作者观察",
+      "Pro 加速来源的 PoP 调度、回源和缓存分析及其非受控测试边界",
+      "页面规则、WAF 自定义规则、速率限制和缓存规则配额差异",
+      "Polish、Mirage、Rocket Loader、APO、HTTP/2 优先化和 SXG 的作用与重叠",
+      "Free/Pro 的托管 WAF、自动程序攻击模式、绝对自动流量和 WordPress 优化差异",
+      "HTTP/Web Analytics、WAF 事件日志、DDoS 报告和工单支持的可观测性差异",
+      "静态、轻量动态、WordPress、电商/论坛/API 和高攻击风险站点的升级建议"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-free-vs-pro-tradeoffs.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/cloudflare-free-vs-pro-tradeoffs.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare Free/Pro 取舍页面，承载套餐能力、性能/安全/可观测性和站点类型建议；与 WordPress 性能页、缓存清除页和 Bot 防护页形成套餐视角与机制视角的关联。",
+    "internal_relations": [
+      "Cloudflare Free/Pro ↔ WordPress 性能优化：APO、缓存与本地优化重叠",
+      "Cloudflare Free/Pro ↔ 缓存清除：套餐能力与 APO/缓存边界",
+      "Cloudflare Free/Pro ↔ Bot 防护：自动程序保护与更高阶 Bot Management"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Free/Pro 套餐取舍、TTFB、APO、WAF、Bot 和可观测性，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_80": true,
+      "map_count_80_80": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "c687faee9dc70bf6452e35d026e30d1a4b3e43326421bff68f3fd06b10698ead",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-free-vs-pro-tradeoffs.md": "3fa6f933b099fc7d2b14a484129574b11bdcb1df1095fd163d7fe9d359595b7f",
+      "knowledge/index.md": "285c3f89c40af495cdb9775d732cf9d314f846e4686adf0f69946d532aa7e0d8",
+      "knowledge/knowledge-map.md": "38418bf468590caec200d0ff3e483a8d1c812d601ba6874febdd090c335cd13a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 TTFB 测速、规则配额、Polish/Mirage、Rocket Loader、APO、SXG、WAF、Bot、日志和站点建议的说明；保留作者对国内速度和测试局限的强调。",
+      "source_and_inference": "价格、配额、功能、网络和测速结果均标为文章当时背景；未把作者测速写成受控性能结论，也未把 Pro 写成国内加速或绝对安全保证。",
+      "knowledge_organization": "新页面聚焦 Free/Pro 套餐取舍，与 WordPress 性能页、缓存清除页和 Bot 防护页分工明确，避免重复产品功能介绍。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-108/backups/index.md",
+      "sha256": "0b82b697d42e4e624c7b37ab5f1efb44dace3561049cdd6e7b7d5126337c01c8"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-108/backups/knowledge-map.md",
+      "sha256": "8bb36041efc419fa88dba71fe2dd3ba6e294dbf514df822338be9ebeb8252cd9"
+    }
+  ]
+}

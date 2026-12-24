@@ -1,0 +1,76 @@
+{
+  "task_id": "task-20261223-022",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:35:46+08:00",
+  "updated_at": "2026-12-23T09:36:28+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14713《文化视角看世界（三）：从日本动漫的演化看社会与文化的变迁》",
+  "input": {
+    "post_id": "14713",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "文化视角看世界（三）：从日本动漫的演化看社会与文化的变迁",
+    "url": "/technology/cognition14713/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-022/backups/index.md",
+      "sha256": "a1be8f31a218de8cf1e170c63194774bfd2657ccf615531db5e5667e50e88022"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-022/backups/knowledge-map.md",
+      "sha256": "a7db986cc36e126aab10a21143a08a26b3edc7df6bb9885bf681fb8f3b96a1fe"
+    }
+  ],
+  "planned_changes": [
+    "新建日本动漫演化与社会文化变迁页面",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "80 年代动漫黄金时代的成长叙事与产业条件",
+      "90 年代对力量、责任与自我的反思",
+      "21 世纪少子化、传播变化和 IP 生态带来的多元化",
+      "时代精神与作品表达的关系及其解释边界"
+    ],
+    "created_files": [
+      "knowledge/pages/japanese-anime-evolution-and-social-change.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以日本动漫演化为线索组织一个文化与社会观察页面，不按作品或年份拆分页面。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向新增日本动漫与社会文化变迁页面。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_28": true,
+      "map_count_22_28": true
+    },
+    "input_record_sha256": "69b9f5296813b54a2a58653d3786168aa3966b86e5cf0f94a48ab4f2b4829510",
+    "knowledge_file_sha256": {
+      "knowledge/pages/japanese-anime-evolution-and-social-change.md": "dab2747886303a96c8a75402c3ef1a5f0185134528e5f40849c5bd98a2755b3b",
+      "knowledge/index.md": "15824e6720fc41643a0d944fc6b46c117ac6bbee8fb8a08568cd2fe5a24d24e2",
+      "knowledge/knowledge-map.md": "2bbd6fb723471bfb7cbf5ed02d79546545e6811146c1841c67e4b62337c9773d"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对黄金时代、90 年代转变和 21 世纪多元生态的论述。",
+      "source_and_inference": "保留作者文化观察的解释性质，未写成严格因果或产业统计结论。",
+      "knowledge_organization": "主题独立，归入认知、文化与社会理解方向；未强行与其他页面建立关联。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

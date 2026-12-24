@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-112",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:49:05+08:00",
+  "updated_at": "2026-12-23T19:49:53+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12964《HAProxy 实战教程：多场景部署与常用功能配置解析》",
+  "input": {
+    "post_id": "12964",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "HAProxy 实战教程：多场景部署与常用功能配置解析",
+    "url": "/technology/homedatacenter12964/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Roxy-WI/HAProxy 页面的关系",
+    "按知识组织原则增量更新同一主题页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "HAProxy 的 L4/L7、调度算法、健康检查、SSL 终止、会话保持和高并发定位",
+      "HAProxy 与 Nginx、LVS、Apache、Keepalived、Pen/Balance 的作者比较",
+      "APT/源码与 Docker 部署在性能、稳定性、端口映射、TCP/UDP 和调试上的取舍",
+      "VIP、Server、Backend、健康检查、会话保持、TCP/UDP/HTTP、连接复用、SNAT 和 SSL offload 概念",
+      "haproxy.cfg 的 global/defaults/frontend/backend 结构、ACL、stats 页面和常用工具",
+      "HAProxy 可独立使用，Roxy-WI 只是可选 GUI"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/roxy-wi-haproxy-management.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/roxy-wi-haproxy-management.md"
+    ],
+    "page_organization": "将 HAProxy 实战内容并入 Roxy-WI/HAProxy 页面，先讲 HAProxy 本身，再讲图形化管理；保留两篇文章的部署/使用边界，不另建重复负载均衡页。",
+    "internal_relations": [
+      "HAProxy 实战 ↔ Roxy-WI 管理：负载均衡器本身与图形化管理层"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 HAProxy 基础、部署、配置概念和常用工具，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_82": true,
+      "map_count_82_82": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "246a58694ff09f4091ee9dd79a9c8865ecf3803030988ab9bad5e3850235fa35",
+    "knowledge_file_sha256": {
+      "knowledge/pages/roxy-wi-haproxy-management.md": "5eee5517bafe46de1e89a810ce1f5140198d2c19f2f57cf16a8c8ca671a5edd5",
+      "knowledge/knowledge-map.md": "323e3b25fe53022e79ef9d22cc8173bccbf651fbb75f22ea6c379188a78d07cd"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 HAProxy 定位/比较、部署方式、负载均衡概念、配置结构和常用工具的说明；保留作者对产品比较和 GUI 工具的观点。",
+      "source_and_inference": "未补写未保留的完整配置和命令；性能/产品比较和配置细节标为文章背景，未外部核实。",
+      "knowledge_organization": "与 Roxy-WI 管理内容合并为 HAProxy 主题，按“负载均衡器本身”和“图形化管理”分层，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/roxy-wi-haproxy-management.md",
+      "backup": "runtime/tasks/task-20261223-112/backups/roxy-wi-haproxy-management.md",
+      "sha256": "80b326f8f8b99a7d2346c42fee18b84dbf2d15b2110d81a6ba59faf154832496"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-112/backups/knowledge-map.md",
+      "sha256": "cd08a4dd2fcb2dc535f136077a252b3aaaec7b0d4e806aa71da265450ec07e00"
+    }
+  ]
+}

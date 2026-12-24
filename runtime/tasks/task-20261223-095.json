@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-095",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:37:32+08:00",
+  "updated_at": "2026-12-23T16:38:15+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13400《数据变更感知到自动导出：构建 WordPress 双活同步自动化运维的最后一跳(已废弃)》",
+  "input": {
+    "post_id": "13400",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "数据变更感知到自动导出：构建 WordPress 双活同步自动化运维的最后一跳(已废弃)",
+    "url": "/technology/homedatacenter13400/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 多活同步自动化页面的关系",
+    "按知识组织原则增量更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 双活下手动导出数据库导致内容不一致的风险",
+      "binlog、触发器、inotify、checksum 与 wp_posts/wp_comments 时间戳检测方案的比较",
+      "wp_posts.post_modified_gmt/post_date_gmt 与 wp_comments.comment_date_gmt 的变更信号",
+      "源码与 Docker MariaDB 的 .my.cnf 凭据管理和只读挂载",
+      "cron 每 5 分钟检测与 systemd/launchd 服务化启停、日志和自动重启",
+      "发布窗口暂停同步、评论待审/批准触发多次同步及已废弃方案的边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "将数据变更感知与自动导出作为历史阶段并入 WordPress 性能优化页，明确标注文章标题中的“已废弃”，不另建会误导为当前方案的独立页面。",
+    "internal_relations": [
+      "数据变更感知自动导出 ↔ WordPress 多活架构：历史同步自动化与后续节点调整"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充已废弃的数据库时间戳变更感知、服务化脚本和同步边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_74": true,
+      "map_count_74_74": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "c290c98087722f583364e8fb66bad7edcb018d693adda7efd400ac0ad36c471a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-performance-optimization.md": "6e6654fc5691b848cc6dd9102cfddea2b0b8a13ad55f40614b151b225b48903f",
+      "knowledge/knowledge-map.md": "2fb5c1805da15489f43fac96761a501493736e97b8f8ad2bd960a61e0ca53189"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对变更检测方案比较、时间戳查询、.my.cnf、Docker 挂载、cron/systemd/launchd、发布窗口和评论状态变化的说明；保留已废弃标记。",
+      "source_and_inference": "未补写未保留的 SQL、脚本和命令；明确只监控两张表的覆盖边界，不猜测废弃原因或把历史方案写成现行推荐。",
+      "knowledge_organization": "并入 WordPress 性能优化页的多活架构阶段，保持与后续第三次调整的先后关系，避免重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-095/backups/wordpress-performance-optimization.md",
+      "sha256": "77cf2c98b81cab8b16f755374c9e1d9372fdd147acdc8077d50244d905b6e95f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-095/backups/knowledge-map.md",
+      "sha256": "64a3e059622d49d9da3f5dc820334c7081396650cb0a18e4d98b9511f58cd042"
+    }
+  ]
+}

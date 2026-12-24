@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-056",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:08:35+08:00",
+  "updated_at": "2026-12-23T15:11:01+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14059《WordPress 邮件机制探索：一次自嗨实验》",
+  "input": {
+    "post_id": "14059",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress 邮件机制探索：一次自嗨实验",
+    "url": "/technology/skill14059/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建 WordPress 邮件机制与多节点发送控制页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 默认 wp_mail 与 PHP mail/系统 MTA 的发送路径",
+      "事件与通知耦合、粒度分散、同步副作用和黑箱投递问题",
+      "专业站点对可控性、可观测性和事件分级的要求",
+      "一写两读多节点架构中的重复通知与节点角色错配",
+      "节点本地常量和 mu-plugin 拦截 wp_mail 的部署级隔离",
+      "验证结果和全量拦截、插件不一致、环境差异等边界"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-mail-control-multinode.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以 WordPress 邮件机制与多节点发送控制为独立主题创建页面；不拆成 wp_mail、mu-plugin 等碎片页，与多节点性能页和请求处理页建立关联。",
+    "internal_relations": [
+      "WordPress 邮件控制 ↔ WordPress 性能优化：一写两读节点架构",
+      "WordPress 邮件控制 ↔ WordPress 请求处理：请求内同步副作用"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向增加邮件机制和多节点发送控制，补充节点角色与邮件职责不匹配问题。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_50": true,
+      "map_count_50_50": true
+    },
+    "input_record_sha256": "21e343cb5586ce12a8c41c441d5e06cc0ab0285841a772a45532834b3c3e0bff",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-mail-control-multinode.md": "144411fa46ec99778c0d521d1c53b55870c999eef97c6510fa931093c53b1bd3",
+      "knowledge/index.md": "01de41e1eab3958710e02d4e60b0bf9b9761ae40bd3217134bbebb57d5cee89f",
+      "knowledge/knowledge-map.md": "666cf1b4e2dd04b1870ed0ba38087560d331ae0a620bdd31435d6ff4ec6ae279"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 wp_mail 默认路径、事件耦合、同步副作用、多节点重复通知、常量和 mu-plugin 隔离的说明。",
+      "source_and_inference": "明确是个人多节点实践，不写成通用邮件架构；保留代码块未完整保留、全量拦截和环境差异边界。",
+      "knowledge_organization": "以节点角色与邮件职责匹配组织，不写成代码教程；与多节点性能和请求处理页关联具体。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-056/backups/index.md",
+      "sha256": "9e55f801df5d8d3baac4343f3b8f1a8aeb6ad3ff6dcd68b964441bc0048ee6c0"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-056/backups/knowledge-map.md",
+      "sha256": "25a31654216620a155309073c5d48ad0f7187fe4ba045f63be31e3cf3a60e54f"
+    }
+  ]
+}

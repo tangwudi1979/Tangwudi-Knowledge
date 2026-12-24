@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-212",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:27:10+08:00",
+  "updated_at": "2026-12-23T22:27:23+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 6719《通过tunnel技术，让无公网IP的家庭宽带也能白嫖cloudflare实现快速建站(推荐)》",
+  "input": {
+    "post_id": "6719",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "通过tunnel技术，让无公网IP的家庭宽带也能白嫖cloudflare实现快速建站(推荐)",
+    "url": "/technology/skill6719/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Cloudflare Tunnel 无公网 IP/无 443 端口建站原理",
+      "Zero Trust Free 初始化、Tunnel/connector 创建和 Docker 部署",
+      "Public Hostname 子域/域名、HTTP Type、内网 IP/端口和 Nginx server_name",
+      "腾讯云/家庭内网 connector URL 差异和国内访问/备案边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-zero-trust-access.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-zero-trust-access.md"
+    ],
+    "page_organization": "将 Cloudflare Tunnel 快速建站并入 Zero Trust 页面，与 connector/Public Hostname、Routes/Access 和主备接管形成完整主题。",
+    "internal_relations": [
+      "Tunnel 建站 ↔ Zero Trust：connector/Public Hostname",
+      "Tunnel 建站 ↔ Origin Rules：无公网 IP 与有公网 IP 端口方案",
+      "Tunnel 建站 ↔ 国内访问/备案：速度与合规边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向补充 Tunnel 无公网 IP 建站、connector URL/Host 和国内访问边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_134": true,
+      "map_count_134_134": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "334dd293c183851990dfa4faccb741fdd7fec8b49b41f73027280257f229b0e9",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-zero-trust-access.md": "aed9e4812adc98acf7b68c0dc4d0feff49a5732583938b78e4c40bcc46bc02b2",
+      "knowledge/knowledge-map.md": "d8d7fb99648254e64e9a108b5714132d98f6d38d74bf9662538eb9abe7f4133c"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Zero Trust Free、Tunnel/connector、Public Hostname、内网 URL/Host 和国内访问边界的说明；保留命令/截图未保留边界。",
+      "source_and_inference": "未补写未保留的 Docker 命令；未把 Tunnel 写成国内访问一定快，也未忽略后端 Nginx server_name/Host 匹配。",
+      "knowledge_organization": "增量并入 Zero Trust 页面，与 connector/Public Hostname、Routes/Access 和主备接管形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-zero-trust-access.md",
+      "backup": "runtime/tasks/task-20261223-212/backups/cloudflare-zero-trust-access.md",
+      "sha256": "c40bb2b5a852bcd749b25ea401e1f15ee40372c7a144b0a0a94c39f240734e5b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-212/backups/knowledge-map.md",
+      "sha256": "db16d2d748a39fd8d83fdc7f0c26906c3d9df7d0e509033008d5a8000bb7ce70"
+    }
+  ]
+}

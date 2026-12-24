@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-014",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:54:32+08:00",
+  "updated_at": "2026-12-23T08:54:44+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14823《服务正常，页面却未必正常：一次 WordPress 前端故障排查》",
+  "input": {
+    "post_id": "14823",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "服务正常，页面却未必正常：一次 WordPress 前端故障排查",
+    "url": "/technology/homedatacenter14823/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-014/backups/index.md.bak",
+      "sha256": "d989089ac98ffbd6dc31f50466dcbd24a197ff74727c625c37d2c1a7938431e4"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-014/backups/knowledge-map.md.bak",
+      "sha256": "95196dfe3da633d0a6ce1c42a882de83862bf949b52bfc58ad836f1b7d11a8e6"
+    },
+    {
+      "original": "knowledge/pages/wordpress-request-processing-and-performance.md",
+      "backup": "runtime/tasks/task-20261223-014/backups/wordpress-request-processing-and-performance.md.bak",
+      "sha256": "494e15fbed0e5e27e49733291015bf07ccc8de8e2271d793264d656feaf8f860"
+    },
+    {
+      "original": "knowledge/pages/web-page-lifecycle-from-full-reload-to-spa.md",
+      "backup": "runtime/tasks/task-20261223-014/backups/web-page-lifecycle-from-full-reload-to-spa.md.bak",
+      "sha256": "ce6c3c559aa7439ce34123e4578483b12cb5bf63351a8ed960eaa82440d42050"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "博客监控从VPS单一视角演进到204探活、Cloudflare多区域检查和Bark/邮件告警",
+      "服务端/DNS/健康检查正常但外部浏览器页面失败的现象",
+      "WP Editor.md前台资源使用家庭内网地址导致权限提示和蜂窝网络卡顿的根因",
+      "CDN资源切换的恢复验证及未查明原始CDN异常",
+      "自动化监控与真实用户体验测试的互补边界"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md",
+      "knowledge/pages/web-page-lifecycle-from-full-reload-to-spa.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "故障经过与监控边界构成独立WordPress运维页面，并与服务端请求、浏览器生命周期页面建立互补关系。",
+    "internal_relations": [
+      "wordpress-availability-monitoring-and-frontend-incident.md <-> wordpress-request-processing-and-performance.md：服务端响应与浏览器资源加载",
+      "wordpress-availability-monitoring-and-frontend-incident.md <-> web-page-lifecycle-from-full-reload-to-spa.md：页面生命周期中的外部资源可达性与浏览器安全策略"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress运维方向新增可用性监控与真实前端故障排查实践，并补充跨方向关联。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "e95964fedfb6309ed2a53d79dc2fa5557ba694d68e6b3fe4f4624129499090f2",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md": "d44e321339cc238fe36f2038d7000b92706a17b78fba259a2840d1064ed44ad5",
+      "knowledge/pages/wordpress-request-processing-and-performance.md": "572e06f4ef12d1468cea0a232ccb5979e11ada9f42108b6ecdbef525926648d5",
+      "knowledge/pages/web-page-lifecycle-from-full-reload-to-spa.md": "cffff9338132cdb62eb167b1ac4f5d3516cb90731ae29728c733075f847355c7",
+      "knowledge/index.md": "50a8812c50f7ad846099b8ddf2896b031dce4578b750e2d1009e131706d70ebf",
+      "knowledge/knowledge-map.md": "4d75c63b688a9db6f02c1081d13fd5a01874a8dad367c30948c1aedf7006be79"
+    },
+    "external_sources_introduced": []
+  }
+}

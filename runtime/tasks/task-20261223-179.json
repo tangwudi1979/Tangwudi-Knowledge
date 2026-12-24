@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-179",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:39:18+08:00",
+  "updated_at": "2026-12-23T21:39:30+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11904《使用docker基于nginxWebUI搭建图形化的nginx》",
+  "input": {
+    "post_id": "11904",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于nginxWebUI搭建图形化的nginx",
+    "url": "/technology/docker11904/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "NginxWebUI 的定位和 Docker 预部署/初始目录准备",
+      "反向代理、Stream TCP/UDP、upstream 负载均衡和 root/alias 静态网页",
+      "Let's Encrypt 证书申请/续签、替换文件生效和按域名分文件",
+      "远程服务器管理和配置/证书同步",
+      "NginxWebUI 覆盖常见功能、复杂配置仍需手改 nginx.conf 的边界"
+    ],
+    "created_files": [
+      "knowledge/pages/nginxwebui-graphical-nginx.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 NginxWebUI 页面，聚焦图形化 Nginx 配置和 Docker/负载均衡边界；与 Traefik、家庭 DDoS 防护和 Docker 维护页面形成关联。",
+    "internal_relations": [
+      "NginxWebUI ↔ Traefik：不同负载均衡/反代管理路线",
+      "NginxWebUI ↔ 家庭 DDoS 防护：内部负载均衡和连接数限制",
+      "NginxWebUI ↔ Docker/证书：容器化 Nginx 和证书管理"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 NginxWebUI 图形化管理、Stream/upstream、证书和远程服务器边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_120": true,
+      "map_count_120_120": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "f5b6928fef7c96995bbc32cb2b5abbd56cc7099b9796e865e0ce35246ae2638d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/nginxwebui-graphical-nginx.md": "ec27974358705d0f26b2833bbb03ba2beb21e13f185aa0ce3dda7a7ec2556446",
+      "knowledge/index.md": "88066a525accf0cd6d3e7273ef730e9a1964a08f2223dbfd31eed60572ceaf11",
+      "knowledge/knowledge-map.md": "f4bcb227797ece6da1ff1032dfeb7183c600cbb54cb67a27174c11274b620262"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Docker 预部署、反向代理、Stream、upstream、静态网页、证书、替换文件、远程服务器和适用边界的说明；保留配置未保留边界。",
+      "source_and_inference": "未补写未保留的 Docker 命令/配置；未把 NginxWebUI 写成覆盖 Nginx 全部高级功能，也未把 stream 性能比较绝对化。",
+      "knowledge_organization": "新建 NginxWebUI 页面，与 Traefik、家庭 DDoS 防护和 Docker 维护页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-179/backups/index.md",
+      "sha256": "d761053e3f2cb6ae480b93b2e17903e625c72cfee8b7175cc015305b9db527dd"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-179/backups/knowledge-map.md",
+      "sha256": "c6d387a6d2f78bf93d4c9f5288bfe0f4f5dd5a9106999db8c26bb34dd7de22fb"
+    }
+  ]
+}

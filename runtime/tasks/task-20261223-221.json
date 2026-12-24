@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-221",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:35:46+08:00",
+  "updated_at": "2026-12-23T22:36:01+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 2650《使用docker基于emulatorjs部署web端怀旧游戏模拟器》",
+  "input": {
+    "post_id": "2650",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于emulatorjs部署web端怀旧游戏模拟器",
+    "url": "/technology/docker2650/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "linuxserver/emulatorjs 支持的复古游戏机类型和 ROM 目录结构",
+      "管理控制台初始化、Rom/Config/File/Profile Management",
+      "ROM 扫描/Add All Roms/更新和文件上传",
+      "前端游戏选择、默认键盘/F1 RetroArch 设置",
+      "管理/前端端口发布和 ROM 版权边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/browser-retro-games-emulatorjs.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/browser-retro-games-emulatorjs.md"
+    ],
+    "page_organization": "将 EmulatorJS 部署/管理控制台并入浏览器怀旧游戏页面，与 DOS 游戏库和 Profile 按键同步形成完整主题。",
+    "internal_relations": [
+      "EmulatorJS ↔ DOS 游戏库：浏览器怀旧游戏",
+      "Rom/File Management ↔ Profile：游戏/配置管理",
+      "前端/管理端口 ↔ 反向代理：公网发布"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 EmulatorJS 管理控制台、ROM/系统、端口和默认按键边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_137": true,
+      "map_count_137_137": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "0462a3569d853de06853340c8b686d3023983a572a2729d4fe90381a342daa6d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/browser-retro-games-emulatorjs.md": "acff0cb4b279d7fd8f62b6137bf9995a6d222e50c9906ad95bc3bbaef38a2bae",
+      "knowledge/knowledge-map.md": "6fbbc7d355557aad3f141072cb4a5219b0727990f45645e1bfe8f2cb3a1efffc"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 EmulatorJS 系统/ROM、管理控制台、初始化/扫描、Profile、前端按键和公网发布的说明；保留版本/界面边界。",
+      "source_and_inference": "未补写未保留的命令/配置；未把 EmulatorJS 写成支持所有游戏/ROM，也未忽略管理/前端端口和版权边界。",
+      "knowledge_organization": "增量并入浏览器怀旧游戏页面，与 DOS 游戏库和 Profile 按键同步形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/browser-retro-games-emulatorjs.md",
+      "backup": "runtime/tasks/task-20261223-221/backups/browser-retro-games-emulatorjs.md",
+      "sha256": "959d118add7791b2f4365bc55d5a22357cf1bbadc01b86bba1a2b55b72c939d9"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-221/backups/knowledge-map.md",
+      "sha256": "5a7668bdade7b3c279980a1e1815f9984941fed1279854624977baca6c8fb1b5"
+    }
+  ]
+}

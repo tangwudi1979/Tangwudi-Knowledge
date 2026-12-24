@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-050",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:56:09+08:00",
+  "updated_at": "2026-12-23T14:57:41+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14126《让 Embedding 成为基础设施：在 PVE + LXC 中部署独立嵌入服务》",
+  "input": {
+    "post_id": "14126",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "让 Embedding 成为基础设施：在 PVE + LXC 中部署独立嵌入服务",
+    "url": "/technology/homedatacenter14126/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建 PVE + LXC 嵌入服务页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "embedding 从实验性能力到长期基础设施的定位",
+      "非自回归、非实时链路对稳定性与可复现性的要求",
+      "PVE+LXC、Debian 12、systemd 和 CPU-only 的资源取舍",
+      "监听地址、模型目录、client-server 与首次加载机制",
+      "职责单一 embedding LXC 的运行边界",
+      "商业 embedding API 与自建方案的适用条件"
+    ],
+    "created_files": [
+      "knowledge/pages/embedding-service-pve-lxc.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以 embedding 基础设施部署为独立主题创建页面；不拆成 LXC/Ollama 命令碎片页，与语义向量和托管 RAG 页区分层次。",
+    "internal_relations": [
+      "Embedding 基础设施 ↔ 语义向量与相似度：向量生成服务与比较机制",
+      "Embedding 基础设施 ↔ Cloudflare AI Search：自建服务与托管式 RAG 的基础设施差异"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向增加长期 embedding 服务，补充 PVE/LXC 与 systemd 运行边界。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_44": true,
+      "map_count_44_44": true
+    },
+    "input_record_sha256": "7b7796b40f33076174491c0dd8beb0a4e35c67436a8392f5f1fb488b116c672c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/embedding-service-pve-lxc.md": "3d9da27d4a99665979dd8351a065ce621add1764999394a5c23a97aed27f5c08",
+      "knowledge/index.md": "bcc257957a80e7cfe92b4d3be0d6a2966a63c91b53051e37e391a5cbe719c556",
+      "knowledge/knowledge-map.md": "5bc347554be8dd87846434602186dc7bff501f2434e14053893e0f32899534af"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对基础设施定位、LXC/Debian/资源配置、Ollama systemd、监听/模型目录、client-server 和商业 API 边界的说明。",
+      "source_and_inference": "明确是特定环境实践和参考配置，未写成通用生产规范；保留商业 API 可能更优的限定。",
+      "knowledge_organization": "独立页面围绕运行位置组织，不写成命令教程；与语义向量和托管 RAG 的关系具体。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-050/backups/index.md",
+      "sha256": "1a2f3e81f3eda7cd1c89ddf92ac4463e86c6831fa0ee8590d72d462e641c9e8f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-050/backups/knowledge-map.md",
+      "sha256": "4ff8b18780e10018811baf41be8a1021dc45d1629a7322193ba6f585a52960f2"
+    }
+  ]
+}

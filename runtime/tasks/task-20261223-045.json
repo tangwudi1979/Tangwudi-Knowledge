@@ -1,0 +1,78 @@
+{
+  "task_id": "task-20261223-045",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:44:49+08:00",
+  "updated_at": "2026-12-23T14:46:54+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14183《文化视角看世界（二）：从“首尔之春”看韩国民主化——两次中断与一次突破》",
+  "input": {
+    "post_id": "14183",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "文化视角看世界（二）：从“首尔之春”看韩国民主化——两次中断与一次突破",
+    "url": "/technology/cognition14183/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建韩国民主化历史分析页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "从电影《首尔之春》切入的双十二政变与民主化视角",
+      "李承晚时期制度存在但约束不足的结构",
+      "第二共和国脆弱性与1961年军方接管",
+      "朴正熙之死、双十二政变、光州事件与权力内部重组",
+      "1987年六月民主运动、制度让步和从控制到反馈的转变",
+      "1987年后制度遗产与检警权力划分问题"
+    ],
+    "created_files": [
+      "knowledge/pages/korean-democratization-interruptions-and-1987-breakthrough.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以韩国民主化的两次中断和1987年制度突破为独立历史分析主题，创建独立页面；按制度状态和系统逻辑组织，不机械拆分人物或事件碎片页。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向增加韩国民主化历史观察，补充制度失效、控制稳定、内部重组和反馈平衡的演化线索。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_39": true,
+      "map_count_39_39": true
+    },
+    "input_record_sha256": "a70f64ea0680a3b5ef21ae126206261f147a77d28dd8c7e9b865fe531f4d2ff7",
+    "knowledge_file_sha256": {
+      "knowledge/pages/korean-democratization-interruptions-and-1987-breakthrough.md": "3f3f607cda3c69d5b7fe4d96d41e06b2bb24d8bf4801aa8dbbdf24db297eea5a",
+      "knowledge/index.md": "3cba202ce7cc4213220b082cbe1aefeeb287fdce3f37892aecb8137f1ee55d6d",
+      "knowledge/knowledge-map.md": "de7d4070bd60acc5c7ca4ece2de6e94923766c2ca7b2f49ab0c5b004b3c1dbc1"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对李承晚时期、第二共和国、1961年政变、双十二政变、光州事件、1987年改革和制度遗产的论述。",
+      "source_and_inference": "保留作者文化历史观察和未提供学术史料的边界，未补写原文缺失的具体声明名称或外部史料。",
+      "knowledge_organization": "按系统状态变化组织历史，不把人物和事件拆成无关联碎片；与其他文化观察保持独立页面。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-045/backups/index.md",
+      "sha256": "c0e1bacb75723ba05b29348a59ec2f18a89c4bcaef4990aab75f870bc2caff0e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-045/backups/knowledge-map.md",
+      "sha256": "9bcc8af92dcaaf1ecbeb0162e8e57cad029ee73ac866f5d20e7a332c8c5740f3"
+    }
+  ]
+}

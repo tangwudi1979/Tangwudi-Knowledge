@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-162",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:26:48+08:00",
+  "updated_at": "2026-12-23T21:26:59+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12174《wordpress多节点”半自动”、”近乎”实时同步方案》",
+  "input": {
+    "post_id": "12174",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "wordpress多节点”半自动”、”近乎”实时同步方案",
+    "url": "/technology/homedatacenter12174/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 多节点数据同步的背景和 WPvivid 人工恢复的不足",
+      "共用数据库、数据库主从复制、每节点本地数据库三种方案比较",
+      "Syncthing 同步 SQL、mysqldump 导出、inotifywait 触发导入的半自动流程",
+      "Syncthing 扫描间隔与“近乎实时”的延迟边界",
+      "全自动判断 WordPress 内容变更的困难",
+      "直接同步整个 html 目录引发版本/插件致命错误，最终只同步 SQL 的修正"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-multisite-and-multinode.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-multisite-and-multinode.md"
+    ],
+    "page_organization": "将多节点 Syncthing + MariaDB 同步并入多站点/多节点页面，与 Multisite 迁移形成对照，明确两种扩展路线。",
+    "internal_relations": [
+      "多节点同步 ↔ 多站点迁移：不同 WordPress 扩展路线",
+      "多节点同步 ↔ 多活/灾备：数据一致性与 Tunnel 接管",
+      "Syncthing ↔ Chevereto 多节点：相同的文件/数据库同步思路"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向补充多节点 Syncthing/MariaDB/inotify 同步、延迟和程序目录风险，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_112": true,
+      "map_count_112_112": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d5446bbbb58fcc849313b352336f9845f2d862cf912be9cd759a3fbd1076767e",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-multisite-and-multinode.md": "0b825aa3ab9741d40d9b39d8c83cd794961be66fddac5169e381ce5feb437ff9",
+      "knowledge/knowledge-map.md": "d5707aba2c0595c00987b34b1488da1954b9253519e6e415b015f83667cb530a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对数据库方案比较、Syncthing、导出/导入、inotify、实测和程序目录同步风险的说明；保留脚本未保留和手动导出边界。",
+      "source_and_inference": "未补写未保留的脚本/命令；未把半自动方案写成全自动，也未忽略文章后续对直接同步 html 目录的修正。",
+      "knowledge_organization": "增量并入多站点/多节点页面，与 Multisite 迁移、WordPress 多活和灾备接管形成层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-multisite-and-multinode.md",
+      "backup": "runtime/tasks/task-20261223-162/backups/wordpress-multisite-and-multinode.md",
+      "sha256": "e1349335ee22ef3a245e2a1f0e560be46beb0433377eee6c3b053503d0aeec06"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-162/backups/knowledge-map.md",
+      "sha256": "44eee3e6f97abbc30dc5b8189114fe98b8fe00c808aef4a6d306e585f509d30c"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-254",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:36:32+08:00",
+  "updated_at": "2026-12-23T23:36:33+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 400《多拨到底能做什么以及如何最大化多拨的收益》",
+  "input": {
+    "post_id": "400",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "多拨到底能做什么以及如何最大化多拨的收益",
+    "url": "/technology/homedatacenter400/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "多出口链路与多拨的关系",
+      "公网 IPv4 对多拨价值的影响",
+      "下行/上行带宽叠加的真实条件",
+      "多线/协议/端口/域名/上下行分流与建站收益",
+      "80/443、CDN/Cloudflare 和运营商政策边界"
+    ],
+    "created_files": [
+      "knowledge/pages/home-broadband-multidial-and-egress.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建家庭宽带多拨与出口页面，先纳入多拨概念、分流和建站边界；后续并入爱快多拨和出口设备选择。",
+    "internal_relations": [
+      "多拨 ↔ 爱快多拨：具体路由器配置",
+      "多拨 ↔ IPTV/多 WAN：出口与家庭媒体链路",
+      "多拨 ↔ Cloudflare/国内 CDN：80/443 和源站端口"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增多拨与出口设备页面，并更新文章、页面计数和领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_156": true,
+      "map_count_247_156": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b58243bb8a01db972a407cd1317f5cf69acf35e83873aac329b5f3a8a19d0887",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-broadband-multidial-and-egress.md": "e5a2d6adec90008abea481fa581680cdbe0fdad199f4e439d2d76f702eb40450",
+      "knowledge/index.md": "0901acd94a0ade62ce21ecf8ac6178c961ced1775ef9f1a93936868c707141ed",
+      "knowledge/knowledge-map.md": "58cf0a717f89b90e907d904bdae9b83c6fe3976909450cc1e87fecce25ada53d"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对多出口/多拨、公网地址、上下行、PT、分流、建站收益、CDN/Cloudflare 和运营商政策的说明；未补写未保留的界面和套餐细节。",
+      "source_and_inference": "明确带宽叠加的条件和作者对 3 拨上行分担的估算，未把估算写成稳定保证。",
+      "knowledge_organization": "新建多拨/出口页面，聚焦链路和收益，与 IPTV、OpenWrt 和家庭数据中心总览区分。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-254/backups/index.md",
+      "sha256": "8d91bd1afba931f5f9538560a6c0535e7374eb94bac419f53361c7189ca71edf"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-254/backups/knowledge-map.md",
+      "sha256": "002339040725f08c9df1063362e2aaf8798a7f5425b03fbb9498ef302c497f27"
+    }
+  ]
+}

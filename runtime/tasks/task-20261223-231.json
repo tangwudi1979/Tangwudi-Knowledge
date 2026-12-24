@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-231",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:59:59+08:00",
+  "updated_at": "2026-12-23T23:00:36+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 970《搭建基于poste.io的邮件服务器》",
+  "input": {
+    "post_id": "970",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建基于poste.io的邮件服务器",
+    "url": "/technology/docker970/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "poste.io 软件选型、功能范围和低资源需求",
+      "SMTP 25 入站/出站与 80/443/4190/客户端端口的必要性",
+      "A/MX/SPF/DKIM/DMARC/PTR 与 rDNS 投递评分边界",
+      "Docker run、反向代理、初始化和 DKIM/TLS 配置",
+      "家庭宽带实测、VPS/rDNS 建议和 Cloudflare 收件替代"
+    ],
+    "created_files": [
+      "knowledge/pages/poste-io-mail-server.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 poste.io 邮件服务器页面，覆盖端口、DNS 认证、Docker/反代、TLS 和投递评分；与托管发信、家庭 DNS 和 Cloudflare Tunnel 页面区分。",
+    "internal_relations": [
+      "poste.io ↔ 个人域名邮箱 SES/Resend：自建完整邮件服务器与托管发信/收件别名",
+      "poste.io ↔ 家庭 DNS：MX/SPF/DKIM/DMARC/PTR 记录",
+      "poste.io ↔ Cloudflare Tunnel：Web 管理发布与 25 端口/DNS 认证不可替代"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 poste.io 邮件服务器页面，并更新文章、页面计数和领域脉络。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_145": true,
+      "map_count_225_145": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "cc2f77b06c2ad91b8b4774f8445751caf83560b7d01e9ebf152ffeffda47b73f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/poste-io-mail-server.md": "1328d54cf835cadf452e95e51c55debba05225a5d88134d9111541cfcbfe9b88",
+      "knowledge/index.md": "a7562571297131ed90d36404f2afd1cca8895c5e515cd16f84fa79a7f7213ab0",
+      "knowledge/knowledge-map.md": "14b14237cafa479371bf03f5fc866172b447e28296b4fd8fe62c444517d77b29"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对端口、SMTP 流程、DNS 记录、rDNS、Docker、初始化、DKIM/TLS 和投递测试的记录；未补写未保留的命令、端口表和截图。",
+      "source_and_inference": "明确将家庭宽带投递结果限定为作者实测，未把 DNS 认证配置写成投递保证，并保留 VPS/rDNS 建议的边界。",
+      "knowledge_organization": "新建 poste.io 页面承载完整自建邮件服务器，与托管发信、DNS 分流和 Tunnel 页面区分。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-231/backups/index.md",
+      "sha256": "d572d9d1be930f75162126b0d2425467cc47f5f420df7312e970f261d2a864d0"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-231/backups/knowledge-map.md",
+      "sha256": "e0620da7d01ac10adac3432d5d1835591118c6b84bca89ea336b328890e973c0"
+    }
+  ]
+}

@@ -45,3 +45,5 @@ WordPress 的一次动态页面访问涉及 PHP 代码执行、WordPress 启动�
 ## 相关知识
 
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：本页说明请求在哪些环节产生开销，以及内部、外部优化的划分；该页据此展开具体的缓存、插件治理和内容交付方法。
+- [Web 页面生命周期：从完整加载到持续运行的应用](./web-page-lifecycle-from-full-reload-to-spa.md)：该页说明 HTML 交付后浏览器端的完整加载、AJAX/PJAX 导航和 SPA 生命周期；本页说明服务端生成并交付 HTML 的请求链路，两者构成服务端与客户端两个阶段。
+- [WordPress 可用性监控与前端故障排查：服务正常不等于页面可用](./wordpress-availability-monitoring-and-frontend-incident.md)：该页记录服务器健康检查和请求链路正常时，插件前端资源仍可能导致真实访问失败；本页说明服务端请求处理，该页补充交付后浏览器资源加载与监控边界。

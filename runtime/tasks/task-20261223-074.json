@@ -1,0 +1,91 @@
+{
+  "task_id": "task-20261223-074",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:57:28+08:00",
+  "updated_at": "2026-12-23T15:58:41+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13677《emby系列 TinyMediaManager 实战指南：从媒体刮削到多版本检测的完整体验》",
+  "input": {
+    "post_id": "13677",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "emby系列 TinyMediaManager 实战指南：从媒体刮削到多版本检测的完整体验",
+    "url": "/technology/emby13677/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Emby 公开展示页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Emby 作为展示/播放层与 TinyMediaManager 作为预处理/刮削层的职责分工",
+      "刮削流程、NFO 与本地图片作为媒体服务器识别起点",
+      "TMM 免费版与 Pro 版在数据源、图片、自动化、演员素材和限流方面的作者式对比",
+      "客户端刮削把网络依赖从 NAS/Emby 转移到工作机，以及其个人环境边界",
+      "TMM 基本设置、电影/系列/电视模块、内存调整和外部文件修改风险",
+      "Emby 4.9 多版本检测导致的统计变化、TMM 重复筛选的误判及 CSV+人工复核方法",
+      "媒体库管理的核心是规范命名、统一 NFO 和清晰目录结构，而非单一工具统计"
+    ],
+    "created_files": [
+      "knowledge/pages/emby-media-library-scraping-and-deduplication.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/emby-media-library-scraping-and-deduplication.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/emby-public-display-with-cloudflare.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/emby-public-display-with-cloudflare.md"
+    ],
+    "page_organization": "新建 Emby 媒体库预处理与去重页，聚焦刮削、NFO、TMM 和统计方法论；与既有 Emby 公网展示页形成“整理—展示”的阶段关系，不拆成 TMM 教程或版本说明页。",
+    "internal_relations": [
+      "Emby 媒体库预处理与去重 ↔ Emby 公网影视展示站：媒体库生命周期中整理与公开展示两个阶段"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Emby 媒体库预处理、TMM 刮削和去重统计主题，并更新领域脉络和全局计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_60": true,
+      "map_count_60_60": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "3343e72e6a845386cc2336e912ceb9d9e246cec5ad6e44e8fd50218c2ab5f9a1",
+    "knowledge_file_sha256": {
+      "knowledge/pages/emby-media-library-scraping-and-deduplication.md": "c76291d0eb8723939ba22b7bccf71946d688b1fc2351a70146e602cee8ef4363",
+      "knowledge/index.md": "070944ffed6b1606d51ea277b95be5c35098c77194c294a7219621eadc719a9f",
+      "knowledge/knowledge-map.md": "377a92218380ebc4bc1f40c557ec3d3fe413869a080bf145490116d22620c3e5",
+      "knowledge/pages/emby-public-display-with-cloudflare.md": "f220ac9266c97a5babf31feaa833d5a263a28b2ae492947b89af1583bd64f1d5"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Emby/TMM 分工、刮削与 NFO、版本对比、客户端网络预处理、界面功能、外部文件管理限制和统计方法的说明；保留作者个人收藏规模与版本背景。",
+      "source_and_inference": "TMM 免费/Pro 规格、Emby 版本行为、重复率和流媒体数量比较均标明为作者当时观察，未外部核实；未把 TMM 作为通用自动去重方案。",
+      "knowledge_organization": "围绕大规模媒体库的预处理和去重建立独立页面，与 Emby 公开展示页构成阶段关系，避免按软件教程拆页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-074/backups/index.md",
+      "sha256": "964a86ed0d8bc28c696fa3628b312666befe8a6c9a47d95a22763f50d9f8df03"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-074/backups/knowledge-map.md",
+      "sha256": "46411c3a53f11b979ac1c3675ee6b018c89feb3e84ee516e5f7cd23f08f01096"
+    },
+    {
+      "original": "knowledge/pages/emby-public-display-with-cloudflare.md",
+      "backup": "runtime/tasks/task-20261223-074/backups/emby-public-display-with-cloudflare.md",
+      "sha256": "e106d99f07d18282d9ec83cd08131832ec5ca3c61d3cbddc3b53018274216f54"
+    }
+  ]
+}

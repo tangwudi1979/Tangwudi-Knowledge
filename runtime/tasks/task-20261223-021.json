@@ -1,0 +1,78 @@
+{
+  "task_id": "task-20261223-021",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:34:29+08:00",
+  "updated_at": "2026-12-23T09:35:34+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14722《AI时代观察（一）：通才，不再只是天才的特权》",
+  "input": {
+    "post_id": "14722",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI时代观察（一）：通才，不再只是天才的特权",
+    "url": "/technology/cognition14722/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-021/backups/index.md",
+      "sha256": "16cb9bb1c3ec2fe0be567613043c5b1c4a82c65f85048b0da7f05e34927185d7"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-021/backups/knowledge-map.md",
+      "sha256": "10b8c25f8995635ff7a03a54b01411dde3471db01e71fe0b702d42c167fb80c8"
+    }
+  ],
+  "planned_changes": [
+    "新建 AI 时代通才学习页面",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "通才的核心是跨领域连接而非知识数量",
+      "知识获取、理解和连接三个障碍",
+      "注意力、工作记忆与跨领域认知负荷",
+      "AI 作为认知外骨骼的三类辅助作用",
+      "AI 时代人的元问题、价值判断和审美选择"
+    ],
+    "created_files": [
+      "knowledge/pages/generalist-learning-in-ai-era.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以通才学习和认知协作为一个独立主题页面，不将三个障碍拆成碎片页面。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向新增通才学习与 AI 认知协作页面。",
+    "checks": {
+      "page_exists": true,
+      "front_matter_title": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_27": true,
+      "map_count_21_27": true
+    },
+    "input_record_sha256": "dcf1d695d2a91da1efcb2c8b87e2719209173b66d68c5b89b803a773c75b1121",
+    "knowledge_file_sha256": {
+      "knowledge/pages/generalist-learning-in-ai-era.md": "4650d864279ac008cab36cb7b6f78728be965baab40c899ea9f1394f7a7beee0",
+      "knowledge/index.md": "a1be8f31a218de8cf1e170c63194774bfd2657ccf615531db5e5667e50e88022",
+      "knowledge/knowledge-map.md": "a7db986cc36e126aab10a21143a08a26b3edc7df6bb9885bf681fb8f3b96a1fe"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对通才、三个障碍、认知负荷和 AI 作用边界的论述。",
+      "source_and_inference": "保留作者概念性判断，未把 AI 降低门槛写成自动成为通才的保证。",
+      "knowledge_organization": "主题独立且与后续个人知识工程可能相关，当前未强行建立链接。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

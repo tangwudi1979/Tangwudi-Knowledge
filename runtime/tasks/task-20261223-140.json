@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-140",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:21:03+08:00",
+  "updated_at": "2026-12-23T20:21:12+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12452《cloudflare教程(八) CF R2功能介绍及基于R2搭建图床的详细教程》",
+  "input": {
+    "post_id": "12452",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "cloudflare教程(八) CF R2功能介绍及基于R2搭建图床的详细教程",
+    "url": "/technology/homedatacenter12452/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "独立图床与 WordPress 内置媒体库的存储、带宽、策略分离和迁移差异",
+      "对象存储的桶/对象/元数据模型及与文件系统的对比",
+      "Cloudflare R2 的无出口费、S3 兼容、边缘集成和免费额度",
+      "手动上传、PicGo + S3 插件自动上传、Chevereto + Rclone 平滑迁移三种方式",
+      "API 密钥、访问控制、R2.dev/CORS、滥用、监控和备份边界",
+      "Backblaze B2 等替代方案和 Worker 请求额度边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-r2-image-hosting.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare R2 图床页面，聚焦对象存储、上传/迁移方式和成本/安全边界；与随机图片 API、边缘图片访问控制和 PicGo/Chevereto 页面形成关联。",
+    "internal_relations": [
+      "R2 图床 ↔ 随机图片 API：静态对象存储与 Worker 动态选择",
+      "R2 图床 ↔ PicGo/Chevereto：图片上传链路和迁移",
+      "R2 图床 ↔ 个人博客：图床作为建站前置"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 R2 对象存储、图床上传/迁移和访问控制边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_100": true,
+      "map_count_100_100": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "c42a5cea315a276481d61da7bccd1c566df4a74d9e62561c9145bb896e884db8",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-r2-image-hosting.md": "26cc4e9f3b83998d6186d535f7889a94d4dfb38d23b39e2291e23f8e912ff4a0",
+      "knowledge/index.md": "b9e1973caa9858a8cc8ba054197d02411d90aff402cb4905648c8f0301a22d91",
+      "knowledge/knowledge-map.md": "93ede8e578e564fa860e422a725b533c68a0e26e080e60968363f20bda828bd1"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对图床/对象存储、R2 能力/额度、手动/PicGo/Rclone 方案和使用注意事项的说明；保留额度和支付方式的时间背景。",
+      "source_and_inference": "未补写未保留的 API 配置、截图和迁移命令；未把 R2 写成无限免费或完全无风险。",
+      "knowledge_organization": "新建 R2 图床页，与随机图片 API、图片访问控制和 PicGo/Chevereto 页面形成存储/上传/服务三层，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-140/backups/index.md",
+      "sha256": "e040bdac29d858cf031f7ebfe0ce6d952b334f811c22f095dadaf466b32aa3c1"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-140/backups/knowledge-map.md",
+      "sha256": "b7a90bbaa9604f6d09a00f44ca98fb38e56b31618d0d3ddeb4b355353171a0c9"
+    }
+  ]
+}

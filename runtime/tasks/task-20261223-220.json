@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-220",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:34:58+08:00",
+  "updated_at": "2026-12-23T22:35:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 2775《emulatorjs模拟器实现按键配置同步》",
+  "input": {
+    "post_id": "2775",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "emulatorjs模拟器实现按键配置同步",
+    "url": "/technology/entertainment2775/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "EmulatorJS 默认方向键/Z/X 交叉手问题",
+      "直接修改 emu-main.js/loader.js 的失败和加载顺序问题",
+      "RetroArch profile/retroarch.cfg 和浏览器本地配置",
+      "账号登录后的 Push to Server/Pull from Server 跨浏览器同步",
+      "default 配置的 DL Full Backup/Upload Full Backup/Pull Default Config 间接修改"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/browser-retro-games-emulatorjs.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/browser-retro-games-emulatorjs.md"
+    ],
+    "page_organization": "将 EmulatorJS Profile 按键同步并入浏览器怀旧游戏页面，与 DOS 游戏库和后续 EmulatorJS 部署形成完整娱乐主题。",
+    "internal_relations": [
+      "Profile 同步 ↔ EmulatorJS 部署：账号/配置/ROM 管理",
+      "retroarch.cfg ↔ 按键体验：默认与用户配置",
+      "Push/Pull ↔ 跨设备：配置文件同步"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 EmulatorJS Profile/retroarch.cfg、Push/Pull 和 default 配置边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_137": true,
+      "map_count_137_137": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "5fd2d61257d7133c9ddcbe6064508d0b183d2613354b8345159e393121f9a432",
+    "knowledge_file_sha256": {
+      "knowledge/pages/browser-retro-games-emulatorjs.md": "959d118add7791b2f4365bc55d5a22357cf1bbadc01b86bba1a2b55b72c939d9",
+      "knowledge/knowledge-map.md": "5a7668bdade7b3c279980a1e1815f9984941fed1279854624977baca6c8fb1b5"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对默认按键、RetroArch profile/retroarch.cfg、账号 Push/Pull 和 default 备份/上传/Pull 的说明；保留版本/界面边界。",
+      "source_and_inference": "未补写未保留的 emu-main.js/loader.js 代码；未把 default 配置同步写成修改源码默认值。",
+      "knowledge_organization": "增量并入浏览器怀旧游戏页面，与 DOS 游戏库和 EmulatorJS 部署形成完整娱乐主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/browser-retro-games-emulatorjs.md",
+      "backup": "runtime/tasks/task-20261223-220/backups/browser-retro-games-emulatorjs.md",
+      "sha256": "dcbbed82f8d5f4687d77150a0194eb3e8727137a3ae5e97f3594f1517ff4b206"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-220/backups/knowledge-map.md",
+      "sha256": "c9f106cb2332bd3fba6beceff4f3d5b82717f2c6c137382a506ca45e16e2b263"
+    }
+  ]
+}

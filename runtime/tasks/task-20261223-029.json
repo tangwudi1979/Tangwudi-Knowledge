@@ -1,0 +1,84 @@
+{
+  "task_id": "task-20261223-029",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:42:58+08:00",
+  "updated_at": "2026-12-23T09:43:42+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14616《为博客构建“轻量级知识索引”（九）：基于系列数据的全站内容导航》",
+  "input": {
+    "post_id": "14616",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（九）：基于系列数据的全站内容导航",
+    "url": "/technology/homedatacenter14616/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-029/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "bddee4d70fd41eca3dde0e82746ca3cf4e876494cb59affc357550a06cafcaa6"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-029/backups/index.md",
+      "sha256": "d5217085e18f22e415db34fd4c10ae67bc5636186d9f7e41ce1dde4e21642dfa"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-029/backups/knowledge-map.md",
+      "sha256": "dbea6a95530e3864ef0a4fb6f666ad2b1e41e2aefdf2ad3264e3b2619e486fe9"
+    }
+  ],
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充系列数据与首页导航",
+    "更新 knowledge/index.md 描述和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "系列卡片与首页系列菜单分别解决的问题",
+      "series-meta.json 与 series-map.json 的职责分离",
+      "构建阶段生成静态 JSON、运行时轻量消费的设计",
+      "PHP/JavaScript/CSS 在首页系列菜单中的分工",
+      "Argon PJAX 环境下初始化钩子的必要性"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的组成部分，与已有总览页面合并，不另建系列导航碎片页。",
+    "internal_relations": [
+      "轻量级知识索引 ↔ Web 页面生命周期：PJAX 下的初始化与状态同步"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向增加系列导航来源与知识脉络，页面总数不变。",
+    "checks": {
+      "page_exists": true,
+      "source_trace": true,
+      "series_section": true,
+      "internal_links_valid": true,
+      "index_updated_desc": true,
+      "page_count_33": true,
+      "map_count_29_33": true
+    },
+    "input_record_sha256": "cc158dbd44b946d26e11c8679f96f5b35a33ebc614965203d9a6285a99a232d0",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "dbe20244be15351afe2741f14d395aebb28f148caf3cd83f784a9f4371784f6a",
+      "knowledge/index.md": "379383f4d00485c22233dc4d1971d27be3dfd72bd61f771ffc7f7b6b45f31ec6",
+      "knowledge/knowledge-map.md": "8216288c2d3d3bd2cc7fdd3b2e4120849d15a2743c22bf796f853afc6aac92eb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对系列卡片/菜单、双 JSON、构建流程和 PJAX 生命周期的说明。",
+      "source_and_inference": "保留作者实现背景，未把具体代码或主题选择写成通用规范。",
+      "knowledge_organization": "与系列总览页合并，保留既有内容；与页面生命周期页的关系保持实质说明。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

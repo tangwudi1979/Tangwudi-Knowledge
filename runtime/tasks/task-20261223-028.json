@@ -1,0 +1,84 @@
+{
+  "task_id": "task-20261223-028",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:42:08+08:00",
+  "updated_at": "2026-12-23T09:42:47+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14627《个人知识工程（一）：从文章索引到知识结构——一次 AI 协作探索个人知识体系的实践》",
+  "input": {
+    "post_id": "14627",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "个人知识工程（一）：从文章索引到知识结构——一次 AI 协作探索个人知识体系的实践",
+    "url": "/technology/homedatacenter14627/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/personal-knowledge-engineering.md",
+      "backup": "runtime/tasks/task-20261223-028/backups/personal-knowledge-engineering.md",
+      "sha256": "f5eb0999bb7b9cd190c6c57295765f6cc67553232550cadcb417dd523d14af09"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-028/backups/index.md",
+      "sha256": "d5217085e18f22e415db34fd4c10ae67bc5636186d9f7e41ce1dde4e21642dfa"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-028/backups/knowledge-map.md",
+      "sha256": "d44383074403f0650d7e0bf0afd8f6314757cb7c269648987b398ede281603c5"
+    }
+  ],
+  "planned_changes": [
+    "增量更新个人知识工程页面，补充 AI 协作实践与 knowledge-schema.md",
+    "更新 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "从文章索引走向概念与关系的动机",
+      "人、ChatGPT 架构审查与本地 Qwen 分析的协作分工",
+      "概念筛选与关系建立不能仅凭共现、相似度或模型推断",
+      "Evidence 作为个人知识联接的可追溯依据",
+      "knowledge-schema.md 的 Entity、Relation、Evidence 核心层与预留的 Knowledge Edge Layer、Topic Space"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/personal-knowledge-engineering.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/personal-knowledge-engineering.md"
+    ],
+    "page_organization": "本篇是「个人知识工程」系列的实践篇，与已有理论篇合并到同一页面：理论篇解释为什么需要结构化，实践篇记录如何通过协作和 schema 逐步形成结构，不另建重复页面。",
+    "internal_relations": [
+      "个人知识工程 ↔ 个人数字人格：实体、关系与可追溯依据"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程方向增加实践篇来源与当前状态说明，页面总数不变。",
+    "checks": {
+      "page_exists": true,
+      "source_trace": true,
+      "second_source_present": true,
+      "schema_section_present": true,
+      "internal_links_valid": true,
+      "page_count_33": true,
+      "map_count_28_33": true,
+      "map_mentions_14627": true
+    },
+    "input_record_sha256": "d22629d53dffe92aed617ad8720b7f8d7a0ed1bc6e241c79b6b194be4f17d581",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-knowledge-engineering.md": "2e038afeb36e7899f0f82b0bfe06a6b0b3d6ab9800c7da96c44bff9327864573",
+      "knowledge/index.md": "d5217085e18f22e415db34fd4c10ae67bc5636186d9f7e41ce1dde4e21642dfa",
+      "knowledge/knowledge-map.md": "dbea6a95530e3864ef0a4fb6f666ad2b1e41e2aefdf2ad3264e3b2619e486fe9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对文章层与概念层、协作分工、Evidence 和 schema 五层结构的记录。",
+      "source_and_inference": "保留完整 schema 未在输入中展开的限制，未补写具体字段。",
+      "knowledge_organization": "与系列理论篇合并为同一主题页，保留原有内容并增量补充实践部分；与个人数字人格页建立实质关联。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

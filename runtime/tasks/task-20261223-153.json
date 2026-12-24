@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-153",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:20:04+08:00",
+  "updated_at": "2026-12-23T21:20:45+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12280《由Ajax跨域问题开始的对当下Web开发核心基础概念的梳理(非程序员视角)》",
+  "input": {
+    "post_id": "12280",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "由Ajax跨域问题开始的对当下Web开发核心基础概念的梳理(非程序员视角)",
+    "url": "/technology/homedatacenter12280/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Ajax 之前的同步整页刷新与早期动态网页手段",
+      "Ajax 异步请求、局部更新、前后端分离和 SPA 的关系",
+      "浏览器同源策略对协议、域名、端口三者的要求及安全作用",
+      "JSONP、CORS、反向代理三种跨域方式及适用边界",
+      "跨域配置错误在普通用户侧的表现",
+      "Fetch、框架、GraphQL、SPA、SSR/SSG、Service Worker 和 WebSocket 对 Ajax 的延续"
+    ],
+    "created_files": [
+      "knowledge/pages/ajax-cross-origin-web-basics.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Ajax/同源策略/跨域页面，作为 Web 页面生命周期与前端架构方向的基础概念页，与内容模型、页面生成权和 SPA 生命周期页面形成层次。",
+    "internal_relations": [
+      "Ajax/跨域 ↔ Web 页面生命周期：异步请求与 SPA 生命周期",
+      "Ajax/跨域 ↔ 页面生成权：CSR/SSR/SSG 的数据请求差异"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 页面生命周期与前端架构方向新增 Ajax、同源策略、跨域和现代数据请求边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_107": true,
+      "map_count_107_107": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1ab48af576b3b0d2e550e1e4ae19d87b61d7b0254c391a735ee8bae3050e3a3a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/ajax-cross-origin-web-basics.md": "fdfcea4494a97a8835b5593f308ea7acb4ea6771a0e753dde873ac798f3afefb",
+      "knowledge/index.md": "643cbcd8a4e5c2d89766792e47aaa897364f2e91c806257372081357fb3d5a56",
+      "knowledge/knowledge-map.md": "c2bca8b5e00b3bf7d122b36d7bc19de8c96079864b9ee51b43729a6fa092f4b0"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Ajax 历史、前后端、同源策略、跨域案例、JSONP/CORS/反向代理和现代 Web 技术的说明；保留非程序员概览性质。",
+      "source_and_inference": "未补写未保留的代码示例；未把浏览器同源策略写成服务器不能通信，也未把 CORS 写成前端可单方面关闭。",
+      "knowledge_organization": "新建 Ajax/跨域基础页，与内容模型、页面生成权和 SPA 生命周期形成不同层次，避免塞入单一框架页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-153/backups/index.md",
+      "sha256": "9d5995269dbbcff9d1b394bcdf4c87db73eb0a46200074ce743777b52c25e9b8"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-153/backups/knowledge-map.md",
+      "sha256": "f20c2fa75dbecfdbc568c915e8876827b3f68756ea117fee0ab01937991a823f"
+    }
+  ]
+}

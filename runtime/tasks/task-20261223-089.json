@@ -1,0 +1,92 @@
+{
+  "task_id": "task-20261223-089",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:30:05+08:00",
+  "updated_at": "2026-12-23T16:31:06+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13475《用 rsync 优雅解决跨国 VPS 文件同步的顽疾》",
+  "input": {
+    "post_id": "13475",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "用 rsync 优雅解决跨国 VPS 文件同步的顽疾",
+    "url": "/technology/homedatacenter13475/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 多活、rsync 和 VPS 运维页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "SCP 跨境传输中断、时段性限速与 Racknerd 高峰流量策略的作者推断",
+      "HTTP/HTTPS、云存储中转和 rsync 断点续传三种方案的取舍",
+      "rsync 增量传输、压缩、归档、删除、属主、带宽和排除参数",
+      "partial、append、append-verify 的区别和两端版本要求",
+      "目录末尾斜杠、--delete 破坏性和 --chown 的同步语义",
+      "SSH 传输、脚本重试、MD5 校验、原子重命名和 Bark 通知",
+      "跨国网络不可预测性和稳健传输方案的价值边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cross-border-rsync-and-vps-file-sync.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/cross-border-rsync-and-vps-file-sync.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "新建跨国 VPS 文件同步页面，承载 rsync 参数、版本、目录同步、脚本校验和跨境链路实践；与 WordPress 多活架构页和跨境访问治理页形成层次关系，不把工具细节塞入架构总览页。",
+    "internal_relations": [
+      "跨国 rsync 文件同步 ↔ WordPress 性能优化：多活架构中的数据同步细节",
+      "跨国 rsync 文件同步 ↔ 跨境访问治理：跨境链路的限速、丢包和不可预测性"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增跨国 rsync 文件同步、断点续传和自动重试主题，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_70": true,
+      "map_count_70_70": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "12d527eea497669a6567a5c72e9f77c867686fdcf295db1f050059ccb7ab0304",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cross-border-rsync-and-vps-file-sync.md": "6c6c795f93886941c16ef38897b14ed28a20bc211e3734c0ef34c296d4268703",
+      "knowledge/index.md": "c77abb7840e3158630dd0f59ff1def57dc5519b2798d8e87498edebfbe5b8047",
+      "knowledge/knowledge-map.md": "30e909913904af4a3e629989022545ea3c823fa01502d3a701e22c33faf83071",
+      "knowledge/pages/wordpress-performance-optimization.md": "3fde44d6a0193d407adaf4aa0df295668e6bd35fa5460cf4b18bcb74b5225909"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 SCP 问题、三种方案、rsync 参数/版本、目录同步、macOS 安装、SSH 传输、脚本流程和网络不可预测性的说明；保留作者对 VPS 限速的推断性质。",
+      "source_and_inference": "未补写未保留的命令、变量和脚本；将 Racknerd 限速原因、版本路径和传输速度标为文章环境背景，未外部核实。",
+      "knowledge_organization": "新页面聚焦 rsync 传输机制，与 WordPress 性能优化页的架构背景和跨境访问治理页的链路限制分工明确。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-089/backups/index.md",
+      "sha256": "65fbd84e2701844bd744537fcbbb68248d5be1c97943cb7b0c5def25fb16445e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-089/backups/knowledge-map.md",
+      "sha256": "1416555a028b22bab02f811cc3a572d4822b93d77abfc80c533b86bcf1f73810"
+    },
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-089/backups/wordpress-performance-optimization.md",
+      "sha256": "196ed088b767f54d3c9b2be7c4be43a3683d5f417b933edbe5a42e884456cc20"
+    }
+  ]
+}

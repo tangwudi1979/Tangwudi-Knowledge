@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-265",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:45:07+08:00",
+  "updated_at": "2026-12-23T23:45:08+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 289《为nextcloud部署onlyoffice容器》",
+  "input": {
+    "post_id": "289",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为nextcloud部署onlyoffice容器",
+    "url": "/technology/docker289/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Redis/public-net 与 OnlyOffice 容器前置",
+      "9020/9023、固定 JWT secret、Redis 容器名和挂载目录",
+      "Nextcloud OnlyOffice 插件的内网 HTTP/公网 HTTPS 配置",
+      "证书、反向代理上游 HTTPS 和多环境组合边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/nextcloud-docker-personal-cloud.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/nextcloud-docker-personal-cloud.md"
+    ],
+    "page_organization": "在 Nextcloud 页面补充 OnlyOffice 在线文档编辑，连接 Redis、容器网络、反向代理和证书。",
+    "internal_relations": [
+      "OnlyOffice ↔ Nextcloud：在线文档编辑与个人网盘",
+      "OnlyOffice ↔ Redis/public-net：容器网络与缓存",
+      "OnlyOffice ↔ 反向代理/证书：HTTPS 配置边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Nextcloud 页面补充 OnlyOffice 容器，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_158": true,
+      "map_count_258_158": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "615cbd28d425397fbc39ac0787350c46d3da203f761c3fd35797866facdeca1a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/nextcloud-docker-personal-cloud.md": "c39d192676edf1066bc322f6e71184d3275be04267ba8f7b4e8ac1686359fa66",
+      "knowledge/knowledge-map.md": "956a74722e340da6ba4a3e7ccfdd0fea3188e75c75a8a91fded10a2d85c2fa6c"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Redis/public-net、OnlyOffice 端口、JWT secret、挂载目录、example、Nextcloud 插件、HTTP/HTTPS、证书和反向代理的说明；未补写未保留的命令和配置值。",
+      "source_and_inference": "将内网/公网/反向代理组合保留为需要按实际分析的条件，未把单一配置套用到所有环境。",
+      "knowledge_organization": "将 OnlyOffice 并入 Nextcloud 页面，保持网盘、缓存、文档编辑和证书连续。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-265/backups/knowledge-map.md",
+      "sha256": "7d1e97627c9cf2eadd5bfaa28d617ca37a6a11e0d1e0c72b26caa09a7b113736"
+    },
+    {
+      "original": "knowledge/pages/nextcloud-docker-personal-cloud.md",
+      "backup": "runtime/tasks/task-20261223-265/backups/nextcloud-docker-personal-cloud.md",
+      "sha256": "46d9acabd164f19cab13939a0e42b09030add8734db20f46c22c3d2f160f7c5e"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "task-20261223-091",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:32:34+08:00",
+  "updated_at": "2026-12-23T16:33:29+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13447《用 X-WRT 改造退役小主机：主路由的另类选择》",
+  "input": {
+    "post_id": "13447",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "用 X-WRT 改造退役小主机：主路由的另类选择",
+    "url": "/technology/homedatacenter13447/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 NanoPi/FriendlyWrt 软路由页面的关系",
+    "按知识组织原则增量更新同一主题页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "爱快多拨/多链路优势、Docker 局限和运营商政策变化带来的主路由替代动机",
+      "X-WRT 作为 OpenWrt 深度定制版的定位、稳定性/易用性取舍和科学访问功能边界",
+      "X-WRT x86/ARM 镜像类型、BIOS/UEFI 选择、完整版/精简版和 Docker 差异",
+      "U 盘引导、Web 初始化、SSH、x86 dd 克隆到本地盘、sync 和 ARM 克隆风险",
+      "lan/wan/br-lan 接口、DHCP/DNS、iptables 防火墙、Masquerading、Full Cone NAT 和 NAT Flow",
+      "Aria2、DDNS、p910nd、Docker CE、SMB、natcap、tinyproxy、UPnP/PCP 和诊断工具",
+      "OpenWrt 各分支的选择应基于设备、功能、稳定性和维护精力"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/home-soft-router-hardware-and-firmware.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/home-soft-router-hardware-and-firmware.md"
+    ],
+    "page_organization": "将 X-WRT 退役小主机实践并入同一家庭软路由硬件与固件页面，与 NanoPi/FriendlyWrt 形成两种设备/固件案例；不另建重复的软路由页面。",
+    "internal_relations": [
+      "NanoPi/FriendlyWrt ↔ X-WRT 退役小主机：两种家庭软路由硬件与固件案例",
+      "家庭软路由硬件与固件 ↔ iptables 数据包路径：NAT/SNAT 实践与原理"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 X-WRT 退役 x86 小主机、镜像/克隆、网络 NAT 和常用服务，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_71": true,
+      "map_count_71_71": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b57acb1f98311d1550b527875283a9e2853e32de0c36beaebe1447ac75761a45",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-soft-router-hardware-and-firmware.md": "3681a66def3d650bc0a5375cae6fe2a219395f75a8381dff7eb3fb254c2de316",
+      "knowledge/index.md": "f42da4483ac411827121382a8e83d560913693a4d7a7b2c74c7ad540421b273e",
+      "knowledge/knowledge-map.md": "cf0de80d8e09efede46dc386ea0a8c764abb954ac12d925cfa6580bd1c40afe6"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对爱快局限、X-WRT 定位、镜像/引导、x86 克隆、接口/防火墙、NAT、服务和固件选择的说明；保留作者对主路由/旁路由分工的判断。",
+      "source_and_inference": "未补写未保留的命令/截图；Full Cone NAT 的安全性和科学访问功能保留边界，未展开规避网络限制的配置。",
+      "knowledge_organization": "与 NanoPi/FriendlyWrt 合并为同一家庭软路由主题，按设备和固件分案例；保留各自适用条件，不把 x86 克隆经验推广到 ARM。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/home-soft-router-hardware-and-firmware.md",
+      "backup": "runtime/tasks/task-20261223-091/backups/home-soft-router-hardware-and-firmware.md",
+      "sha256": "3cbe6f85df59c5f6e91cc75ad60d4f305fd26b4df8f60316706751f789b7f7c9"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-091/backups/index.md",
+      "sha256": "69e174a95cbc14cd14d524d5035db4647f6409052496348b5a8ca3d97532826f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-091/backups/knowledge-map.md",
+      "sha256": "267b69a40f400785624854d92a4c0c16a18d4d01bea7f2bb4c64a9cf7ffb93e3"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-216",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:30:24+08:00",
+  "updated_at": "2026-12-23T22:30:48+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 5601《Trinitycore系列 3.3.5版本npcbot常用命令》",
+  "input": {
+    "post_id": "5601",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Trinitycore系列 3.3.5版本npcbot常用命令",
+    "url": "/technology/entertainment5601/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "TrinityCore 3.3.5 NPCBot lookup/spawn/move/delete 命令",
+      "add/remove、faction/owner/spec、revive/reloadconfig 命令",
+      "follow/stand/stop、info/hide/unhide/recall/kill、order cast、distance、vehicle eject",
+      "dump write/load 数据迁移和强制重启边界",
+      "GM/玩家权限、命令别名和版本差异"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md"
+    ],
+    "page_organization": "将 NPCBot 常用命令并入 TrinityCore 页面，与版本/维护/NPCBot 改名形成完整私服运维主题。",
+    "internal_relations": [
+      "NPCBot 命令 ↔ NPCBot 改名：数据库/生成/控制",
+      "NPCBot dump ↔ TrinityCore 维护：数据迁移和重启",
+      "NPCBot 命令 ↔ GM/玩家权限：服务端操作边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 TrinityCore NPCBot 常用控制/数据迁移命令，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_135": true,
+      "map_count_135_135": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "50f6f489269e799e000d78539afb6eac4770bdd2df3a5044f3d0479f82dafa7c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md": "5eface305dc8d9bcaa4ef1ff87255e210b8affbb47c8c84be7e966fbddddd988",
+      "knowledge/knowledge-map.md": "ea4e8d538bd1a831cc90138af06e5b2acbf05f1c9671e12b11505bcac6b283f8"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 NPCBot lookup/spawn/move/delete、set、command、order、distance、vehicle 和 dump 命令的说明；保留版本/权限边界。",
+      "source_and_inference": "未补写未保留的完整命令帮助/所有子命令；未把 dump load 写成无风险，也未忽略 GM/玩家权限差异。",
+      "knowledge_organization": "增量并入 TrinityCore 页面，与版本/维护/NPCBot 改名形成完整私服运维主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/trinitycore-server-version-and-maintenance.md",
+      "backup": "runtime/tasks/task-20261223-216/backups/trinitycore-server-version-and-maintenance.md",
+      "sha256": "6f9a70a16b3c370140b5b8b51481004f73c8750093091d91f6f0eee35932ed7c"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-216/backups/knowledge-map.md",
+      "sha256": "abbc1358a2ae9af35d9ebc2eac421912b00f73588b0bda004691a5e334844ed7"
+    }
+  ]
+}

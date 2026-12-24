@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-107",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:51:12+08:00",
+  "updated_at": "2026-12-23T16:51:55+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13164《Cloudflare APO 缓存失效解析：Cf-Cache-Status BYPASS 的原因与解决方案》",
+  "input": {
+    "post_id": "13164",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Cloudflare APO 缓存失效解析：Cf-Cache-Status BYPASS 的原因与解决方案",
+    "url": "/technology/homedatacenter13164/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 APO、缓存清除和 WordPress 性能页面的关系",
+    "按知识组织原则增量更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "APO 响应头 Cache-Control、Cf-Apo-Via、Cf-Cache-Status、Cf-Edge-Cache 的含义",
+      "正常重新加载、硬性重新加载、清空缓存硬性重新加载的浏览器缓存行为",
+      "硬性重载的 no-cache 请求头导致一次性 BYPASS，以及后续 Cookie 导致持续 BYPASS",
+      "WP Editor.md 的 wp-editormd-lang Cookie 与 APO origin,cookie 绕过缓存的关联",
+      "通过 send_headers 移除前台 Set-Cookie 并用 Code Snippets 管理",
+      "Chrome 会话恢复对 session Cookie 排查的干扰和作者对 APO Cookie 规则的推断边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md"
+    ],
+    "page_organization": "将 APO BYPASS 排查并入 Cloudflare 精准缓存清除页面，与 APO 内容事件/结构修改盲区连续；不另建重复的 APO 故障页。",
+    "internal_relations": [
+      "APO BYPASS 排查 ↔ Cache-Tag/前缀清除：APO 缓存异常与手动清除",
+      "APO BYPASS 排查 ↔ WordPress 性能优化：插件 Cookie 与 APO 缓存命中"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向补充 APO BYPASS 响应头、浏览器重载、WP Editor.md Cookie 和缓存绕过排查，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_79": true,
+      "map_count_79_79": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "2dcb65aec8534c1875aba288f20202e49c114ae835fd1517ee984ccf24cdcd1a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md": "6bf3326cd8a8c6e02752649f0059cc466802fffe474e3bf5b4313888516452b2",
+      "knowledge/knowledge-map.md": "8bb36041efc419fa88dba71fe2dd3ba6e294dbf514df822338be9ebeb8252cd9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 APO 响应头、三种浏览器重载、WP Editor.md Cookie、拦截代码思路、Code Snippets 和会话恢复的说明；保留作者对 APO Cookie 规则的猜测。",
+      "source_and_inference": "未补写未保留的 PHP 代码；明确 Cookie 触发 APO BYPASS 是作者推断，未写成 Cloudflare 官方规则，也未把所有 BYPASS 归因于同一种原因。",
+      "knowledge_organization": "并入缓存清除页，与 APO 结构性修改、Cache-Tag/前缀清除形成同一缓存诊断主题，避免重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md",
+      "backup": "runtime/tasks/task-20261223-107/backups/cloudflare-cache-invalidation-cache-tag-prefix.md",
+      "sha256": "a5339e57a5b4528f0deebd4e0b9b6c4656a6ecc4cfe6f0a8d18ee7e3dce45714"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-107/backups/knowledge-map.md",
+      "sha256": "2057a656e97d922ad6a2d2b354b024b1ac70f7a90fc0de6b7b46c236d7285ff6"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-019",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:32:40+08:00",
+  "updated_at": "2026-12-23T09:33:16+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14747《人类如何理解他人：从行为信号到人性模型》",
+  "input": {
+    "post_id": "14747",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "人类如何理解他人：从行为信号到人性模型",
+    "url": "/technology/cognition14747/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/from-experience-to-models-human-machine-inference.md",
+      "backup": "runtime/tasks/task-20261223-019/backups/from-experience-to-models-human-machine-inference.md",
+      "sha256": "87597a6f81aa7aca4bb521cd246b4668844f94a14b6cce84dc2a241f3db6e717"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-019/backups/index.md",
+      "sha256": "88fc76923e50b5d0afa2d082b0617b95a59efae3c5f857ad4922dfc35b3ef062"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-019/backups/knowledge-map.md",
+      "sha256": "9af3e1dbc35487cba6467ccb8bbd0047f2f83f093340068d50aed075c6cd4a9a"
+    }
+  ],
+  "planned_changes": [
+    "新建理解他人的四层认知模型页面",
+    "为既有知识推断页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "无法直接读取他人内心及脑信号不等于心理状态的边界",
+      "行为信号、模式经验、心理机制、人性结构四层模型",
+      "每层回答的核心问题与主要依据",
+      "高层次抽象不保证更准确的偏差与风险",
+      "理解他人应从读心幻想转向可修正的认知模型"
+    ],
+    "created_files": [
+      "knowledge/pages/understanding-others-cognitive-models.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md"
+    ],
+    "page_organization": "文章以社会认知的四层推断模型形成一个独立页面；与一般推断页面建立“一般—具体场景”关联，不拆分四层为四个页面。",
+    "internal_relations": [
+      "理解他人的四层认知模型 ↔ 从经验到模型：社会认知推断与一般推断可靠性"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向新增社会认知模型页面，并补充一般推断页面的关联。",
+    "checks": {
+      "page_exists": true,
+      "front_matter_title": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_25": true
+    },
+    "input_record_sha256": "efb22d6ed0356f1a957eea3db9058f6e4f891ac0c589f06edf7eeb1ff7a36fde",
+    "knowledge_file_sha256": {
+      "knowledge/pages/understanding-others-cognitive-models.md": "55e4bba9ea6cd5684f2d8437881b745429c73c0e3c143588aac1f1329b0586d6",
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md": "9f6e3ff50d6bf3548d15e603199913e6b73364af11bd71ab8f4896f446e73559",
+      "knowledge/index.md": "ae63d29b60fded8e1ebb6489352e56e91f0cfcf725e49a3f7c1fa32c63056246",
+      "knowledge/knowledge-map.md": "41dfc3f4eeeab4c97b2e80630d6cea8c8a19eb360455441cde22d43c150bc4a2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对读心限制、四层模型和偏差的论述，保留四层非等级、非唯一分类的限定。",
+      "source_and_inference": "页面明确区分原文模型与归纳，未引入心理学实验或外部理论。",
+      "knowledge_organization": "与一般推断页面的联系具体且有限，未机械创建四层子页面。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

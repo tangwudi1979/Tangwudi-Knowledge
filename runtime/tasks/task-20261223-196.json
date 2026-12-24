@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-196",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:12:37+08:00",
+  "updated_at": "2026-12-23T22:12:51+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11562《使用cloudflare打造使用你自己域名后缀的邮箱小号》",
+  "input": {
+    "post_id": "11562",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用cloudflare打造使用你自己域名后缀的邮箱小号",
+    "url": "/technology/homedatacenter11562/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Cloudflare 电子邮件路由作为自定义域名收件别名",
+      "目标邮箱验证、MX/DMARC 记录、路由规则和子域启用",
+      "Cloudflare 界面跳转 bug 的作者经历",
+      "Gmail 代发自定义地址的代发/垃圾箱/身份验证边界",
+      "收信与可靠发信的职责分离及与 SES/Resend 记录冲突"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/personal-domain-email-ses-resend.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/personal-domain-email-ses-resend.md"
+    ],
+    "page_organization": "将 Cloudflare 邮件路由收件别名并入个人域名邮件页面，与 SES/Resend 发信和 Gmail 客户端形成收发分工。",
+    "internal_relations": [
+      "Cloudflare 邮件路由 ↔ SES/Resend：收信与发信职责",
+      "Cloudflare 邮件路由 ↔ DNS：MX/DMARC/SPF 记录协调",
+      "Gmail 代发 ↔ DKIM/SPF：可靠发信边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 Cloudflare 邮件路由收件别名、MX/DMARC 和 Gmail 代发边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_126": true,
+      "map_count_126_126": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d6615e0a8df926a1bc405edc6110cc8efcac8c7d6dc311e4997f7ace95a928ea",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-domain-email-ses-resend.md": "454cf7ac24a3d32e0a6d1e84ef8a04afe11f082376dd32d9ddcae6830ef54974",
+      "knowledge/knowledge-map.md": "013802167c43f673b9d415ccfcff919d8244d3490a0d60b89235cbbe5892a629"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Cloudflare 邮件路由、目标邮箱验证、MX/DMARC、路由规则、子域和 Gmail 代发的说明；保留界面/服务商时间背景。",
+      "source_and_inference": "未补写未保留的 DNS 记录；未把 Cloudflare 邮件路由写成可可靠发信，也未把 Gmail 代发写成对所有收件方都有效。",
+      "knowledge_organization": "增量并入个人域名邮件页面，与 SES/Resend 发信、Gmail 客户端和代发分析形成完整收发分工。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/personal-domain-email-ses-resend.md",
+      "backup": "runtime/tasks/task-20261223-196/backups/personal-domain-email-ses-resend.md",
+      "sha256": "88f03506e388b2cce82773ea87bbcf36de2063e520c2f420a1aefba5b1923c49"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-196/backups/knowledge-map.md",
+      "sha256": "8286a97cd88b3686cb34197fbec8ac39608acb05eb488fc3fea790c28d6a5af0"
+    }
+  ]
+}

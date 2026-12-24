@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-268",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:47:15+08:00",
+  "updated_at": "2026-12-23T23:47:15+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 222《搭建基于shlink的长链转短链工具》",
+  "input": {
+    "post_id": "222",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建基于shlink的长链转短链工具",
+    "url": "/technology/docker222/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Myurls/YOURLS/Shlink 比较与设备/次数/时间/统计特性",
+      "MaxMind GeoLite2 key 和访问定位",
+      "Shlink 后端端口/域名/HTTPS/数据库驱动/反向代理",
+      "前端 server/API key 配置、cookie 持久化和 301/302 性能边界"
+    ],
+    "created_files": [
+      "knowledge/pages/shlink-url-shortener.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Shlink 页面，聚焦前后端分离、GeoIP、数据库和访问统计；与家庭数据中心应用地图、数据库初始化和反向代理页面关联。",
+    "internal_relations": [
+      "Shlink ↔ 家庭数据中心应用地图：可选短链组件",
+      "Shlink ↔ 数据库初始化：复用 MariaDB/MySQL/PostgreSQL",
+      "Shlink ↔ NPM/反向代理：后端 443 发布"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Shlink 页面，并更新文章、页面计数和领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_159": true,
+      "map_count_261_159": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "ba99706be63029dfff1a4b2c3685bd65fa00ff4ad2047b4667185487791670ae",
+    "knowledge_file_sha256": {
+      "knowledge/pages/shlink-url-shortener.md": "34464a7ea5dee184bcceab971e55662adc52ca0d17893532d490303f22591b98",
+      "knowledge/index.md": "ec051f7b4235f05a5eeffe9748ea041b875b6f7f9998e34aa32c8542169d4278",
+      "knowledge/knowledge-map.md": "f821b7fd91935e181ab5e961d31b56794c0b19cd0a37decff785371552cebc70"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对工具比较、GeoLite2、后端/前端、端口/域名/HTTPS、数据库驱动、API key、连接和重定向的说明；未补写未保留的命令和环境变量值。",
+      "source_and_inference": "将工具比较和“404 即成功”等保留为作者当时体验，明确短链重定向仍有服务器/数据库性能成本。",
+      "knowledge_organization": "新建 Shlink 页面，聚焦短链服务和前后端分工，避免与应用地图重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-268/backups/index.md",
+      "sha256": "4c8a1c1668da462f62b56e1c7ba54e76d954c381c1ed64ef6c8b73f50abecd10"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-268/backups/knowledge-map.md",
+      "sha256": "fbdc201a403ecdcb17331b5e407156a994d701cb9bfce2b55e5d249fc34c3f5e"
+    }
+  ]
+}

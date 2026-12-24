@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-058",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:22:32+08:00",
+  "updated_at": "2026-12-23T15:24:17+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14048《声音的觉醒（六）：如何判断自己属于低音、中音还是高音？》",
+  "input": {
+    "post_id": "14048",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒（六）：如何判断自己属于低音、中音还是高音？",
+    "url": "/technology/innerlight14048/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建声部体系与流行演唱舒适区页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "美声声部与流行低/中/高语境差异",
+      "声部判断以自然音区、音色和长期可用性为核心",
+      "现代语境中声部概念的语义迁移和误用",
+      "流行演唱的舒适区与高音负荷区",
+      "A4/E5 作为经验负荷参照而非统一界线",
+      "用唱得久不累的歌曲反推可持续工作音区",
+      "先站稳再向外扩展的声音发展观"
+    ],
+    "created_files": [
+      "knowledge/pages/voice-types-and-comfortable-range.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以声部体系与流行音区判断为独立主题创建页面；按概念辨析、声部标准、流行负荷和实践判断组织，不写成嗓音医学指南。",
+    "internal_relations": [
+      "声部与舒适区 ↔ 身体作为乐器：发声协作与音区负荷",
+      "声部与舒适区 ↔ 身体觉察与声乐学习：音区判断与学习路径",
+      "声部与舒适区 ↔ 音程和弦和声：音高结构与个人工作音区"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向增加声部、流行音区和可持续工作音区判断，扩展声乐知识脉络。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_51": true,
+      "map_count_51_51": true
+    },
+    "input_record_sha256": "1f45be00182c502285695fdf7ba819fce9ee1af3791f8589be31c111df21924f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/voice-types-and-comfortable-range.md": "7d87daf0b198dab4d6966ef8647cbebbb24e0181dc5a3a03ff3a06786ff8de6e",
+      "knowledge/index.md": "2095012e905950c8dba56cf137b1b083e0d0f8fa853333b9a8fdb6881927baf2",
+      "knowledge/knowledge-map.md": "871e8e3f83de3904d921b0b4782d432d67f67e46dcd5cb8864dc0c5775791b46"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对美声声部、流行语境、舒适区/高音负荷区、A4/E5 参照和可持续音区判断的说明。",
+      "source_and_inference": "明确是作者教学性解释，保留声部经验范围不等同个体、A4/E5 非统一界线和不构成医疗建议的边界。",
+      "knowledge_organization": "以概念辨析和声音使用判断组织，不写成嗓音医学页；与身体模型、学习路径和音程页关联具体。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-058/backups/index.md",
+      "sha256": "01de41e1eab3958710e02d4e60b0bf9b9761ae40bd3217134bbebb57d5cee89f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-058/backups/knowledge-map.md",
+      "sha256": "a2195ead00b78e178fa1c0d60fb1d4b9dfe85d3c7388b1778d62372876ea002b"
+    }
+  ]
+}

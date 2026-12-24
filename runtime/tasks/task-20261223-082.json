@@ -1,0 +1,93 @@
+{
+  "task_id": "task-20261223-082",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:21:13+08:00",
+  "updated_at": "2026-12-23T16:22:21+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13590《使用Ollama自建嵌入模型 + Chatbox 知识库实战》",
+  "input": {
+    "post_id": "13590",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用Ollama自建嵌入模型 + Chatbox 知识库实战",
+    "url": "/technology/homedatacenter13590/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Embedding 基础设施、本地 RAG 和 Chatbox 页面关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "嵌入模型将文本映射为高维语义向量，是 RAG 检索质量的基础",
+      "云嵌入 API 与 Ollama 自建在成本、隐私、外部依赖和模型比较上的取舍",
+      "Ollama 小型/中型/大型嵌入模型的作者式分类及个人博客选择 nomic-embed-text 的理由",
+      "Ollama 常驻服务、pull、run 和 API 调用的运行机制",
+      "Chatbox 知识库的嵌入模型接入、Markdown 导入、文本切分、存储和检索流程",
+      "Chatbox 与 LobeChat 在嵌入模型、服务端依赖和可调参数上的差异",
+      "单次约 4345 token 测试结果和长中文文档解析器的版本兼容性边界"
+    ],
+    "created_files": [
+      "knowledge/pages/chatbox-ollama-knowledge-base.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/chatbox-ollama-knowledge-base.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/local-rag-demo-transformers-faiss.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/local-rag-demo-transformers-faiss.md"
+    ],
+    "page_organization": "新建 Ollama + Chatbox 本地知识库页面，承载嵌入模型选择、Chatbox 应用流程和兼容性边界；与既有 Embedding 基础设施、本地 RAG Demo、语义向量和托管式 RAG 页面形成不同层次，不把单篇应用实践重复并入基础设施部署页。",
+    "internal_relations": [
+      "Chatbox/Ollama 知识库 ↔ 本地 RAG Transformers+FAISS：不同本地 RAG 实现层次",
+      "Chatbox/Ollama 知识库 ↔ Embedding 基础设施：嵌入模型的应用接入与服务部署",
+      "Chatbox/Ollama 知识库 ↔ 语义向量与相似度：向量基础与本地知识库应用"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向新增 Ollama + Chatbox 本地知识库实践，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_65": true,
+      "map_count_65_65": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "8a6331886c6e2c04d3f144bff256f1d90bc46879021c44392535741208a53ace",
+    "knowledge_file_sha256": {
+      "knowledge/pages/chatbox-ollama-knowledge-base.md": "726f76e58afcfebd4f5d7c751515b67731b03bb5e22773516defdd1b6c22594c",
+      "knowledge/index.md": "a6457dc51bed63f90d93444f27e201cbb1ab8d43e3ac69ec0f88cc3145db1b29",
+      "knowledge/knowledge-map.md": "e36bb5040b1e7aa34c41a873616f6810c03c74b5adeb69f15aa690c421b563e8",
+      "knowledge/pages/local-rag-demo-transformers-faiss.md": "617ccaa71676051445498b321b1519a204bd742b1107d16652d939f79fba87d9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对嵌入模型、云 API/自建取舍、Ollama 模型表、运行机制、Chatbox 配置、LobeChat 对比和长中文解析问题的说明；保留作者单次测试与版本边界。",
+      "source_and_inference": "未把模型大小、硬件建议、token 数字或产品功能写成普遍规格；明确长中文解析错误具有 Chatbox 版本和解析器背景，不归因于嵌入模型或硬件。",
+      "knowledge_organization": "新页面聚焦 Ollama + Chatbox 最小可用闭环，与底层 Embedding 基础设施、Transformers+FAISS Demo 和托管 RAG 页面分工明确；建立与本地 RAG 页面的双向关联。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-082/backups/index.md",
+      "sha256": "8ec0a040e494911363bfaf7b75553175aafec35a8f403f7f0bfc03236dc1f469"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-082/backups/knowledge-map.md",
+      "sha256": "57fabb8332d5528deed93cc1fe07d6fa19b27bac56db90ca4480581e93d6ecf4"
+    },
+    {
+      "original": "knowledge/pages/local-rag-demo-transformers-faiss.md",
+      "backup": "runtime/tasks/task-20261223-082/backups/local-rag-demo-transformers-faiss.md",
+      "sha256": "84e7b12f7eb003ad3b3e98e21f29dd7a6b02db614deb6d60cee62afcb224d4c3"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "task-20261223-044",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:42:39+08:00",
+  "updated_at": "2026-12-23T14:44:24+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14191《为博客构建“轻量级知识索引”（一）：从内容到结构——低成本的博客脉络演化思路》",
+  "input": {
+    "post_id": "14191",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（一）：从内容到结构——低成本的博客脉络演化思路",
+    "url": "/technology/cognition14191/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充从内容到结构的起点",
+    "更新 knowledge/knowledge-map.md 中的系列演进脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "博客结构是让读者知道在哪里和还能去哪里的可使用关系",
+      "网站地图、专题地图到统一知识地图的入口演化",
+      "文章层通过标签映射专题地图并设置统一兜底入口",
+      "文章结尾提示、the_content filter、single.php 与标签 slug 的实现取舍",
+      "主动表达结构与自动语义发现结构的区别及结合方式"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的起点，并入系列总览页，保留与第二篇结构设计、第三篇脚本和后续语义推荐阶段的差异。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向补充博客结构定义、文章层提示和入口收拢的起点脉络。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_38": true,
+      "map_count_38_38": true
+    },
+    "input_record_sha256": "8911b0972ef95dcad101537128a814b836fa940c0bf0f746da2b5f18b16d8cc5",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "71c2ea5809c30da8d339cf59299131aa84cf63ff177db7e3481fc04f15f40039",
+      "knowledge/knowledge-map.md": "9bcc8af92dcaaf1ecbeb0162e8e57cad029ee73ac866f5d20e7a332c8c5740f3"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对结构定义、入口收拢、标签映射、文章层提示、WordPress 实现和主动/自动结构方式的说明。",
+      "source_and_inference": "保留代码块未完整保留、标签 slug 一致性和个人博客适用边界，不把 LLM-Wiki 自动发现写成同一机制。",
+      "knowledge_organization": "并入系列总览页，作为第一篇起点，与结构设计、脚本、推荐和 Embedding 阶段按顺序区分。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-044/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "b1788dee3043b7a67e7ff745e61a47f7f326017727a67da67b1c077a68a28321"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-044/backups/knowledge-map.md",
+      "sha256": "9070fe4e2cc77e7b29eb63fab22b96a6764101572e9974eeab4548a77cf993c5"
+    }
+  ]
+}

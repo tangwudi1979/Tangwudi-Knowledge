@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-039",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:32:24+08:00",
+  "updated_at": "2026-12-23T14:34:35+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14289《AI与认知（一）：AI时代的创作重构——从信息处理到认知协作》",
+  "input": {
+    "post_id": "14289",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI与认知（一）：AI时代的创作重构——从信息处理到认知协作",
+    "url": "/technology/cognition14289/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建 AI 使用层次与创作协作页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "AI 输出看似合理但不等于可靠，依赖可能削弱判断",
+      "答案获取、生产提效、结构协同、认知增强四层使用方式及其风险",
+      "创作流程从线性步骤转向人机并行、动态迭代",
+      "内容架构师关注信息关系、整体结构与长期演化",
+      "人的判断、取舍和方向控制仍是最终决定因素"
+    ],
+    "created_files": [
+      "knowledge/pages/ai-usage-levels-and-creative-collaboration.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以 AI 使用层次与创作协作为独立主题，创建独立页面；与通才学习、LLM 生成机制和个人知识工程建立关联。",
+    "internal_relations": [
+      "AI 使用层次与创作协作 ↔ AI 时代的通才：认知协作的不同层面",
+      "AI 使用层次与创作协作 ↔ 大语言模型语言生成：生成能力与认知判断边界",
+      "AI 使用层次与创作协作 ↔ 个人知识工程：内容架构师与知识组织者"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向增加 AI 使用层次和创作协作线索，补充人的判断与内容架构角色。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_37": true,
+      "map_count_37_37": true
+    },
+    "input_record_sha256": "209784d245a62b14a2ef29021643c770ca07640cafc7364875b841120477cf84",
+    "knowledge_file_sha256": {
+      "knowledge/pages/ai-usage-levels-and-creative-collaboration.md": "d18bee340ead78f25d9d30329add50b91673b2760d28777e01a06e9f14efe84f",
+      "knowledge/index.md": "32e6b3e4a0cf932920be1f12e63e1683e61529f5e20dc266e028f8b7bff08b57",
+      "knowledge/knowledge-map.md": "bfff18cabcb23707bdb573d0fa6ebfc24010a89bb2a045a3d910494cfc4f97d0"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 AI 使用四层次、创作流程变化、内容架构师和人的最终判断的说明。",
+      "source_and_inference": "明确这是作者概念性分析，未引入外部认知科学结论；保留 AI 输出不确定性和人的判断边界。",
+      "knowledge_organization": "与通才页、LLM 页和个人知识工程页分别建立认知协作、生成机制和知识组织关联，未合并不同主题。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-039/backups/index.md",
+      "sha256": "5f22840c013611369dc60ed4a4cdcfb9400e45ac71978821fdf8161dd3caee05"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-039/backups/knowledge-map.md",
+      "sha256": "562d7c76f0dd4baddb5a2832f4c1645fbb7b67db696f70e64e13313e995503e2"
+    }
+  ]
+}

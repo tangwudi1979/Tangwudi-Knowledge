@@ -1,0 +1,160 @@
+{
+  "task_id": "task-20261223-057",
+  "task_type": "batch_ingestion_stage",
+  "created_at": "2026-12-23T15:12:05+08:00",
+  "updated_at": "2026-12-23T15:16:27+08:00",
+  "status": "completed",
+  "goal": "正式批量摄入第二批20篇：按最终降序计划处理 Post ID 14334 至 14059，并完成批次质量闭环",
+  "scope_post_ids": [
+    "14334",
+    "14310",
+    "14289",
+    "14257",
+    "14244",
+    "14228",
+    "14204",
+    "14191",
+    "14183",
+    "14164",
+    "14154",
+    "14147",
+    "14136",
+    "14126",
+    "14111",
+    "14105",
+    "14092",
+    "14083",
+    "14070",
+    "14059"
+  ],
+  "article_task_ids": [
+    "task-20261223-037",
+    "task-20261223-038",
+    "task-20261223-039",
+    "task-20261223-040",
+    "task-20261223-041",
+    "task-20261223-042",
+    "task-20261223-043",
+    "task-20261223-044",
+    "task-20261223-045",
+    "task-20261223-046",
+    "task-20261223-047",
+    "task-20261223-048",
+    "task-20261223-049",
+    "task-20261223-050",
+    "task-20261223-051",
+    "task-20261223-052",
+    "task-20261223-053",
+    "task-20261223-054",
+    "task-20261223-055",
+    "task-20261223-056"
+  ],
+  "result": {
+    "completed_articles": 20,
+    "created_knowledge_pages": 15,
+    "updated_existing_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "final_knowledge_pages": 50,
+    "final_completed_articles": 55,
+    "remaining_articles_not_started": 209,
+    "next_post_id": "14048",
+    "stage_report": "runtime/tasks/second-formal-batch-stage-20261223.md",
+    "new_pages": [
+      "knowledge/pages/emby-public-display-with-cloudflare.md",
+      "knowledge/pages/ai-usage-levels-and-creative-collaboration.md",
+      "knowledge/pages/wow-mists-of-pandaria-class-mechanics.md",
+      "knowledge/pages/korean-democratization-interruptions-and-1987-breakthrough.md",
+      "knowledge/pages/web-content-model-and-page-separation.md",
+      "knowledge/pages/bing-favicon-site-recognition-and-display.md",
+      "knowledge/pages/ramanujan-intuition-and-era-mismatch.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md",
+      "knowledge/pages/embedding-service-pve-lxc.md",
+      "knowledge/pages/local-rag-demo-transformers-faiss.md",
+      "knowledge/pages/cardiac-rhythm-defibrillation-and-pacemaker.md",
+      "knowledge/pages/intervals-chords-and-harmony.md",
+      "knowledge/pages/cross-border-access-whitelist-trends.md",
+      "knowledge/pages/telegram-passkey-login.md",
+      "knowledge/pages/wordpress-mail-control-multinode.md"
+    ],
+    "checks": {
+      "all_20_tasks_completed": true,
+      "state_matches_tasks": true,
+      "all_second20_in_state": true,
+      "plan_order_preserved": true,
+      "index_links_all_50_pages": true,
+      "map_links_all_50_pages": true,
+      "no_broken_links": true,
+      "no_duplicate_titles": true,
+      "source_ids_valid": true,
+      "sync_check_passed": true,
+      "no_lock_or_pending_transaction": true,
+      "batch_quality_closure_passed": true,
+      "stop_after_second20": true
+    },
+    "quality_closure": {
+      "quality_issues_added": 0,
+      "blocking_issues": 0,
+      "non_blocking_boundaries": [
+        "医学内容未外部核实，不构成医疗建议",
+        "Cloudflare/Emby/Ollama/Hugging Face/Bing/Telegram/WordPress 邮件机制和跨境访问治理具有版本与时间背景",
+        "部分输入代码块未完整保留，页面未补写实现",
+        "个人经验、文化观察和概念性分析未写成普遍结论"
+      ]
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-057/backups/knowledge-map.md",
+      "sha256": "666cf1b4e2dd04b1870ed0ba38087560d331ae0a620bdd31435d6ff4ec6ae279"
+    }
+  ],
+  "final_closure": {
+    "closed_at": "2026-12-23T15:16:27+08:00",
+    "final_status": "accepted",
+    "batch_status": "completed",
+    "final_acceptance": "passed",
+    "quality_review": {
+      "twenty_article_self_checks_complete": true,
+      "created_pages_exist": 15,
+      "updated_existing_pages_exist": 1,
+      "series_context_preserved": true,
+      "quality_issues_added": 0,
+      "substantive_issues_omitted": false
+    },
+    "engineering_recheck": {
+      "twenty_article_tasks_completed": true,
+      "batch_task_completed": true,
+      "ingest_state_completed_articles": 55,
+      "formal_plan_processed_articles": 40,
+      "remaining_articles": 209,
+      "twenty_sync_calls_recorded_successful": true,
+      "sync_state": "COMMITTED",
+      "transaction_status": "INITIALIZED",
+      "blocking_lock_or_pending_transaction": false,
+      "temp_files_remaining": false
+    },
+    "knowledge_organization": {
+      "knowledge_pages": 50,
+      "index_page_links": 50,
+      "map_page_links": 50,
+      "map_article_count": 55,
+      "map_page_count": 50,
+      "broken_links": 0,
+      "duplicate_titles": 0
+    },
+    "quality_issues_record": {
+      "file": "runtime/tasks/quality-issues.md",
+      "modified": false,
+      "second_batch_issues_added": 0,
+      "open_blocking_issues": 0
+    },
+    "non_blocking_pending_verification": [
+      "医学内容（心脏节律、除颤/起搏）未外部核实，不构成医疗建议",
+      "Cloudflare、Emby、Ollama、Hugging Face、Bing、Telegram、WordPress 邮件机制和跨境访问治理具有产品、网络与版本时间背景",
+      "部分摄入输入未完整保留代码块，页面未补写实现",
+      "个人经验、文化历史观察和概念性分析未外推为普遍结论"
+    ]
+  }
+}

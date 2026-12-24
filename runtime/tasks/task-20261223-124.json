@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-124",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:07:40+08:00",
+  "updated_at": "2026-12-23T20:07:49+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12726《在 Mac mini(M4 Pro)上部署 Llama 3.2：通过 Ollama 实现高效运行与跨域访问优化全攻略》",
+  "input": {
+    "post_id": "12726",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "在 Mac mini(M4 Pro)上部署 Llama 3.2：通过 Ollama 实现高效运行与跨域访问优化全攻略",
+    "url": "/technology/homedatacenter12726/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Mac mini M4 Pro 上以源码方式安装 Ollama 并运行 Llama 3.2 3B 的实践",
+      "Llama 3.2 3B 在 Intel i5-13400 仅 CPU 与 M4 Pro 上的输出速度对比",
+      "Ollama 4-bit 量化、M4/M4 Pro 硬件差异和本地模型资源边界",
+      "Ollama CORS/跨域访问在 Docker、Linux、macOS 下的不同处理方式",
+      "launchctl setenv、终端 export、Ollama App 与命令行进程的启动关系",
+      "Llama 3.2 Vision 11B 的图文输入能力、架构说明和作者单次 GPU 利用率观察"
+    ],
+    "created_files": [
+      "knowledge/pages/local-llm-ollama-and-clients.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建本地大语言模型页面，先承载 Ollama/Mac 硬件/跨域访问/LobeChat 接入，后续同批的 Ollama、LobeChat 和 API 供应商文章继续增量补充，避免为每篇文章拆成碎片页。",
+    "internal_relations": [
+      "本地 Ollama 对话模型 ↔ Embedding 基础设施：同一运行时用于不同模型任务",
+      "本地 Ollama ↔ LobeChat/Chatbox：模型服务与客户端接入"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向新增本地大语言模型、Ollama 跨域访问和 Mac 硬件测试边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_89": true,
+      "map_count_89_89": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "f7c841ab2b7f3c5658b33c90da963147b3eb4a377162d6bb82160b8ccaf31591",
+    "knowledge_file_sha256": {
+      "knowledge/pages/local-llm-ollama-and-clients.md": "003b5b8120a5a6333b61917d55f51923230d0050803705cae0942492b67c852d",
+      "knowledge/index.md": "48ffbd29a7c7ef9e866674ae5fbb08261df0c95c4810549db3ac62bfa185d126",
+      "knowledge/knowledge-map.md": "ec4b64c3de07b97a761b202caa35359ee552775cd752e19628c5f50647ff3980"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 M4 Pro/Ollama、Llama 3.2 3B 与 Vision 11B、量化、跨域访问和 macOS 启动方式的说明；保留作者测试环境与版本边界。",
+      "source_and_inference": "未补写未保留的命令和配置；把 1 分 41 秒、约 5 秒、GPU 0—33% 等写成作者单次测试观察，未外推为普遍性能。",
+      "knowledge_organization": "新页面聚焦本地大语言模型运行与客户端接入，与 embedding 基础设施、本地图像生成和 Chatbox 页面形成层次区分。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-124/backups/index.md",
+      "sha256": "c4153560a50e96db39b80fcc2bbd1d42739ddea1e007c0bce9fab48b3e8c9383"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-124/backups/knowledge-map.md",
+      "sha256": "c09a77e1be9ca7e630b958c0df8277da534328d42852aa7f4c5dff9cfe8e661b"
+    }
+  ]
+}

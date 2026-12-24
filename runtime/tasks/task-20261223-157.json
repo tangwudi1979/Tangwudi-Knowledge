@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-157",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:23:11+08:00",
+  "updated_at": "2026-12-23T21:23:41+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12230《umami(2.11.3)详细搭建教程》",
+  "input": {
+    "post_id": "12230",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "umami(2.11.3)详细搭建教程",
+    "url": "/technology/homedatacenter12230/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Umami 源码部署的 Node.js/Yarn/Git/数据库依赖和环境问题",
+      "MariaDB/MySQL 与 PostgreSQL 的兼容差异及 Docker Compose 推荐",
+      "Umami 数据库初始化方式和跨版本升级的镜像/站点 ID 风险",
+      "追踪脚本改名、脚本放 R2/COS+CDN、data-host-url 和域名过滤配置",
+      "仪表板内网地址暴露和 SSRF 风险",
+      "升级前备份数据库和配置、升级后验证数据接收"
+    ],
+    "created_files": [
+      "knowledge/pages/umami-deployment-and-upgrade.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Umami 部署/升级页面，聚焦部署方式、配置优化和风险边界；与自部署/托管取舍、WordPress 可用性和 R2 页面形成关联。",
+    "internal_relations": [
+      "Umami ↔ 自部署/托管取舍：Umami 迁移的维护成本",
+      "Umami ↔ WordPress 可用性：访问统计与监控的不同目的",
+      "Umami ↔ R2：追踪脚本外置/CDN 的静态资源优化"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Umami 源码/Docker 部署、配置优化和升级边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_110": true,
+      "map_count_110_110": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1ee9ed0fd0a7b3dcc516bf8e40439b972ae1308e39a7dd40682330a290ee9242",
+    "knowledge_file_sha256": {
+      "knowledge/pages/umami-deployment-and-upgrade.md": "f5f3ae8fef9cc9f4475799be9cdf5e93d0da2653bc5e9b00eb5fd500c0695f88",
+      "knowledge/index.md": "fa72df22004817d3d9f47c6cc337a63f48ce366eda03107ba68b8a9e5577c9b1",
+      "knowledge/knowledge-map.md": "96f93b3fdd752eb1aa703a3357c6298fb83e1326a64f629f9930cb5e19abc95a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对源码/Docker 部署、数据库兼容、配置优化、升级和备份的说明；保留 Umami 版本和数据库支持的时间背景。",
+      "source_and_inference": "未补写未保留的 compose/环境变量；未把 MariaDB 失败写成所有环境必然失败，也未把域名过滤分享链接当成访问控制。",
+      "knowledge_organization": "新建 Umami 部署页，与自部署/托管取舍、WordPress 可用性和 R2 页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-157/backups/index.md",
+      "sha256": "d7c788c0c8f3f34a4095281ee77a4308abcafac92b58831d02d4d6ea0169dff8"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-157/backups/knowledge-map.md",
+      "sha256": "19e49de870f8f88d7aef1d6d95add73522ae94322e6e4609e6e46b47f80f55b9"
+    }
+  ]
+}

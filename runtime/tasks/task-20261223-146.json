@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-146",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:25:44+08:00",
+  "updated_at": "2026-12-23T20:25:54+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12329《cloudflare教程(三) 如何进入CF的边缘网络及如何选择适合的回源方式》",
+  "input": {
+    "post_id": "12329",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "cloudflare教程(三) 如何进入CF的边缘网络及如何选择适合的回源方式",
+    "url": "/technology/homedatacenter12329/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Cloudflare 边缘网络的全球分布、低延迟、高可用、安全和 Workers 能力",
+      "小橙云、自选 IP、Workers 和 WARP 等进入边缘网络的方式",
+      "国内 Free 用户可能被分配到海外节点及回源路径的影响",
+      "公网 IP 回源与 Tunnel 回源的配置条件、适用场景和端口边界",
+      "Cloudflare SSL/TLS 关闭/灵活/完全/完全（严格）四种模式",
+      "Tunnel 发布内网其他设备时的可达地址和稳定性边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-platform-and-access-paths.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare 平台与接入路径页面，先承载边缘网络、橙云、回源和 SSL；后续 12303 平台介绍继续增量补充。",
+    "internal_relations": [
+      "接入路径 ↔ CDN/Anycast：边缘进入与回源优化",
+      "Tunnel 回源 ↔ Zero Trust：隧道发布和访问控制",
+      "SSL 模式 ↔ acme.sh：边缘证书与源站证书职责"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增边缘网络、橙云、Workers/WARP、公网 IP/Tunnel 回源和 SSL 模式，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_104": true,
+      "map_count_104_104": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "19d12edb10b3292ca2e667cc402ecfd8d37c534e01b7c1284b9671b3f803407a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-platform-and-access-paths.md": "29643cad105fd790466a88d4ac02b59d63de6d4a603b09e6229989c700c15925",
+      "knowledge/index.md": "afe0bc7d79573a661501182af8aeee3b62df70e2698233871af9cb271b768865",
+      "knowledge/knowledge-map.md": "153ab1a68826f31959abf19f28ae120cb03389b24d49d9a49d9ae0f93a9a4b73"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对边缘网络、橙云、自选 IP/Workers/WARP、公网 IP/Tunnel 回源、端口和 SSL 模式的说明；保留节点/国内合作的时间背景。",
+      "source_and_inference": "未补写未保留的配置和截图；未把自选 IP 写成官方稳定方案，也未把 Tunnel 写成对所有网络都稳定。",
+      "knowledge_organization": "新建平台接入页，先容纳边缘/回源/SSL，后续并入 Cloudflare 平台介绍，与 CDN、Tunnel、Zero Trust 和证书页面形成层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-146/backups/index.md",
+      "sha256": "a225097b5922b3b8daf78f329fda0dd21a323ac249916b33e56499f8a477e2de"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-146/backups/knowledge-map.md",
+      "sha256": "5f66496dc2ca81dd10030bf6e078e6e9611a8dd2383347a0d0e8b73a4c4f3501"
+    }
+  ]
+}

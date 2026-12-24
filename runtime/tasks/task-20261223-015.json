@@ -1,0 +1,66 @@
+{
+  "task_id": "task-20261223-015",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:55:46+08:00",
+  "updated_at": "2026-12-23T08:55:59+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14816《AI时代观察（二）：从算命到人工智能，人类如何从已知推断未知？》",
+  "input": {
+    "post_id": "14816",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI时代观察（二）：从算命到人工智能，人类如何从已知推断未知？",
+    "url": "/technology/cognition14816/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-015/backups/index.md.bak",
+      "sha256": "50a8812c50f7ad846099b8ddf2896b031dce4578b750e2d1009e131706d70ebf"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-015/backups/knowledge-map.md.bak",
+      "sha256": "4d75c63b688a9db6f02c1081d13fd5a01874a8dad367c30948c1aedf7006be79"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "古代象征体系的解释结构与未经验证的预测边界",
+      "经验模式压缩、选择性记忆和确认偏差",
+      "统计对照与重复验证如何检验经验规律",
+      "科学模型、概率量化和预测校准/过拟合",
+      "机器学习与深度学习如何改变模式发现和特征表示分工",
+      "大模型Token预测与跨任务迁移的含义和边界",
+      "数字孪生、动态未来推演仍属设想"
+    ],
+    "created_files": [
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "文章围绕“从已知推断未知”的认知演化形成单一综合页，不按易经、机器学习等关键词机械拆页。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "首次形成知识推断与认知方法方向及综合页面。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "speculative_boundary_preserved": true
+    },
+    "input_record_sha256": "772359ff9d88ed5c5b4eb52b6c141a365993befa4e9166f4469f0487e138a7ca",
+    "knowledge_file_sha256": {
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md": "87597a6f81aa7aca4bb521cd246b4668844f94a14b6cce84dc2a241f3db6e717",
+      "knowledge/index.md": "5e161a49ffd948b772b9481dfc864417115181686b00665fb7840b7e3e04995c",
+      "knowledge/knowledge-map.md": "b9fac1d9f296a2ecbff612bddcc5672781cd838b508264314e5629a51a67cc61"
+    },
+    "external_sources_introduced": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "task-20261223-097",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:39:30+08:00",
+  "updated_at": "2026-12-23T16:40:50+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13376《dnscrypt-proxy(v2.1.8) 多场景配置指南：从上游部署到下游集成》",
+  "input": {
+    "post_id": "13376",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "dnscrypt-proxy(v2.1.8) 多场景配置指南：从上游部署到下游集成",
+    "url": "/technology/homedatacenter13376/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与家庭 DNS 分流、AdGuard Home 和 Cloudflare Tunnel 页面的关系",
+    "按知识组织原则增量更新同一 DNS 主题页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "dnscrypt-proxy 作为 DNS 中继的上/下游部署位置与服务对象",
+      "本地监听+加密上游、本地监听+系统 DNS、公网监听+DoH/DNSCrypt 三类场景",
+      "dnscrypt-proxy 2.1.8 配置变化、源码/Docker 安装和 systemd 服务",
+      "DNSCrypt stamp 的组成、用途及公网 IP/端口暴露带来的限制",
+      "Cloudflare Tunnel 发布 DoH 的 HTTPS 服务类型、Origin Server Name 和 Host Header",
+      "dnscrypt-proxy 轻量/无 UI/基于 IP+公钥连接与 AdGuard Home/NextDNS 的取舍"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/home-dns-split-routing-dnsmasq-smartdns.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/home-dns-split-routing-dnsmasq-smartdns.md"
+    ],
+    "page_organization": "将 dnscrypt-proxy 作为加密 DNS 中继并入家庭 DNS 页面，与 dnsmasq/SmartDNS 的分流能力形成互补；不另建 DNS 工具页，不复制完整配置。",
+    "internal_relations": [
+      "家庭 DNS 分流与加密中继：dnsmasq/SmartDNS 与 dnscrypt-proxy 的分工",
+      "家庭 DNS ↔ 家庭软路由：DNS 中继与网络入口"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 dnscrypt-proxy 加密中继、stamp 和 Cloudflare Tunnel DoH，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_74": true,
+      "map_count_74_74": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "967a563c133e5333336e8bb0c996f35eb746708284eeb14a1a8d57149b5b3256",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-dns-split-routing-dnsmasq-smartdns.md": "984778f7e788c2a54e2054e3b936f66a244e24ad27b1bc89f3d3cfb366079948",
+      "knowledge/index.md": "96a8242c5c536b8ee11d23e961ce443a6fa186ddb8745741d00388cbc9c045c5",
+      "knowledge/knowledge-map.md": "07c28306474d2c4ee8361992201dca760c2ac06b7d9e548d624e5e7e3791c1cb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 dnscrypt-proxy 中继定位、三类部署场景、2.1.8 配置、stamp、Cloudflare Tunnel DoH 和 AdGuard Home 下游选择的说明；保留作者的网络背景与合规边界。",
+      "source_and_inference": "未补写未保留的配置、命令和参数；GFW/SNI 等背景保留为作者语境，不把绕过网络限制写成推荐目标，也未核实 Cloudflare 条款或当地法律。",
+      "knowledge_organization": "与 dnsmasq/SmartDNS 合并为家庭 DNS 主题，按“分流”和“加密中继”分工，避免重复创建 DNS 工具页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/home-dns-split-routing-dnsmasq-smartdns.md",
+      "backup": "runtime/tasks/task-20261223-097/backups/home-dns-split-routing-dnsmasq-smartdns.md",
+      "sha256": "dbb825ddd770c7d80cfbc3f67c6478429cc3cf0c30a9237a649534b370391c37"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-097/backups/index.md",
+      "sha256": "95ef25fdb60a2d5804ef38ed81f9796e7a91ce4b4a8c12cedac4bf0567b52e8d"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-097/backups/knowledge-map.md",
+      "sha256": "b93e3cc04c2a0ce8cd28d07ca27917dbe381467b0ade8afe50669ff0d529af8f"
+    }
+  ]
+}

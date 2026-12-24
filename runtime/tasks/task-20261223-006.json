@@ -1,0 +1,72 @@
+{
+  "task_id": "task-20261223-006",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:20:35+08:00",
+  "updated_at": "2026-12-23T08:20:46+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 165《macos开机自动加载SMB分享的网络磁盘》",
+  "input": {
+    "post_id": "165",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "macos开机自动加载SMB分享的网络磁盘",
+    "url": "/technology/skill165/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-006/backups/index.md.bak",
+      "sha256": "eb2b4d538d81fff644a36f92cff9eeea8b8def2e8246528f23749f799fca780c"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-006/backups/knowledge-map.md.bak",
+      "sha256": "204d8af3eb2c5448e3d0cf1171c2ba037d4ebf334e752f6a06d03f8c25642b3e"
+    },
+    {
+      "original": "knowledge/pages/komga-comic-library-selection-and-deployment.md",
+      "backup": "runtime/tasks/task-20261223-006/backups/komga-comic-library-selection-and-deployment.md.bak",
+      "sha256": "297522a4cb81d48274d0ff86f98930d236dafcb071dcc72f3e846ff5a92b44f1"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "macOS autofs 的 auto_smb/auto_master 配置结构",
+      "Catalina/Big Sur 及之后 /System/Volumes/Data 路径约束",
+      "Docker Desktop 共享与 Users/Shared 目录安排",
+      "SMB 专用账号、密码字符和系统升级覆盖风险"
+    ],
+    "created_files": [
+      "knowledge/pages/macos-automount-smb-network-drive.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/komga-comic-library-selection-and-deployment.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "macOS SMB 自动挂载形成独立页面；同时更新 Komga 页面以建立网络存储服务与客户端挂载的真实关联。",
+    "internal_relations": [
+      "macos-automount-smb-network-drive.md <-> komga-comic-library-selection-and-deployment.md：Komga 大容量资源依赖 NAS SMB，macOS 页提供客户端自动挂载实践"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管方向新增 macOS SMB 接入并建立与 Komga 的关联。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "bidirectional_links_present": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "66b58ddbbb2e7ca4fb000cf34b97578d5165f10a86ab20e9979de538ad3b836c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/macos-automount-smb-network-drive.md": "5c111d6400093a91fb7731dc64f2cd7f3e34fb787ed687dd23b5b562a4446122",
+      "knowledge/pages/komga-comic-library-selection-and-deployment.md": "08b58326d1f2d2bb8e0e3ca05ed85c0b7606554105233fbb6ef785845fde0293",
+      "knowledge/index.md": "a07088bf6e0f1dec7d053715775febadd3c946b8273b869bd605005ad181287b",
+      "knowledge/knowledge-map.md": "06aac9eb24b0620d1c471c515367cb02829ff4aea377ddd5cc659e19a2624b9a"
+    },
+    "external_sources_introduced": []
+  }
+}

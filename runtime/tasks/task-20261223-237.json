@@ -1,0 +1,77 @@
+{
+  "task_id": "task-20261223-237",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:16:27+08:00",
+  "updated_at": "2026-12-23T23:16:28+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 347《debian系列 配置ssh公钥登录》",
+  "input": {
+    "post_id": "347",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "debian系列 配置ssh公钥登录",
+    "url": "/technology/debian347/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "SSH Password/Keyboard Interactive/Public Key 三类认证",
+      "目标端或客户端生成密钥、authorized_keys 白名单",
+      "密钥权限、sshd 公钥认证、root 选项和 ssh-copy-id -i"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/debian-system-operations-and-autostart.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/debian-system-operations-and-autostart.md"
+    ],
+    "page_organization": "在 Debian 系统运维页面增量补充 SSH 公钥认证，保留开机启动文章语境，并移除尚未摄入来源的占位。",
+    "internal_relations": [
+      "SSH 公钥 ↔ Debian 开机启动：同一系统运维页面",
+      "SSH 公钥 ↔ PVE/LXC：远程管理基础"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Debian 运维页面补充 SSH 公钥认证，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_149": true,
+      "map_count_230_149": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "595d28400274a16f3364f521377ca9b23aab0d7e00f9be0f3d96078d2dc5b48f",
+    "knowledge_file_sha256": {
+      "knowledge/knowledge-map.md": "323781ea662d6b53ca76901ce72eac69644a40b743ec130311cfd23f7e96eb1d",
+      "knowledge/pages/debian-system-operations-and-autostart.md": "10055ecb928387d55d4c1f357cbbadb20716b6a8555f18e440a21a9e34ea1a07"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对三类 SSH 认证、公私钥生成/上传、authorized_keys、权限、sshd、root 和 ssh-copy-id -i 的说明；未补写未保留的命令和配置值。",
+      "source_and_inference": "将“公钥认证最安全”保留为作者判断，未将未出现的权限数值或 sshd 参数补成事实。",
+      "knowledge_organization": "将 SSH 公钥登录并入 Debian 系统运维页面，不另建重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-237/backups/knowledge-map.md",
+      "sha256": "be9ae05389a35d161cb7ca3b8dddef9fc201087002e3c3d1512973207c636887"
+    },
+    {
+      "original": "knowledge/pages/debian-system-operations-and-autostart.md",
+      "backup": "runtime/tasks/task-20261223-237/backups/debian-system-operations-and-autostart.md",
+      "sha256": "65996685604e7f9e4255a65656cbd80505e342600737c7e69adec2e2385a6690"
+    }
+  ]
+}

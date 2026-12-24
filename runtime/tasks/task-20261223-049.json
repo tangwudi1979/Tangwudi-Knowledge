@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-049",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:53:18+08:00",
+  "updated_at": "2026-12-23T14:55:50+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14136《从局部到整体：站在”系统”视角看世界》",
+  "input": {
+    "post_id": "14136",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从局部到整体：站在”系统”视角看世界",
+    "url": "/technology/cognition14136/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建系统视角页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "跨技术、声乐、医学、自然、社会与艺术的系统体验",
+      "工程系统与自然/社会系统的区别",
+      "老子、缘起、柏拉图和亚里士多德的系统线索",
+      "作者的系统定义：部分、关系、反馈、层级和动态平衡",
+      "技术/自然/生命/社会/艺术中的系统特征",
+      "系统思维在学习、情绪、关系和生活中的应用",
+      "人处于系统之中而非系统之外的站位"
+    ],
+    "created_files": [
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以跨领域系统视角为独立主题创建页面；按定义、古代线索、领域案例和日常应用组织，不拆成哲学人物碎片页。",
+    "internal_relations": [
+      "系统视角 ↔ 缘起性空：相互依存与整体关系的古代思想线索",
+      "系统视角 ↔ AI 时代通才：跨领域学习与结构连接",
+      "系统视角 ↔ 个人知识工程：局部知识在整体网络中的位置"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向增加系统视角，连接工程、自然、生命、社会、艺术与古人思想。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_43": true,
+      "map_count_43_43": true
+    },
+    "input_record_sha256": "1e8d960f45fa0613d0f98450fdfffa013f2417ca8c77c0b636c2491b4cd76cf2",
+    "knowledge_file_sha256": {
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md": "ae1eb36f79c8a8df09afa6c4fc020554acddbf3cb93f3c5ac1aec550a0babda1",
+      "knowledge/index.md": "1a2f3e81f3eda7cd1c89ddf92ac4463e86c6831fa0ee8590d72d462e641c9e8f",
+      "knowledge/knowledge-map.md": "4ff8b18780e10018811baf41be8a1021dc45d1629a7322193ba6f585a52960f2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对工程/自然系统、古人思想、系统定义、领域案例和日常应用的说明。",
+      "source_and_inference": "明确是作者概念性综合而非系统科学教材；保留对古人思想的现代重读性质，不写成唯一学科结论。",
+      "knowledge_organization": "以跨领域系统视角组织，不拆成多个哲学人物页；与缘起、通才和个人知识工程建立具体关联。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-049/backups/index.md",
+      "sha256": "805e6cb5a68d1032a6aa77276feb8f4afd1cf98ad833aedcd5c524efa4d927c5"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-049/backups/knowledge-map.md",
+      "sha256": "93255cf305d4f140c5039c5956f3957c8f1ca3831b88c483ee9f7d3c797087f7"
+    }
+  ]
+}

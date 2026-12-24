@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-201",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:16:48+08:00",
+  "updated_at": "2026-12-23T22:17:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11092《使用docker基于go-file搭建支持用户认证的轻量级文件分享系统》",
+  "input": {
+    "post_id": "11092",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于go-file搭建支持用户认证的轻量级文件分享系统",
+    "url": "/technology/docker11092/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "go-file 支持用户认证的轻量文件分享定位",
+      "Docker 部署、默认管理员密码修改、普通/管理员用户和上传/下载权限",
+      "文本/视频/简易图床/在线预览和 PicGo 插件",
+      "首页上传与自建目录上传的可见性/删除差异",
+      "缺少文件管理、分享密码、过期/阅读次数等边界"
+    ],
+    "created_files": [
+      "knowledge/pages/self-hosted-file-sharing-tools.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建自建文件分享工具页面，先承载 go-file；后续 5849 的 Pingvin Share 继续增量补充，形成轻量文件分发工具对照。",
+    "internal_relations": [
+      "go-file ↔ Pingvin Share：不同轻量文件分享工具",
+      "go-file ↔ Chevereto：简易图床与完整图床",
+      "文件分享 ↔ 反向代理/Cloudflare：公网发布和访问控制"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 go-file 用户认证、上传下载权限和轻量文件分发边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_128": true,
+      "map_count_128_128": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d8210fadd086e4fe3920a96351b789efed24b815dffa30f6beddf7cc75cd19a7",
+    "knowledge_file_sha256": {
+      "knowledge/pages/self-hosted-file-sharing-tools.md": "31f08eef6d2b594d3ea3e260f0c3650f72d76b1773daf027e74014d873e7d143",
+      "knowledge/index.md": "70ddabeb9a3446af23474fdd10edbaaea303d177e74560a7bc41417bf6a56258",
+      "knowledge/knowledge-map.md": "a6ecaf0f79755829c8a44e0c23929547f0b322eddc221c4b6abc8c32bef73978"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 go-file 定位、默认账号/权限、文本/视频/图床、首页/目录和功能缺口的说明；保留镜像/配置未保留边界。",
+      "source_and_inference": "未补写未保留的 Docker 命令；未把 go-file 写成完整网盘，也未忽略默认密码和公开上传风险。",
+      "knowledge_organization": "新建文件分享工具页面，与跨设备传输、Chevereto 和反向代理页面形成层次，后续并入 Pingvin Share。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-201/backups/index.md",
+      "sha256": "6d5859acbc48b2fe10a3b9172e6d2feaf3391de2455dfcd5a932d237384a71a1"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-201/backups/knowledge-map.md",
+      "sha256": "582d03f6bb37a3ae00cecfd6406c9e1e2f400801c2b3a7c9fefd95b0903bf77b"
+    }
+  ]
+}

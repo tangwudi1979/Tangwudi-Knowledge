@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-242",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:21:32+08:00",
+  "updated_at": "2026-12-23T23:21:32+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 577《浅谈三种虚拟技术：Virtual Machine、LXC、docker》",
+  "input": {
+    "post_id": "577",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "浅谈三种虚拟技术：Virtual Machine、LXC、docker",
+    "url": "/technology/homedatacenter577/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "VM 虚拟全套硬件、隔离和模板边界",
+      "LXC 共享 Linux 内核、低开销和快速创建",
+      "Docker 应用运行环境与 LXC/cgroup/namespace 关系",
+      "作者 M1 Mac mini/PVE、LXC/VM/Docker 分工与特权限制"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/nas-selection-and-virtualization-models.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/nas-selection-and-virtualization-models.md"
+    ],
+    "page_organization": "在 NAS/虚拟化页面增量补充 VM/LXC/Docker 模型和作者环境，形成从硬件选型到虚拟化部署的连续主题。",
+    "internal_relations": [
+      "虚拟化模型 ↔ PVE 升级：PVE 主机与 VM/LXC 环境",
+      "虚拟化模型 ↔ Minecraft/Next-terminal：LXC/Docker 应用实例",
+      "虚拟化模型 ↔ NAS 选型：NAS 回归存储与 mini 主机承载计算"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 NAS 选型页面补充 VM/LXC/Docker 模型，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_151": true,
+      "map_count_235_151": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "390b6669180f35945dfd0668e39f083037b3b33bdae83220aaa75ec9a0e6a327",
+    "knowledge_file_sha256": {
+      "knowledge/pages/nas-selection-and-virtualization-models.md": "85c20a15606ed186503dfc0624a7eadc467ba1ab6526761358770b17e25cef92",
+      "knowledge/knowledge-map.md": "c3a05ac5f61c2dc4e59ba7c02359cfb015b66e0e7ab01e33ff126f950f744a39"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 VM/LXC/Docker 虚拟范围、隔离/开销、M1/PVE 环境、LXC 限制和作者选择原则的说明；未补写未保留的命令和性能数据。",
+      "source_and_inference": "将 Docker 与 LXC 的关系和作者选择保留为文章解释/个人实践，未把“Docker 是 LXC 加强版”写成所有技术定义下的唯一表述。",
+      "knowledge_organization": "将虚拟化模型并入 NAS/基础设施选型页面，避免单独拆成重复概念页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-242/backups/knowledge-map.md",
+      "sha256": "f82e60da7db3945beca835bcf3fe1b6c0e353961ab757ed357dac7bf87b9bf8a"
+    },
+    {
+      "original": "knowledge/pages/nas-selection-and-virtualization-models.md",
+      "backup": "runtime/tasks/task-20261223-242/backups/nas-selection-and-virtualization-models.md",
+      "sha256": "03876e1a97cc6228f13493be1547cfa11061658ecef4f56a251b91a855276da1"
+    }
+  ]
+}

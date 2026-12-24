@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-205",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:20:53+08:00",
+  "updated_at": "2026-12-23T22:21:05+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 8875《使用docker基于NPM搭建自己的反向代理》",
+  "input": {
+    "post_id": "8875",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于NPM搭建自己的反向代理",
+    "url": "/technology/docker8875/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "NPM Docker 部署、目录挂载和初始化",
+      "Let's Encrypt/Cloudflare DNS API Token/证书数量限制",
+      "Forward Hostname/IP 在跨主机、同 bridge、默认 bridge、Docker Desktop 的差异",
+      "Advanced Host/端口头和 GUI 反向代理边界"
+    ],
+    "created_files": [
+      "knowledge/pages/nginx-proxy-manager-reverse-proxy.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 NPM 反向代理页面，聚焦 Docker 网络可达性、SSL 和高级头；与 NginxWebUI、Tunnel 和 IT-Tools 页面形成关联。",
+    "internal_relations": [
+      "NPM ↔ NginxWebUI：不同 Nginx 图形化管理路线",
+      "NPM ↔ Docker 网络：Forward Hostname/IP 可达性",
+      "NPM ↔ IT-Tools/Cryptgeon：应用发布入口"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 NPM Docker 反代、SSL、网络模式和高级头边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_131": true,
+      "map_count_131_131": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "2a62c77e8e327c61193ac86253633976d7d59c0385522348931f77d985825e80",
+    "knowledge_file_sha256": {
+      "knowledge/pages/nginx-proxy-manager-reverse-proxy.md": "ebdd6c1c802b6c8ccfbb912009cb26a0795b6a12407444af2ca95868c796f8dc",
+      "knowledge/index.md": "91cbfb8e239c77b9e02251f65733e4786667106e7330a7d6a124c3e68d4c7cbf",
+      "knowledge/knowledge-map.md": "a837ab6703d32be79e394db4c5c75670c0982035b3c90713e325a640fdb06b71"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 NPM 部署/初始化、SSL、Forward Hostname/IP 网络模式、Advanced 和 GUI 反代的说明；保留命令/版本未保留边界。",
+      "source_and_inference": "未补写未保留的 Docker 命令/默认端口；未把 127.0.0.1 写成所有 Docker NPM 场景都适用，也未忽略 GUI 访问控制。",
+      "knowledge_organization": "新建 NPM 页面，与 NginxWebUI、Tunnel 和 IT-Tools 页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-205/backups/index.md",
+      "sha256": "c5d17e0ea531b0f39792896828b2040ad6d57cde96ea84b7f2945de485585fe9"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-205/backups/knowledge-map.md",
+      "sha256": "1198d9c0d2527cdc6ab4f9a998d00808cda7dfeaf2f3c039733a73926d5b2cf2"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-116",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:53:37+08:00",
+  "updated_at": "2026-12-23T19:55:17+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12865《Rank Math SEO 设置与优化：从安装到常用功能模块介绍》",
+  "input": {
+    "post_id": "12865",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Rank Math SEO 设置与优化：从安装到常用功能模块介绍",
+    "url": "/technology/homedatacenter12865/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress SEO、AI 可读博客页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Yoast SEO、AIOSEO 与 Rank Math 的比较和作者更换插件经历",
+      "Rank Math 的 Dashboard、General Settings、404 Monitor、Analytics、Redirections、Sitemap、Instant Indexing、Titles & Meta、SEO Analyzer、Status & Tools",
+      "SiteLink 由搜索引擎决定，插件只能影响结构化数据、Sitemap、元信息和索引提交",
+      "更换 SEO 插件可能带来排名/流量波动，旧文章关键词补录成本高"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-rank-math-seo.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/wordpress-rank-math-seo.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Rank Math SEO 页面，承载插件模块、Sitemap/结构化数据和搜索展示边界；与个人数字人格页的 JSON-LD/作者实体内容形成关联。",
+    "internal_relations": [
+      "Rank Math SEO ↔ 个人数字人格：结构化数据、Sitemap 与作者实体"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增 Rank Math SEO、Sitemap、Schema 和搜索展示边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_85": true,
+      "map_count_85_85": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "10a5c0a4c15258bd5f58c28fd36dfa8a2720e272b2895a1e3b1a5413ec363d3c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-rank-math-seo.md": "feb6aee42cc8f0498ece077ac2a384f5658b367f050423bdffe34c2f1f6a3da3",
+      "knowledge/index.md": "3430c211e5d8f0b8c637b0335384d093120bdce8e14b481269d0f1f913c2fc61",
+      "knowledge/knowledge-map.md": "a1937803ef1703c22b3ad65621ccde6458109595e7831fec4eff5c9d09326d35"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 SEO 插件比较、Rank Math 模块、Sitemap/Instant Indexing、Titles & Meta、SEO Analyzer、Status & Tools 和使用效果的说明。",
+      "source_and_inference": "未把 Rank Math 功能配额、SiteLink 或排名效果写成保证；插件比较和效果带有作者/版本背景，未外部核实。",
+      "knowledge_organization": "新页面聚焦 WordPress SEO 插件和搜索展示边界，与个人数字人格页形成结构化数据/作者实体关联，不写成完整 SEO 教程。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-116/backups/index.md",
+      "sha256": "41cd1552d9afb0a75f232ccfc877b5d1883281d904dbad5d7b73f2160a3e5848"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-116/backups/knowledge-map.md",
+      "sha256": "1119243a1beda106680ef55abe405890556c1c12ab9e5b79d8d304aad2207cf7"
+    }
+  ]
+}

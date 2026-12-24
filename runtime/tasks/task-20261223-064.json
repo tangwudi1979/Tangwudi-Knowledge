@@ -1,0 +1,75 @@
+{
+  "task_id": "task-20261223-064",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:35:55+08:00",
+  "updated_at": "2026-12-23T15:38:18+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13781《声音的觉醒（五）：原 key 迷思——为什么有时候“不按原 key 唱”，反而更能唱出你自己的声音》",
+  "input": {
+    "post_id": "13781",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒（五）：原 key 迷思——为什么有时候“不按原 key 唱”，反而更能唱出你自己的声音",
+    "url": "/technology/innerlight13781/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新声部与舒适区页面，补充原 key、版本选择和降八度",
+    "更新 knowledge/knowledge-map.md 中的声乐脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "原唱 key 是原唱歌手的声音方案而非普遍标准",
+      "整体升降调保持旋律内部关系，关键是人声—伴奏空间匹配",
+      "判断 key 应看旋律重心、省力程度和清晰度而非最高音",
+      "KTV升降调与选择翻唱版本两条现实路径",
+      "《如愿》不同版本在旋律重心和编曲密度上的差异",
+      "降八度作为验证舒适声区和情绪重构的工具及边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/voice-types-and-comfortable-range.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/voice-types-and-comfortable-range.md"
+    ],
+    "page_organization": "原 key 与选版本直接并入声部/舒适区页面，不另建选歌或降八度碎片页；保留音区判断和先站稳再扩展主线。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向补充原 key、版本选择、旋律重心和降八度探索。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_53": true,
+      "map_count_53_53": true
+    },
+    "input_record_sha256": "1e1e78c1d953d9a5f4d1eaefddf893e8c9e2a22ac45dcdeedf50ec69e59ff190",
+    "knowledge_file_sha256": {
+      "knowledge/pages/voice-types-and-comfortable-range.md": "93bcea1885263bcece4c0d10d656d6d89eaacbfbd1c80a4658f5b9f72fbcf633",
+      "knowledge/knowledge-map.md": "dc3a4978d389885f59c6922a5799f2680d7daa6e28aad4fa057ccd6290d8f5eb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对原 key 迷思、整体升降调、版本选择、旋律重心、编曲空间和降八度唱法的说明。",
+      "source_and_inference": "明确是作者教学性经验，不写成普遍标准；保留降八度非唯一选择、需稳定中低音和不构成医疗建议的边界。",
+      "knowledge_organization": "并入已有声部/舒适区页，避免重复创建选歌页面；与先站稳再扩展主线一致。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/voice-types-and-comfortable-range.md",
+      "backup": "runtime/tasks/task-20261223-064/backups/voice-types-and-comfortable-range.md",
+      "sha256": "7d87daf0b198dab4d6966ef8647cbebbb24e0181dc5a3a03ff3a06786ff8de6e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-064/backups/knowledge-map.md",
+      "sha256": "c621d5e01d00490996d24f6e405ec3f8bede568ad46297c96e09002da067fd95"
+    }
+  ]
+}

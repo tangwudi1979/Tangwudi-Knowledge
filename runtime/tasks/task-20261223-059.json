@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-059",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:24:36+08:00",
+  "updated_at": "2026-12-23T15:26:39+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14037《理解 iptables：你真正需要掌握的不是规则，而是数据包的流向》",
+  "input": {
+    "post_id": "14037",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "理解 iptables：你真正需要掌握的不是规则，而是数据包的流向",
+    "url": "/technology/skill14037/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建 iptables 数据包路径与 Docker/NAT 责任边界页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "iptables 与内核 netfilter 的职责区分",
+      "PREROUTING/INPUT/FORWARD/OUTPUT/POSTROUTING 数据包路径",
+      "4表5链只是默认骨架及 raw/mangle/nat/filter 顺序",
+      "Docker DNAT/FORWARD/MASQUERADE 对 INPUT 的绕过",
+      "VPS 场景下的需求推导、INPUT 允许列表和私有接口绑定",
+      "DOCKER-USER 与规则顺序/命中计数排错",
+      "NAT、conntrack、繁忙链和 mangle 慢路径性能开销"
+    ],
+    "created_files": [
+      "knowledge/pages/iptables-packet-flow-and-docker-boundaries.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以数据包路径和 Docker/NAT 责任边界为独立网络技术主题创建页面；不写成命令速查表，与 SSRF 网络层次页建立应用层/内核层对照。",
+    "internal_relations": [
+      "iptables 数据包路径 ↔ WordPress SSRF/Fake-IP：网络规则与多层地址解释"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向增加 Linux 网络、防火墙与容器转发责任边界。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_52": true,
+      "map_count_52_52": true
+    },
+    "input_record_sha256": "668b946ffee2f470bbb12a39fb252ef23f5bce57e772583d9090d5f0a3821630",
+    "knowledge_file_sha256": {
+      "knowledge/pages/iptables-packet-flow-and-docker-boundaries.md": "043d74a716d5740c5becf17bb5e8ada32881b0128557e4e2b61e4e5458e9d7b1",
+      "knowledge/index.md": "363bdcb815371762c76892c485e87392b03fa856510cc5d64fc9930b2983270d",
+      "knowledge/knowledge-map.md": "995dedc74428c9172f40e0ddc0d5008532039a7049f9ecb683010188b8e26c96"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 netfilter 路径、表链关系、Docker NAT、VPS 场景、DOCKER-USER、命令和性能的说明。",
+      "source_and_inference": "明确是技术解释和场景示例，不写成通用生产防火墙规范；保留命令/配置缺失和环境差异边界。",
+      "knowledge_organization": "以数据包路径和容器责任边界组织，不写成命令碎片页；与 SSRF 页区分内核层和应用层。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-059/backups/index.md",
+      "sha256": "2095012e905950c8dba56cf137b1b083e0d0f8fa853333b9a8fdb6881927baf2"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-059/backups/knowledge-map.md",
+      "sha256": "871e8e3f83de3904d921b0b4782d432d67f67e46dcd5cb8864dc0c5775791b46"
+    }
+  ]
+}

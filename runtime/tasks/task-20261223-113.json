@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-113",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:50:10+08:00",
+  "updated_at": "2026-12-23T19:51:16+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12925《从 QUIC 到 HTTP2：打造更隐秘与稳定的Cloudflare Tunnel方案》",
+  "input": {
+    "post_id": "12925",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从 QUIC 到 HTTP2：打造更隐秘与稳定的Cloudflare Tunnel方案",
+    "url": "/technology/homedatacenter12925/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Cloudflare Tunnel、家庭网络和 WordPress 多活页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "QUIC 与 HTTP/2 的握手、多路复用、丢包恢复、连接迁移和 TCP 队头阻塞差异",
+      "Cloudflare Tunnel 默认 QUIC 的性能/安全/动态网络理由",
+      "UDP/443 限制、DPI 干扰和长连接不稳定场景下 HTTP/2 的可用性优势",
+      "systemd、Docker --protocol http2/auto、Windows/macOS config.yml 的配置和日志验证",
+      "Public Hostname HTTPS 与 http2 connection 对长连接的优化",
+      "HTTP/2 并非绝对优于 QUIC，需按网络、应用和实测结果选择"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare Tunnel 传输协议页面，承载 QUIC/HTTP2、长连接、配置和验证；与多活架构页和跨境访问治理页形成应用、网络路径和传输协议层次。",
+    "internal_relations": [
+      "Tunnel 传输协议 ↔ WordPress 多活架构：Tunnel 回源",
+      "Tunnel 传输协议 ↔ 跨境访问治理：UDP/TCP 路径和长连接"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Tunnel QUIC/HTTP2 传输、长连接和配置边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_83": true,
+      "map_count_83_83": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1acac0d3f7d2e8038335cbc48f96146b1d47c4ab4fe787cd5e79d3e83cea50ab",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md": "454170ea7709c947a5b2a405018dff6b4da20feaf96fc9f338ae00f189ba3a41",
+      "knowledge/index.md": "cb6bbb1e647b16a8ac98f547a09fb458d28101fcae197ef6a901937310ed99b6",
+      "knowledge/knowledge-map.md": "4166c02d9655a6c8561efe7276563f3905a6901f549f2ccd5198263899497715"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 QUIC/HTTP2 特性、默认协议、非正常网络、长连接、配置和日志验证的说明；保留作者对国内网络环境的个人建议。",
+      "source_and_inference": "未补写未保留的完整配置/截图；协议表现和网络环境标为文章背景，未外部核实，也未把 HTTP/2 写成绝对更优或绕过限制的保证。",
+      "knowledge_organization": "新页面聚焦 Tunnel 传输层，与 WordPress 多活架构和跨境访问治理页分工明确，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-113/backups/index.md",
+      "sha256": "054437dd005b5d759307e6f76861175adb83f3f1845b1d56d5a8604ad4a1c866"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-113/backups/knowledge-map.md",
+      "sha256": "323e3b25fe53022e79ef9d22cc8173bccbf651fbb75f22ea6c379188a78d07cd"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-206",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:21:36+08:00",
+  "updated_at": "2026-12-23T22:22:18+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 8569《chevereto+PicGo+Obsidian实现高效的图床图片上传及图片url获取》",
+  "input": {
+    "post_id": "8569",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "chevereto+PicGo+Obsidian实现高效的图床图片上传及图片url获取",
+    "url": "/technology/skill8569/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Chevereto route.api.php 的 uploaded_id 与 API Key 配置",
+      "PicGo App 的 Chevereto 上传插件和链接格式设置",
+      "Obsidian Image auto upload 调用 PicGo App 的链路",
+      "PicGo App 与 PicGo-Core 在本地 GUI/无头环境的差异"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/obsidian-picgo-core-chevereto-image-upload.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/obsidian-picgo-core-chevereto-image-upload.md"
+    ],
+    "page_organization": "将 Chevereto+PicGo App+Obsidian 方案并入 Obsidian 图片上传页面，与 PicGo-Core 链路形成两种上传器对照。",
+    "internal_relations": [
+      "PicGo App ↔ PicGo-Core：GUI/本地 API 与无头 Node.js 上传核心",
+      "Chevereto API ↔ Obsidian：图片自动上传链路",
+      "图床上传 ↔ 图床容灾：R2/rclone 备份边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 PicGo App、Chevereto API 和 Obsidian 自动上传链路，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_131": true,
+      "map_count_131_131": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "c295b112be120446f7cebeab4f63ce6a6693e13314fb7c35a60369ed4620fc7d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/obsidian-picgo-core-chevereto-image-upload.md": "59f29fa9be4cd4a56470a2a3f3c460ced1831d275b09429ce2e6bbf8d8990242",
+      "knowledge/knowledge-map.md": "74e00a17aa46c72b8b6cd997636570847b40a294aed181c0a58668122375da39"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Chevereto route.api/API Key、PicGo App、Chevereto 上传器和 Obsidian Image auto upload 的说明；保留配置未保留边界。",
+      "source_and_inference": "未补写未保留的 API URL/字段；未把 PicGo App 与 PicGo-Core 的链路混为一谈。",
+      "knowledge_organization": "增量并入 Obsidian 图片上传页面，与 PicGo-Core 方案形成上传器对照。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/obsidian-picgo-core-chevereto-image-upload.md",
+      "backup": "runtime/tasks/task-20261223-206/backups/obsidian-picgo-core-chevereto-image-upload.md",
+      "sha256": "0487685f5c52ccc82e824aabef5f87b77c7610b483d609cd6386912210d24289"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-206/backups/knowledge-map.md",
+      "sha256": "a837ab6703d32be79e394db4c5c75670c0982035b3c90713e325a640fdb06b71"
+    }
+  ]
+}

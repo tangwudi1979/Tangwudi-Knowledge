@@ -1,0 +1,92 @@
+{
+  "task_id": "task-20261223-084",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:23:38+08:00",
+  "updated_at": "2026-12-23T16:24:38+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13567《最便捷的 AI App 前端：Chatbox 全面介绍 + 使用指南》",
+  "input": {
+    "post_id": "13567",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "最便捷的 AI App 前端：Chatbox 全面介绍 + 使用指南",
+    "url": "/technology/homedatacenter13567/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Chatbox 知识库、MCP和AI客户端页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "LobeChat、BetterChatGPT 与 Chatbox 三种 AI 前端形态的比较",
+      "Chatbox 模型提供方、默认模型、联网搜索和 OCR 等配置",
+      "Chatbox 的 MCP 内置服务、自定义服务器和使用门槛",
+      "Chatbox 知识库的嵌入/重排/视觉模型及与 LobeChat 的规模差异",
+      "Chatbox 助手、订阅套餐与自备 API Key 的取舍",
+      "云盘加符号链接的跨设备同步方式、同系统限制、同步延迟和数据库冲突风险"
+    ],
+    "created_files": [
+      "knowledge/pages/chatbox-ai-client.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/chatbox-ai-client.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/chatbox-ollama-knowledge-base.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/chatbox-ollama-knowledge-base.md"
+    ],
+    "page_organization": "新建 Chatbox AI 客户端页面，承载前端选型、模型接入、MCP、知识库和同步等通用客户端知识；与 Ollama 知识库实践页分工，前者讲客户端与生态，后者讲本地嵌入模型和 RAG 闭环。",
+    "internal_relations": [
+      "Chatbox AI 客户端 ↔ Chatbox/Ollama 知识库：客户端生态与本地 RAG 实践",
+      "Chatbox AI 客户端 ↔ MCP：客户端扩展与协议结构",
+      "Chatbox AI 客户端 ↔ RAG 原理：知识库入口与通用 RAG 流程"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向新增 Chatbox AI 客户端与前端选型主题，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_67": true,
+      "map_count_67_67": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "ee3dd90bef2a65279bdafe6a5b9f7e6d8cc3b7104056291f4c5a945e971d037f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/chatbox-ai-client.md": "2809164c1d54b5e2e900debf924cbe6983fc4bc4946cca308b007d530f958b24",
+      "knowledge/index.md": "032cd693b811a22cb6689d404a5e25e764b115314cec8ba8f5b079e7f2f2b72e",
+      "knowledge/knowledge-map.md": "41150a8b52f5d0cf0c8c8b3b79efa4fef026151b5ff1546f6c3e8aad208b37ab",
+      "knowledge/pages/chatbox-ollama-knowledge-base.md": "369f653178019f5db3dce065b9a8ae05cd3eb36468dc66e94da9d95e1a921ae9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对前端比较、安装设置、模型提供方、默认模型、联网搜索、MCP、知识库、助手、订阅和跨设备同步的说明；保留作者使用中的失败和限制。",
+      "source_and_inference": "价格、模型、套餐、MCP 服务和产品功能均标为文章当时信息；未补写 API 地址、路径或命令，也未把 Chatbox 写成所有用户的最优选择。",
+      "knowledge_organization": "新页面聚焦 Chatbox 客户端与生态，与 Ollama 知识库页、MCP 页和 RAG 原理页形成层次关系，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-084/backups/index.md",
+      "sha256": "8b5d77d3aad6978b1346269e00aa79444d0af45989965e70908e3c0a238c6028"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-084/backups/knowledge-map.md",
+      "sha256": "ad5633eded9703336cffbd2c283639435a307de5a468b8ff04d5a0e2f82466ca"
+    },
+    {
+      "original": "knowledge/pages/chatbox-ollama-knowledge-base.md",
+      "backup": "runtime/tasks/task-20261223-084/backups/chatbox-ollama-knowledge-base.md",
+      "sha256": "726f76e58afcfebd4f5d7c751515b67731b03bb5e22773516defdd1b6c22594c"
+    }
+  ]
+}

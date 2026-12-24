@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-165",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:29:10+08:00",
+  "updated_at": "2026-12-23T21:29:19+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12145《使用hexo搭建静态博客并部署到到cloudflare pages》",
+  "input": {
+    "post_id": "12145",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用hexo搭建静态博客并部署到到cloudflare pages",
+    "url": "/technology/homedatacenter12145/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "动态 WordPress 与静态博客在数据库、缓存、评论/搜索和托管上的取舍",
+      "Hexo、Node/npm、本地预览和 GitHub 仓库工作流",
+      "Cloudflare Pages 关联 GitHub、构建命令、Node/npm 环境变量和自动部署",
+      "Argon Hexo 主题、搜索插件、主题配置和 Git 子模块风险",
+      "首页全屏 hero-banner 与 Cloudflare CSS 缓存清理"
+    ],
+    "created_files": [
+      "knowledge/pages/static-site-hosting-options.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建静态站点托管页面，先承载 Hexo/GitHub/Cloudflare Pages；后续 12054 导航页和 12100 腾讯 COS/CDN 路线继续增量补充。",
+    "internal_relations": [
+      "静态站点 ↔ 个人博客搭建：静态镜像与动态 WordPress",
+      "Cloudflare Pages ↔ CDN/缓存：静态资源分发和缓存清理",
+      "Hexo ↔ WordPress Simply Static：原生静态生成与 WordPress 静态导出"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Hexo/GitHub/Cloudflare Pages 静态站点托管、主题和缓存边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_114": true,
+      "map_count_114_114": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "67bc1d8ed18be4c463fcbcc933676c7ee2206eb545926f62e51d02656aade716",
+    "knowledge_file_sha256": {
+      "knowledge/pages/static-site-hosting-options.md": "3fa957466d24ddb7044e822859a5091191888c950f1b51de55a07db60496c3bd",
+      "knowledge/index.md": "e88a52011dc7538f38e194747367854f7a7594037520bd0c3e12a13f0986ed9d",
+      "knowledge/knowledge-map.md": "015f5d703b399d5f8a82fc1750f871099b6820b349320d36a6faeab856b35dfd"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对静态/动态博客、Hexo/Node/GitHub、Cloudflare Pages、Argon 主题、搜索和首页全屏的说明；保留代码/配置未保留边界。",
+      "source_and_inference": "未补写未保留的构建命令/主题代码；未把静态站点写成评论/搜索和插件能力与 WordPress 等价。",
+      "knowledge_organization": "新建静态站点托管页，与个人博客、CDN 和 WordPress 静态导出页面形成层次，后续可并入导航页/COS+CDN 文章。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-165/backups/index.md",
+      "sha256": "a93ec74cbd3158989325fddaf9e12c8cc4c3e78b3e43eaf5825d5fb1c0b568f4"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-165/backups/knowledge-map.md",
+      "sha256": "373d54e0298747b668f8ab800f09aef3d5530021788768d10262187e01a1a20b"
+    }
+  ]
+}

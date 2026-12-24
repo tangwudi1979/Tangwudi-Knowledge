@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-054",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:04:44+08:00",
+  "updated_at": "2026-12-23T15:06:21+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14083《当白名单成为常态：个人跨境访问的趋势与可持续性分析》",
+  "input": {
+    "post_id": "14083",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "当白名单成为常态：个人跨境访问的趋势与可持续性分析",
+    "url": "/technology/homedatacenter14083/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建跨境访问治理与白名单趋势页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "稳定窗口和可预测性下降的观察",
+      "协议层、路径层、主体层三层博弈模型",
+      "路径复杂化与入口主体持续行为评估的区别",
+      "白名单作为默认规则反转而非明确清单",
+      "个人用户非直接评估对象但受上游主体影响",
+      "技术复杂度边际收益下降和资源分配边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cross-border-access-whitelist-trends.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以跨境访问治理的三层博弈和可持续性分析为独立主题创建页面；明确为趋势分析而非规避操作指南，与访问主体评估页形成概念对照。",
+    "internal_relations": [
+      "跨境访问治理 ↔ Cloudflare Precursor：从连接到主体的评估上移"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向增加个人网络能力的系统性限制和跨境访问治理观察。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_48": true,
+      "map_count_48_48": true
+    },
+    "input_record_sha256": "45665a7d8e0521c179013e6066fe19ff58f172b4590d1878a59866a49ab5cba7",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cross-border-access-whitelist-trends.md": "75509d02c646e8a527da8f39c696e077ad338cd8642de31e38c4ad88a3bad680",
+      "knowledge/index.md": "f3fdbacdf1fa57dc760480150ec8fa8c00e909aca26d6c126e703247b8d40632",
+      "knowledge/knowledge-map.md": "bb364b681b2b76f987e3f15fa784bed108fc1d9db9870e8c0f5a0748de15a19b"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对稳定错觉、三层博弈、协议/路径/主体层、白名单反转和个人空间边界的论述。",
+      "source_and_inference": "明确是作者趋势观察，无测量/政策/法律数据；不提供规避步骤，不写成官方规则或法律结论。",
+      "knowledge_organization": "以治理层级和可持续性组织，不写成工具教程；与 Precursor 的主体评估仅作概念对照。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-054/backups/index.md",
+      "sha256": "c9a6be73e10f5f624318d1995fe3db56ccf5bb18752ad7d99195f7a6a1218b27"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-054/backups/knowledge-map.md",
+      "sha256": "ac25f90249ce335e0f11edcb097633cf7eedbb98a599ee07aef13c7edd03cad4"
+    }
+  ]
+}

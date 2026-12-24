@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-168",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:31:05+08:00",
+  "updated_at": "2026-12-23T21:31:17+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12110《从技术的角度分析工信部备案系统的实现原理》",
+  "input": {
+    "post_id": "12110",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从技术的角度分析工信部备案系统的实现原理",
+    "url": "/technology/skill12110/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "工信部/省通信管理局/接入商三级备案架构",
+      "个人备案的云服务器、备案授权码/服务码和接入商提交流程",
+      "网站名称、备案照片、已有备案域名等提交要求",
+      "www 页面标题、备案号链接、解析 IP/CDN 巡检要求",
+      "服务器到期是否续费的政策不确定性",
+      "域名问题从接入商、DNS/CDN、注册商到黑名单的处置链路及作者推测边界",
+      "原文第2/3节隐藏、未补写技术细节"
+    ],
+    "created_files": [
+      "knowledge/pages/miit-icp-filing-system.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 ICP 备案页面，聚焦可见流程/巡检/处置；与个人博客、静态托管和 Tunnel 页面形成国内建站合规关联。",
+    "internal_relations": [
+      "ICP 备案 ↔ 个人博客搭建：国内建站前提",
+      "ICP 备案 ↔ 静态 COS/CDN 托管：备案域名与巡检",
+      "ICP 备案 ↔ Cloudflare Tunnel：境外回源与国内备案约束"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 ICP 备案系统、个人备案流程、巡检和处置边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_116": true,
+      "map_count_116_116": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "94ff7ceae4080d3646eb7a40970d9e5282a50db439eada3ca2212d6d578a0530",
+    "knowledge_file_sha256": {
+      "knowledge/pages/miit-icp-filing-system.md": "91a627c21c3cebbfba8861e086b5f4f0dbc5f61b3a42a694f007258e01f3946e",
+      "knowledge/index.md": "4a6a854fe8d2139b06385246005475b1a2360c1635229d7198c49a4cdf11a308",
+      "knowledge/knowledge-map.md": "3bd17d9a3e74ab351ab6d8ebafe7a7d49028bd9d7d3e41a9951c313a9f7dc6b4"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文可见部分对三级备案、授权码、页面巡检、服务器到期和处置链路的说明；原文隐藏的第2/3节未补写。",
+      "source_and_inference": "未根据模型记忆补全隐藏技术细节或规避方法；将作者对处置链路的推测标明为非官方流程。",
+      "knowledge_organization": "新建 ICP 备案页，与个人博客、静态托管和 Tunnel 页面形成国内建站合规关联。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-168/backups/index.md",
+      "sha256": "e260a9de7fffd5e9abbd9f1f70c762a4e9060ec30a1d3121fd5d704ba8f8064e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-168/backups/knowledge-map.md",
+      "sha256": "2277a76ed5ccb8a0cc73fdeb40f266a827d8e6af68ee328afbc5c1cf43e7501e"
+    }
+  ]
+}

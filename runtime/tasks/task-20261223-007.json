@@ -1,0 +1,60 @@
+{
+  "task_id": "task-20261223-007",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:21:08+08:00",
+  "updated_at": "2026-12-23T08:21:19+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 167《使用chevereto给图片增加水印》",
+  "input": {
+    "post_id": "167",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用chevereto给图片增加水印",
+    "url": "/technology/docker167/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-007/backups/index.md.bak",
+      "sha256": "a07088bf6e0f1dec7d053715775febadd3c946b8273b869bd605005ad181287b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-007/backups/knowledge-map.md.bak",
+      "sha256": "06aac9eb24b0620d1c471c515367cb02829ff4aea377ddd5cc659e19a2624b9a"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Chevereto 水印启用入口与适用用户开关",
+      "位置、面积占比、边距和透明度四项参数的作者实践"
+    ],
+    "created_files": [
+      "knowledge/pages/chevereto-watermark-configuration.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "内容较短但主题独立，形成精炼配置页面，不扩展为未提供的 Chevereto 全面手册。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管方向新增 Chevereto 图片服务配置页面。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "2bd3df5aca4254d09508d6ce63709c894d235591277889b97abde3cc7f1060de",
+    "knowledge_file_sha256": {
+      "knowledge/pages/chevereto-watermark-configuration.md": "243c1f27017fbb8b70600c21ce77fc15c7d2f2b5e41d501b0c2281154b70aced",
+      "knowledge/index.md": "cd4df71c17295496ba66538e158ef1e91a0519c3a0190154c0dd74df6cacbc01",
+      "knowledge/knowledge-map.md": "5fad78a98a62b09a40ce33dccff0ae96e8a3d756d230795709d8be8db8659db5"
+    },
+    "external_sources_introduced": []
+  }
+}

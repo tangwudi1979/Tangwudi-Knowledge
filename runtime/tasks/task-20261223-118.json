@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-118",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:55:43+08:00",
+  "updated_at": "2026-12-23T19:56:40+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12829《Cloudflare Tunnel建站的潜在隐患:非标准端口及对SEO的影响》",
+  "input": {
+    "post_id": "12829",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Cloudflare Tunnel建站的潜在隐患:非标准端口及对SEO的影响",
+    "url": "/technology/homedatacenter12829/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Cloudflare Tunnel、SEO和 WordPress 页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Cloudflare Tunnel 与传统公网 IP 回源在源站隐藏、加密隧道、端口暴露和防火墙上的差异",
+      "Cloudflare 边缘 8443/2053/2083/2087/2096 等非标准端口可能被 Tunnel 转发到本地服务",
+      "多端口返回同一页面造成重复 URL、SEO 权重和额外流量问题",
+      "WAF 使用 cf.edge.server_port 限制非 80/443 端口及规则顺序",
+      "通过端口访问判断 Tunnel/公网回源的作者观察和其他 cf.* 参数边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md"
+    ],
+    "page_organization": "将 Cloudflare Tunnel 非标准端口和 SEO 影响并入 Tunnel 传输协议页面，与 QUIC/HTTP2、长连接和日志验证形成同一 Tunnel 主题。",
+    "internal_relations": [
+      "Tunnel 非标准端口 ↔ Tunnel 传输协议：QUIC/HTTP2 与边缘端口行为",
+      "Tunnel 非标准端口 ↔ Cloudflare Free/Pro：WAF 端口规则和 SEO 风险"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向补充 Tunnel 非标准端口、SEO 重复 URL 和 WAF 限制，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_86": true,
+      "map_count_86_86": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d3c7d68493cc675bb99cf01e4e9aed486bda89a806fe5000f8d589375fbb4782",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md": "c57946f4f610e5d4b451513e3d53f015ac04b4c1fe8ba87a91f34414f8cf59bc",
+      "knowledge/knowledge-map.md": "afe0fe380e08861700425bd3f2d328721237e1e71cc9ab8a2d7ed9957aed2d3a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Tunnel/公网回源比较、边缘端口行为、SEO 影响、WAF 端口规则和其他 cf.* 参数的说明；保留作者对部分参数未验证的限定。",
+      "source_and_inference": "未补写未保留的完整 WAF 规则；端口行为、cf.* 参数和测试方法标为文章背景，未外部核实，也未写成长期安全检测保证。",
+      "knowledge_organization": "并入 Tunnel 传输协议页，与 QUIC/HTTP2、长连接和日志验证连续，避免重复创建 Tunnel 页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-tunnel-transport-quic-http2.md",
+      "backup": "runtime/tasks/task-20261223-118/backups/cloudflare-tunnel-transport-quic-http2.md",
+      "sha256": "454170ea7709c947a5b2a405018dff6b4da20feaf96fc9f338ae00f189ba3a41"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-118/backups/knowledge-map.md",
+      "sha256": "80b2011075fd340ca1eaa6d23f4fd1f833af630251e18d0b95538cc9eb0aed05"
+    }
+  ]
+}

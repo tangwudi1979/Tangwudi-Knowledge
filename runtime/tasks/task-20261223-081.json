@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-081",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:19:48+08:00",
+  "updated_at": "2026-12-23T16:21:03+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13602《让 Cloudflare 与 WordPress 缓存联动：Super Page Cache 插件实战指南》",
+  "input": {
+    "post_id": "13602",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "让 Cloudflare 与 WordPress 缓存联动：Super Page Cache 插件实战指南",
+    "url": "/technology/homedatacenter13602/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 缓存、Cloudflare 缓存页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 动态站点中本地页面缓存与 Cloudflare 边缘 HTML 缓存的层次差异",
+      "Cloudflare APO 的官方方案、套餐背景和生态绑定",
+      "旧 Worker + 插件“乞丐版 APO”停止官方支持、免费额度与兼容性风险",
+      "Super Page Cache 的本地缓存、自动 Cloudflare Cache Rule、API 清理和动态排除逻辑",
+      "cf-cache-status 的 DYNAMIC/MISS/HIT 观测、免费账户刷新延迟和浏览器缓存边界",
+      "SPC 与 APO 的能力差距，以及 Google Fonts、懒加载、数据库清理等附加功能的重叠风险"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "将 Super Page Cache 实践并入既有 WordPress 性能优化页的 CDN/缓存章节，避免为单一插件重复创建缓存页面；保留原有 OPcache、对象缓存、CDN、多活和静态导出内容，并标明 APO/SPC 的版本与套餐边界。",
+    "internal_relations": [
+      "WordPress 性能优化 ↔ 边缘图片 API 访问控制与缓存：不同对象的 Cloudflare 缓存策略"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充 Cloudflare APO、Super Page Cache 与 WordPress HTML 边缘缓存联动，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_64": true,
+      "map_count_64_64": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "cb8245f014c6ed0d32c71704f52b52a82ac326a84b438f5758656063763befe5",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-performance-optimization.md": "335e04856b80ba714779d6a678aa1ffbd8b9a8602a2c0a28f36f40a2f1075bd4",
+      "knowledge/knowledge-map.md": "57fabb8332d5528deed93cc1fe07d6fa19b27bac56db90ca4480581e93d6ecf4"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 APO、旧 Worker 方案、SPC 双层缓存、Cloudflare Cache Rule、自动清理、验证和限制的说明；保留作者对 SPC 与 APO 差距的判断。",
+      "source_and_inference": "把价格、套餐、Worker 额度、插件行为和测试结果标为文章当时背景；未补充未提供的配置表达式、API 细节或外部产品现状。",
+      "knowledge_organization": "并入 WordPress 性能优化页的 CDN/缓存章节，保留原有知识结构，避免与已有缓存页面重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-081/backups/wordpress-performance-optimization.md",
+      "sha256": "044e28c584d456e2943b2d8d2827d6814031b305518487dc84a5d30845e68bc9"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-081/backups/knowledge-map.md",
+      "sha256": "bdc77f2cd7b21af52cb6c3c99e1a4a8c20fdafcb7b3d3c1187bac11b34853ce0"
+    }
+  ]
+}

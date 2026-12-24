@@ -67,3 +67,4 @@ v1.0 没有显式设置 `ETag` 和 `Cache-Control`，行为依赖默认缓存。
 
 - [Cloudflare Worker + R2 + KV：随机图片 API 架构与演进](./cloudflare-edge-random-image-api.md)：该页说明 Worker、R2、KV 的职责、资源组织及 v1.0—v3.0 的整体演进；本页进一步展开其中跨版本的访问控制、缓存、降级策略及未验证边界。
 - [AI 知识库的对外供给：接口、Agent 接入与访问治理](./ai-knowledge-access-mcp-public-endpoints.md)：该页记录 AI Search Public Endpoint 的滥用、内容暴露、CORS 授权主机限制、WAF/速率限制和查询成本；与本页同属公开 API 访问治理案例，可对照保护对象、限流方式与资源消耗的差异。
+- [Cloudflare Precursor 与 AI Agent 时代的 Bot 防护](./cloudflare-precursor-bot-protection.md)：该页讨论 JavaScript Detection、浏览器自动化、AI Agent 与 Precursor 的持续风险评估；本页则记录随机图片 API 中基于 UA、KV、路径和 WAF 的静态访问控制，两者可对照规则型防护与访问主体可信评估的边界。

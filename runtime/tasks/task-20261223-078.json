@@ -1,0 +1,205 @@
+{
+  "task_id": "task-20261223-078",
+  "task_type": "batch_ingestion_stage",
+  "created_at": "2026-12-23T16:04:31+08:00",
+  "updated_at": "2026-12-23T16:12:34+08:00",
+  "status": "completed",
+  "goal": "正式批量摄入第三批20篇：按最终降序计划处理 Post ID 14048 至 13652，并完成批次质量闭环",
+  "scope_post_ids": [
+    "14048",
+    "14037",
+    "14026",
+    "14017",
+    "13800",
+    "13789",
+    "13781",
+    "13773",
+    "13767",
+    "13762",
+    "13751",
+    "13746",
+    "13725",
+    "13704",
+    "13700",
+    "13693",
+    "13677",
+    "13669",
+    "13659",
+    "13652"
+  ],
+  "article_task_ids": [
+    "task-20261223-058",
+    "task-20261223-059",
+    "task-20261223-060",
+    "task-20261223-061",
+    "task-20261223-062",
+    "task-20261223-063",
+    "task-20261223-064",
+    "task-20261223-065",
+    "task-20261223-066",
+    "task-20261223-067",
+    "task-20261223-068",
+    "task-20261223-069",
+    "task-20261223-070",
+    "task-20261223-071",
+    "task-20261223-072",
+    "task-20261223-073",
+    "task-20261223-074",
+    "task-20261223-075",
+    "task-20261223-076",
+    "task-20261223-077"
+  ],
+  "planned_changes": [
+    "完成第三批20篇的批次质量闭环检查",
+    "更新 knowledge-map.md 的整体描述与统计",
+    "创建第三批阶段报告并记录观察结果"
+  ],
+  "result": {
+    "completed_articles": 20,
+    "created_knowledge_pages": 13,
+    "updated_existing_pages": [
+      "knowledge/pages/intervals-chords-and-harmony.md",
+      "knowledge/pages/singing-as-emotional-expression.md",
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md",
+      "knowledge/pages/body-as-instrument-vocal-system-model.md",
+      "knowledge/pages/embedding-service-pve-lxc.md",
+      "knowledge/pages/dependent-origination-and-emptiness.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md",
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md",
+      "knowledge/pages/wordpress-mail-control-multinode.md",
+      "knowledge/pages/emby-public-display-with-cloudflare.md",
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md",
+      "knowledge/pages/chevereto-watermark-configuration.md"
+    ],
+    "new_pages_updated_later": [
+      "knowledge/pages/voice-types-and-comfortable-range.md",
+      "knowledge/pages/wordpress-database-connection-errors-on-low-end-vps.md",
+      "knowledge/pages/buddhist-theory-awakening-tree.md"
+    ],
+    "final_knowledge_pages": 63,
+    "final_completed_articles": 75,
+    "formal_plan_processed_articles": 60,
+    "remaining_articles_not_started": 189,
+    "next_post_id": "13630",
+    "stage_report": "runtime/tasks/third-formal-batch-stage-20261223.md",
+    "new_pages": [
+      "knowledge/pages/voice-types-and-comfortable-range.md",
+      "knowledge/pages/iptables-packet-flow-and-docker-boundaries.md",
+      "knowledge/pages/jianpu-and-vocal-score-reading.md",
+      "knowledge/pages/wordpress-database-connection-errors-on-low-end-vps.md",
+      "knowledge/pages/self-hosted-vs-managed-service-tradeoffs.md",
+      "knowledge/pages/buddhist-theory-awakening-tree.md",
+      "knowledge/pages/buddhism-and-science-dialogue.md",
+      "knowledge/pages/wordpress-internal-ip-comment-reply-links.md",
+      "knowledge/pages/probability-thinking-monty-hall-and-card-counting.md",
+      "knowledge/pages/emby-media-library-scraping-and-deduplication.md",
+      "knowledge/pages/cycling-accessories-and-safety-priorities.md",
+      "knowledge/pages/song-durability-and-creation-context.md",
+      "knowledge/pages/obsidian-picgo-core-chevereto-image-upload.md"
+    ],
+    "checks": {
+      "all_20_tasks_completed": true,
+      "state_matches_tasks": true,
+      "all_third20_in_state": true,
+      "plan_order_preserved": true,
+      "index_links_all_63_pages": true,
+      "map_links_all_63_pages": true,
+      "no_broken_links": true,
+      "no_duplicate_titles": true,
+      "source_ids_valid": true,
+      "sync_check_passed": true,
+      "no_lock_or_pending_transaction": true,
+      "batch_quality_closure_passed": true,
+      "stop_after_third20": true
+    },
+    "quality_closure": {
+      "quality_issues_added": 0,
+      "blocking_issues": 0,
+      "non_blocking_boundaries": [
+        "佛教文章中的心理学、系统论和量子物理类比未外部核实，不写成宗教权威结论或科学事实",
+        "Umami、Emby/TMM、PicGo-Core/Node.js/Chevereto/macOS 和 WordPress 评论/邮件行为具有版本、时间与个人环境背景",
+        "部分摄入输入未完整保留代码块，页面未补写实现",
+        "概率思维、骑行配件、歌曲耐听性和个人声乐/佛教解释均保留为个人经验或审美判断，未外推为普遍规律"
+      ]
+    },
+    "stability_observations": [
+      "同步、独占锁、事务和任务状态管理持续稳定，无锁冲突或未完成事务",
+      "20篇新建13个页面、更新13个既有页面，重复更新集中在声乐和 WordPress 相关页面，未出现重复页面",
+      "跨文章关联均以具体问题、阶段或方法差异为依据，未仅凭关键词相似建立",
+      "新增“日常生活与个人实践”单页初始领域，后续需观察同类文章是否形成稳定主题"
+    ],
+    "final_status": "accepted",
+    "final_acceptance": "accepted",
+    "batch_status": "completed"
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-078/backups/knowledge-map.md",
+      "sha256": "85d756f4c615e009b483d7f52aedb95ba1adb13020b58fcbe84b8bb3b29cd5fa"
+    }
+  ],
+  "final_closure": {
+    "closed_at": "2026-12-23T16:12:34+08:00",
+    "final_status": "accepted",
+    "batch_status": "completed",
+    "final_acceptance": "passed",
+    "quality_review": {
+      "twenty_article_self_checks_complete": true,
+      "created_pages_exist": 13,
+      "updated_existing_pages_exist": 13,
+      "new_pages_updated_later_exist": 3,
+      "existing_knowledge_preserved": true,
+      "multi_source_context_preserved": true,
+      "no_obvious_page_duplication": true,
+      "daily_life_domain_justified": true,
+      "quality_issues_added": 0,
+      "substantive_issues_omitted": false
+    },
+    "engineering_recheck": {
+      "twenty_article_tasks_completed": true,
+      "batch_task_completed": true,
+      "ingest_state_completed_articles": 75,
+      "formal_plan_processed_articles": 60,
+      "remaining_articles": 189,
+      "twenty_sync_calls_recorded_successful": true,
+      "sync_state": "COMMITTED",
+      "transaction_status": "INITIALIZED",
+      "blocking_lock_or_pending_transaction": false,
+      "temp_files_remaining": false
+    },
+    "knowledge_organization": {
+      "knowledge_pages": 63,
+      "index_page_links": 63,
+      "map_page_links": 63,
+      "map_article_count": 75,
+      "map_page_count": 63,
+      "map_domain_count": 12,
+      "broken_links": 0,
+      "duplicate_titles": 0,
+      "daily_life_domain_pages": 1
+    },
+    "quality_issues_record": {
+      "file": "runtime/tasks/quality-issues.md",
+      "modified": false,
+      "third_batch_issues_added": 0,
+      "open_blocking_issues": 0
+    },
+    "non_blocking_pending_verification": [
+      "佛教文章中的心理学、系统论和量子物理类比未外部核实，不写成宗教权威结论或科学事实",
+      "Umami、Emby/TMM、PicGo-Core/Node.js/Chevereto/macOS 和 WordPress 评论/邮件行为具有版本、时间与个人环境背景",
+      "部分摄入输入未完整保留代码块，页面未补写实现",
+      "概率思维、骑行配件、歌曲耐听性和个人声乐/佛教解释均保留为个人经验或审美判断，未外推为普遍规律"
+    ],
+    "stability_assessment": {
+      "continuous_batch_stability": "stable",
+      "recommendation_for_fourth_batch": "conditionally_support_30_articles",
+      "conditions": [
+        "继续保持逐篇同步、独占锁和事务管理",
+        "建议每处理10篇做一次阶段检查点",
+        "重点复核更新密集页面、单页初始领域和输入代码块缺失项"
+      ]
+    }
+  }
+}

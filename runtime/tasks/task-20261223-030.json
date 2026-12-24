@@ -1,0 +1,98 @@
+{
+  "task_id": "task-20261223-030",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:44:02+08:00",
+  "updated_at": "2026-12-23T09:44:58+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14601《AI 语义空间探索（三）：AI 如何判断两个向量是否相似？》",
+  "input": {
+    "post_id": "14601",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI 语义空间探索（三）：AI 如何判断两个向量是否相似？",
+    "url": "/technology/homedatacenter14601/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-030/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "dbe20244be15351afe2741f14d395aebb28f148caf3cd83f784a9f4371784f6a"
+    },
+    {
+      "original": "knowledge/pages/cloudflare-ai-search-managed-rag.md",
+      "backup": "runtime/tasks/task-20261223-030/backups/cloudflare-ai-search-managed-rag.md",
+      "sha256": "393d3618838f2d009630ad9441715b7e0fae9effd8f6efd18822d1cab8cf577e"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-030/backups/index.md",
+      "sha256": "379383f4d00485c22233dc4d1971d27be3dfd72bd61f771ffc7f7b6b45f31ec6"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-030/backups/knowledge-map.md",
+      "sha256": "8216288c2d3d3bd2cc7fdd3b2e4120849d15a2743c22bf796f853afc6aac92eb"
+    }
+  ],
+  "planned_changes": [
+    "新建语义向量与相似度页面",
+    "为轻量级知识索引和 AI Search RAG 页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "向量位置、长度与方向的区别",
+      "不同向量比较方式关注的信息",
+      "语义相似为何通常关注方向",
+      "归一化与余弦相似度的 1/0/-1 含义",
+      "向量相似只是语义关系的可计算投影"
+    ],
+    "created_files": [
+      "knowledge/pages/semantic-vectors-and-similarity.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/pages/cloudflare-ai-search-managed-rag.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/pages/cloudflare-ai-search-managed-rag.md"
+    ],
+    "page_organization": "文章以向量比较与余弦相似度为独立主题，后续会在同一页补充向量生成；与博客语义导航和 RAG 建立应用关联。",
+    "internal_relations": [
+      "语义向量与相似度 ↔ 轻量级知识索引：相似度计算与博客语义入口",
+      "语义向量与相似度 ↔ Cloudflare AI Search：向量比较基础与托管式 RAG 流程"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向新增语义向量相似度页面，并与博客语义导航和 RAG 页建立关联。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_34": true,
+      "map_count_30_34": true
+    },
+    "input_record_sha256": "463214c69ac66e978eb2cbe69de2d9804e7937f8252d9de9e179f1bf27aee6bb",
+    "knowledge_file_sha256": {
+      "knowledge/pages/semantic-vectors-and-similarity.md": "e3d6ed19faf849275cac15461310d7af1612d2ec5b3f9d7becd591716dff3ca9",
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "bc378bab633400aac198080fb1abc4115ee3be998bc47bedba87ce1959fbe647",
+      "knowledge/pages/cloudflare-ai-search-managed-rag.md": "0c1810324dd8c889f0595078a20c5b9655be6aa7c20e6a431bd0819d9d098ea5",
+      "knowledge/index.md": "78d6ee90e882338631b4cce4cdbff1bb8f5d1fc042dc1acb9193fe6d29dc251d",
+      "knowledge/knowledge-map.md": "695fb9c1a3e7cc89e98ab059be03457bcf141af7e95d6e458b39b614730a6244"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对向量位置/长度/方向、归一化、余弦相似度和投影边界的说明。",
+      "source_and_inference": "保留概念性解释和未引入外部教材的边界，未把向量相似写成语义理解本身。",
+      "knowledge_organization": "与博客应用、RAG 应用分层关联，未将向量、归一化、余弦相似度拆成碎片页。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "task-20261223-041",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:36:42+08:00",
+  "updated_at": "2026-12-23T14:38:09+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14244《为博客构建“轻量级知识索引”（三）：JSON 结构与生成脚本的实现》",
+  "input": {
+    "post_id": "14244",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（三）：JSON 结构与生成脚本的实现",
+    "url": "/technology/homedatacenter14244/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充语义索引脚本与离线预计算链路",
+    "更新 knowledge/knowledge-map.md 中的系列演进脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "五阶段语义索引脚本流水线",
+      "标题、摘要、标签关键词的加权语义近似",
+      "O(n²) 关系计算与约6MB JSON 的规模边界",
+      "离线预计算、重建维护与静态站点适配",
+      "从规则语义近似向 Embedding 演进的路径"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的脚本落地阶段，并入系列总览页，保留与第四篇预计算推荐和第六篇 Embedding 实验的阶段差异。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向补充 semantic-index 生成流水线、离线预计算和重建维护边界。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_37": true,
+      "map_count_37_37": true
+    },
+    "input_record_sha256": "99955b2ae934040fb8f7bd0e0b2cff4c6b2ebabfb2badeb01359732296b0ed9d",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "02f2506701648c4543ae2b8695b28828bd581f86756905cea3ca7ccac25bbe82",
+      "knowledge/knowledge-map.md": "83849ef09001b2c74c3492260ce04f3d83340412ad039fb08b4f07925d74e644"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对五阶段脚本、语义字段、关系计算、JSON 输出、规模和更新方式的说明。",
+      "source_and_inference": "保留脚本代码未完整保留、O(n²) 复杂度和 6MB 文件体积等条件，不把规则近似写成向量语义系统。",
+      "knowledge_organization": "并入系列总览页，与预计算推荐、系列导航和 Embedding 阶段明确区分。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-041/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "ae6c03dfed62fc9036788d7505f8626d21f7cf473a2487c6ddb4121d614a89fa"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-041/backups/knowledge-map.md",
+      "sha256": "c15a6ea71ba44a686fbdc04d1bcdd1fb7292b218df58b1ccfaef691e7a8ddd94"
+    }
+  ]
+}

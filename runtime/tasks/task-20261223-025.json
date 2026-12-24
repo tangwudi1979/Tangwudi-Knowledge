@@ -1,0 +1,99 @@
+{
+  "task_id": "task-20261223-025",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:38:42+08:00",
+  "updated_at": "2026-12-23T09:39:43+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14664《个人知识工程（二）：从认知结构到知识工程——为什么知识需要被结构化？》",
+  "input": {
+    "post_id": "14664",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "个人知识工程（二）：从认知结构到知识工程——为什么知识需要被结构化？",
+    "url": "/technology/homedatacenter14664/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/generalist-learning-in-ai-era.md",
+      "backup": "runtime/tasks/task-20261223-025/backups/generalist-learning-in-ai-era.md",
+      "sha256": "4650d864279ac008cab36cb7b6f78728be965baab40c899ea9f1394f7a7beee0"
+    },
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-025/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "8e4b92b8033f940f3e221aa48bb7b6d56dde709e27c62bbbaaa6c994fffb73fc"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-025/backups/index.md",
+      "sha256": "a619fca3313bb359b2b8193e496879be6c8b92214beef3d97a030f18db87c672"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-025/backups/knowledge-map.md",
+      "sha256": "3ea005ce6b814ef1d67c4301c5085f67e3344a2a12332c6e400cd2e9aa468330"
+    }
+  ],
+  "planned_changes": [
+    "新建个人知识工程页面",
+    "为通才学习和轻量级知识索引页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "分类、抽象和关系如何形成认知结构",
+      "思维导图、费曼学习法、卡片盒笔记法等外部化方法",
+      "实体、属性、关系与知识图谱",
+      "大语言模型降低知识表达成本后的结构化挑战",
+      "AI 时代从知识获取者转向知识组织者"
+    ],
+    "created_files": [
+      "knowledge/pages/personal-knowledge-engineering.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/generalist-learning-in-ai-era.md",
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/generalist-learning-in-ai-era.md",
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "文章以个人知识工程的认知结构与知识表示为一个独立页面，与通才学习、博客内容组织建立关联；不拆分实体/属性/关系等术语。",
+    "internal_relations": [
+      "个人知识工程 ↔ AI 时代通才：认知结构与跨领域学习",
+      "个人知识工程 ↔ 轻量级知识索引：知识结构原则与博客实践"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向新增认知结构与知识工程页面，并补充两个相关页面的链接。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_31": true,
+      "map_count_25_31": true,
+      "generalist_related_heading": true
+    },
+    "input_record_sha256": "43054c1f5918d52d322a1420a5ee92d1523d22bae439416a4e359b45274686fe",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-knowledge-engineering.md": "f5eb0999bb7b9cd190c6c57295765f6cc67553232550cadcb417dd523d14af09",
+      "knowledge/pages/generalist-learning-in-ai-era.md": "010e10ac52d18d8a32604ac45198c546a023a8619744cabaf12ed6f49c595578",
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "bddee4d70fd41eca3dde0e82746ca3cf4e876494cb59affc357550a06cafcaa6",
+      "knowledge/index.md": "0ff13eee5d2d5792af6d44f2224ed210945bf52cfa64667e2618e10449fe1953",
+      "knowledge/knowledge-map.md": "230a595056fbe1b0b83faeeafcef53cf373da805a41d6393cb93d7e91bf3d469"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对认知结构、外部化方法、知识工程和 AI 时代挑战的论述。",
+      "source_and_inference": "保留概念性探索和未外部核实的边界，未把知识图谱写成唯一方案。",
+      "knowledge_organization": "与通才学习、轻量级知识索引的关联具有实质知识联系，未过度拆分。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

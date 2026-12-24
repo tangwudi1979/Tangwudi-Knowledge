@@ -1,0 +1,86 @@
+{
+  "task_id": "task-20261223-033",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:46:53+08:00",
+  "updated_at": "2026-12-23T09:47:29+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14464《为博客构建“轻量级知识索引”（八）：右侧菜单——语义空间与分类体系的统一组织机制》",
+  "input": {
+    "post_id": "14464",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（八）：右侧菜单——语义空间与分类体系的统一组织机制",
+    "url": "/technology/homedatacenter14464/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-033/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "bc378bab633400aac198080fb1abc4115ee3be998bc47bedba87ce1959fbe647"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-033/backups/index.md",
+      "sha256": "7bf0915b024de4d859f2bf3aa4ac6e62676646c8a8638e856961d1a54a17629c"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-033/backups/knowledge-map.md",
+      "sha256": "01b4460e96c85b4d9c9945e9d7c6a10cc897189751c894a38b69e5eeeb5cd682"
+    }
+  ],
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充右侧语义菜单与三类 JSON",
+    "更新 knowledge/index.md 描述和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "文章底部推荐曝光有限与右侧持续入口的设计动机",
+      "分类中心与文章向量的两级推荐",
+      "embedding-index、roadmap-source 与 category-space 三类 JSON",
+      "离线构建与 WordPress 运行时轻量计算的分工",
+      "PHP/JavaScript/CSS 与 PJAX 生命周期集成",
+      "从显式结构到隐式语义再到可计算组织的演进及后续方向"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的右侧菜单实践，与系列总览页面合并，不另建语义菜单碎片页。",
+    "internal_relations": [
+      "右侧语义菜单 ↔ 语义向量与相似度：主题中心向量与余弦推荐",
+      "右侧语义菜单 ↔ Web 页面生命周期：PJAX 下的初始化与状态同步"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向增加右侧语义菜单来源与知识脉络，页面总数不变。",
+    "checks": {
+      "page_exists": true,
+      "source_trace": true,
+      "right_menu_section": true,
+      "internal_links_valid": true,
+      "index_updated_desc": true,
+      "page_count_35": true,
+      "map_count_33_35": true
+    },
+    "input_record_sha256": "5e035ee6b70f05ce951c224405acdc6b896d739bf0d3efd8507b1fb1bf53a697",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "cf667c0f3167977739084538698cc988213f8be76005c81dc73b1d053b13fd8b",
+      "knowledge/index.md": "0a9f8eef9b26ecc7bcb08b223d66e3aa78e9697840656cbf7a6dc9bc22af6e21",
+      "knowledge/knowledge-map.md": "8de56779803887bc858a9343147d87b1f21fb47be2cf1834d4712bdb62c81a0a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对右侧菜单动机、三类 JSON、离线构建、运行时推荐和 PJAX 的说明。",
+      "source_and_inference": "保留作者实现背景和未来方向的待探索性质，未把未实现方向写成已有能力。",
+      "knowledge_organization": "与系列总览页合并，与语义向量页、页面生命周期页的关联具有实质技术联系。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-051",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:58:02+08:00",
+  "updated_at": "2026-12-23T14:59:32+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14111《从零理解 RAG(二)：在 Mac mini 上跑本地 RAG demo——最小架构实战指南》",
+  "input": {
+    "post_id": "14111",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从零理解 RAG(二)：在 Mac mini 上跑本地 RAG demo——最小架构实战指南",
+    "url": "/technology/homedatacenter14111/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建本地 RAG 最小闭环页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Mac mini 本地 RAG Demo 的目标、边界和硬件软件条件",
+      "RAG 五步流水线与文本块/向量库/大模型三角色",
+      "document_process、vector_index、rag_query 三个脚本的数据流",
+      "FAISS 检索、top_k=3、上下文 Prompt 和“我不知道”边界",
+      "单篇文章点对点问答与跨文章聚合的不稳定差异",
+      "模型下载、内存、量化和硬件兼容问题"
+    ],
+    "created_files": [
+      "knowledge/pages/local-rag-demo-transformers-faiss.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以完全本地的最小 RAG Demo 为独立主题创建页面；按目标、三角色、脚本数据流、测试边界和工程问题组织，不写成生产教程。",
+    "internal_relations": [
+      "本地 RAG Demo ↔ Embedding 基础设施：最小 Demo 与长期服务部署",
+      "本地 RAG Demo ↔ 语义向量与相似度：向量化与相似度检索基础",
+      "本地 RAG Demo ↔ Cloudflare AI Search：自建 Demo 与托管 RAG",
+      "本地 RAG Demo ↔ 博客知识库实践：实验流程与个人知识库运营"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向增加本地 RAG 最小闭环，补充从文档到向量索引和本地生成的完整数据流。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_45": true,
+      "map_count_45_45": true
+    },
+    "input_record_sha256": "bc29829b247635223b17e6bfd6c009980215ab12a2b394dc26063c595a46b6ec",
+    "knowledge_file_sha256": {
+      "knowledge/pages/local-rag-demo-transformers-faiss.md": "84e7b12f7eb003ad3b3e98e21f29dd7a6b02db614deb6d60cee62afcb224d4c3",
+      "knowledge/index.md": "918b25cb5643487c295acb9bbf07d4568bc78995e9fdc50cc4d65f8d8f4d0c7b",
+      "knowledge/knowledge-map.md": "5b4182fa533f7388b5bef36666dff8f8593bec1ebdad7f2fff856e80f782f79f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对目标边界、硬件软件、模型、五步三角色、三个脚本、Prompt、测试和工程问题的说明。",
+      "source_and_inference": "明确是最小学习型 Demo，不是生产或模型评测；保留单篇问答与跨文章聚合边界。",
+      "knowledge_organization": "独立页面以数据流组织，不拆成脚本碎片页；与 embedding 基础设施、托管 RAG 和博客知识库页层次清晰。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-051/backups/index.md",
+      "sha256": "bcc257957a80e7cfe92b4d3be0d6a2966a63c91b53051e37e391a5cbe719c556"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-051/backups/knowledge-map.md",
+      "sha256": "5bc347554be8dd87846434602186dc7bff501f2434e14053893e0f32899534af"
+    }
+  ]
+}

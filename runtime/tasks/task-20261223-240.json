@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-240",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:18:47+08:00",
+  "updated_at": "2026-12-23T23:18:47+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 632《搭建基于minio的私人COS平台》",
+  "input": {
+    "post_id": "632",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建基于minio的私人COS平台",
+    "url": "/technology/docker632/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "自建 MinIO 的动机与对象存储分享边界",
+      "MinIO server、public-net、9000/9001、数据目录和桶/路径",
+      "控制台/手工链接、7天限制、Host/端口与反向代理问题",
+      "MinIO Client alias、mc anonymous 和 download 匿名策略"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/minio-and-wordpress-video-gallery.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/minio-and-wordpress-video-gallery.md"
+    ],
+    "page_organization": "在 WordPress + MinIO 页面补充对象存储服务端、分享链接和匿名策略，保持插件呈现层与对象存储层连续。",
+    "internal_relations": [
+      "MinIO ↔ 视频画廊：对象存储层与插件呈现层",
+      "MinIO ↔ 宝塔反向代理：Host/端口与公网发布",
+      "MinIO ↔ 家庭数据中心应用地图：自建对象存储组件"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 WordPress + MinIO 页面补充 MinIO 服务端、客户端和匿名策略，并更新文章计数与自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_150": true,
+      "map_count_233_150": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "11a64fef1085077f4fd13223b9310f05b1b72e13aa98c8a06755e9932edf84af",
+    "knowledge_file_sha256": {
+      "knowledge/pages/minio-and-wordpress-video-gallery.md": "9c5cbe569f68a51823548f0477ca04567838ad8042fb0cb7de430f7dde3dd0c3",
+      "knowledge/knowledge-map.md": "730275c42a15833c9b26f0270acd2de86605be12abd7d9010386d7076663d856"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 MinIO server/client、端口、桶/路径、分享链接、Host/端口、匿名策略和 7 天限制的说明；未补写未保留命令、默认凭据和密钥。",
+      "source_and_inference": "将 7 天限制、Host 限制和默认凭据情况限定为文章版本/环境，明确匿名 download 的访问边界。",
+      "knowledge_organization": "将 MinIO 服务端与 WordPress 视频画廊合并为一个连续主题，避免重复建页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-240/backups/knowledge-map.md",
+      "sha256": "72feb2283342ceac1ac7d3d0b9bded83c0c9c43015ac75c2f6ef0a9b8a005d5b"
+    },
+    {
+      "original": "knowledge/pages/minio-and-wordpress-video-gallery.md",
+      "backup": "runtime/tasks/task-20261223-240/backups/minio-and-wordpress-video-gallery.md",
+      "sha256": "07362a77af1f1aedf9032b235cefb02c759612345227176a9d83d7adf6df5672"
+    }
+  ]
+}

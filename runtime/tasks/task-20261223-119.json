@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-119",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:56:52+08:00",
+  "updated_at": "2026-12-23T19:57:58+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12805《Mac上免费的入门级本地AI图像生成工具(下篇)：Draw Things安装及使用教程》",
+  "input": {
+    "post_id": "12805",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Mac上免费的入门级本地AI图像生成工具(下篇)：Draw Things安装及使用教程",
+    "url": "/technology/homedatacenter12805/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与本地 AI 图像生成工具、Diffusion Bee页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Draw Things 与 Diffusion Bee 在模型、插件、LoRA/ControlNet、脚本、PEFT 和远程协助上的定位差异",
+      "扩散模型 LoRA、ControlNet、Strength、Seed、Steps、Text Guidance、Sampler 概念",
+      "Draw Things 安装、基础模型下载、基本/高级/全部模式和中文提示词依赖",
+      "脚本功能与社区工作流（批量、随机提示词、扩展画布、多模型/性能模式）",
+      "PEFT 与基础 LoRA 配置的管理深度差异",
+      "gRPC 服务器协助的本地隐私、远程 GPU、模型兼容、网络和防火墙边界",
+      "其他支持远程算力/分布式推理的 AI 工具清单"
+    ],
+    "created_files": [
+      "knowledge/pages/local-ai-image-generation-mac.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/local-ai-image-generation-mac.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Mac 本地 AI 图像生成页面，先承载 Draw Things 与 Diffusion Bee 的对比、脚本/PEFT/服务器协助；后续上篇可补充 Diffusion Bee 参数，不拆成两个碎片页。",
+    "internal_relations": [
+      "本地 AI 图像生成 ↔ Embedding/Ollama：本地 AI 基础服务",
+      "本地 AI 图像生成 ↔ 本地 RAG Demo：Mac 本地模型应用"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Mac 本地 AI 图像生成、Draw Things/Diffusion Bee 和 gRPC 服务器协助，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_87": true,
+      "map_count_87_87": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d26c0ba4d9347d5ca7bc94f5890ca10b89b549a1839af84b15c5e3185db3d2ae",
+    "knowledge_file_sha256": {
+      "knowledge/pages/local-ai-image-generation-mac.md": "222f148f1b6b52c4cadf51517db52248a59e334232d1f87d68048a822cdc88f1",
+      "knowledge/index.md": "b3ac6c3e15a04a35c36ce579311dba6277a72a0ea0744ae8e1f121d7159de72b",
+      "knowledge/knowledge-map.md": "90d1b483fd6607a5be25379d428c91c8aa9c8bdb4807e69112b6e39e2ee20f42"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Draw Things/Diffusion Bee 比较、模型/界面、脚本、PEFT、gRPC 服务器协助和其他工具清单的说明；保留作者入门者自述和未展开参数教程的边界。",
+      "source_and_inference": "未补写未保留的完整命令/配置/截图；工具功能、性能、兼容性和服务器步骤标为文章背景，未外部核实。",
+      "knowledge_organization": "新页面聚焦本地图像生成工具路线和远程算力，与本地 RAG/Embedding 服务页形成本地 AI 应用的不同层次，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-119/backups/index.md",
+      "sha256": "509ddbbf61af21e9c8161080c897b74da5bed4f032fb7358817a574b2c6346bf"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-119/backups/knowledge-map.md",
+      "sha256": "afe0fe380e08861700425bd3f2d328721237e1e71cc9ab8a2d7ed9957aed2d3a"
+    }
+  ]
+}

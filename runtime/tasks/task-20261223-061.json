@@ -1,0 +1,75 @@
+{
+  "task_id": "task-20261223-061",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:28:47+08:00",
+  "updated_at": "2026-12-23T15:30:27+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14017《声音的觉醒 · 基础篇（一）：音高结构与听觉稳定性》",
+  "input": {
+    "post_id": "14017",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒 · 基础篇（一）：音高结构与听觉稳定性",
+    "url": "/technology/innerlight14017/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新音程、和弦与和声页面，补充泛音与音高结构基础",
+    "更新 knowledge/knowledge-map.md 中的声乐知识脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "音高不是单一频率，泛音结构影响音色与稳定感",
+      "八度2:1和纯五度3:2等简单比例的听觉融合",
+      "十二平均律在音程精度与转调自由之间的取舍",
+      "宫商角徵羽五声音阶的稳定音筛选",
+      "七声音阶引入4/7以增强和声方向与回归",
+      "记谱系统是声学现实的抽象压缩而非理解起点"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/intervals-chords-and-harmony.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/intervals-chords-and-harmony.md"
+    ],
+    "page_organization": "本篇作为音乐基础篇第一层，与已有的键盘音程、和弦和声及简谱分析合并，避免为泛音、五声音阶等概念再拆碎片页。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向补充泛音、八度/五度、十二平均律和五声/七声音阶基础。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_53": true,
+      "map_count_53_53": true
+    },
+    "input_record_sha256": "fa0f512b06678719089fc7cacc97ed85f9cbcc804de097d074dcd209723aa664",
+    "knowledge_file_sha256": {
+      "knowledge/pages/intervals-chords-and-harmony.md": "11d31a866a67c4e47bebb1eec98d11a8cae4ecf44f8b30241bc1a055180d973c",
+      "knowledge/knowledge-map.md": "a8655e8f456734cb51013b88153fcea373217b63b54daa1fb26573a59e5a8872"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对音高非单一频率、泛音、八度/五度、十二平均律、五声/七声音阶和记谱系统性质的说明。",
+      "source_and_inference": "明确是作者概念性音乐解释，未提供声学实验或音乐史文献；保留理论边界，不写成完整声学教材。",
+      "knowledge_organization": "作为已有音程/和弦/和声页面的基础层合并，避免重复创建泛音、五声音阶等碎片页。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/intervals-chords-and-harmony.md",
+      "backup": "runtime/tasks/task-20261223-061/backups/intervals-chords-and-harmony.md",
+      "sha256": "270b28b3cef45158232968088744cc72049f9f18b9eb7ce5179d569b9c470c4d"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-061/backups/knowledge-map.md",
+      "sha256": "a867a6d32cd87e33979d658671e34eb4b2b3af02618c39d5092be3a13d86f5f2"
+    }
+  ]
+}

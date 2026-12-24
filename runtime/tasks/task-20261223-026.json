@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-026",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:39:55+08:00",
+  "updated_at": "2026-12-23T09:40:38+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14651《AI Agent 时代，Cloudflare Precursor 正在重新定义 Bot 防护》",
+  "input": {
+    "post_id": "14651",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI Agent 时代，Cloudflare Precursor 正在重新定义 Bot 防护",
+    "url": "/technology/homedatacenter14651/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/edge-image-api-access-control-and-caching.md",
+      "backup": "runtime/tasks/task-20261223-026/backups/edge-image-api-access-control-and-caching.md",
+      "sha256": "c89370f7e77cd491a003507e79bde3897f507b21781ab14f69193ac3e13f8faf"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-026/backups/index.md",
+      "sha256": "0ff13eee5d2d5792af6d44f2224ed210945bf52cfa64667e2618e10449fe1953"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-026/backups/knowledge-map.md",
+      "sha256": "230a595056fbe1b0b83faeeafcef53cf373da805a41d6393cb93d7e91bf3d469"
+    }
+  ],
+  "planned_changes": [
+    "新建 Cloudflare Precursor 与 Bot 防护页面",
+    "为既有边缘图片 API 访问控制页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "JavaScript Detection 在传统 Bot 防护中的作用与多维风险信号",
+      "浏览器自动化和 AI Agent 使浏览器能力不再等于真实用户",
+      "Precursor 从单次检测转向会话过程的持续风险评估",
+      "最小化摩擦与最大化安全的场景权衡",
+      "从识别异常 Bot 转向评估访问主体可信度"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-precursor-bot-protection.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/edge-image-api-access-control-and-caching.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/edge-image-api-access-control-and-caching.md"
+    ],
+    "page_organization": "文章以 Precursor 和 AI Agent 时代 Bot 防护为独立主题，与边缘图片 API 的规则型访问控制建立对照关系。",
+    "internal_relations": [
+      "Precursor 与 AI Agent Bot 防护 ↔ 边缘图片 API 访问控制：动态访问主体评估与规则型请求治理"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Precursor/Bot 防护页面，并与边缘图片 API 访问控制页建立关联。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_32": true,
+      "map_count_26_32": true
+    },
+    "input_record_sha256": "0448f1020faa636d6213e33ddc05419d1a72a9c1d6ff338fb0c9d80cdb227e20",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-precursor-bot-protection.md": "02f1f26b71ff3834b5a0b4fce3051a26baafc339f25a4a81e0fb923b7ca220c5",
+      "knowledge/pages/edge-image-api-access-control-and-caching.md": "a8ed732dfac5318e44fa32cbb8193876fcc40f21dc74845f446cce9932c3f165",
+      "knowledge/index.md": "25b948169e2574b7c627bf463afc2f82a6e23864839dd66c83928fbd22fc8890",
+      "knowledge/knowledge-map.md": "e9ad94c2cbe70412946902dd3c7a64c505c56238f172db31b4ee5b87faaed6c1"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 JavaScript Detection、AI Agent、Precursor 机制和两种策略模式的说明。",
+      "source_and_inference": "保留作者实际观察与产品时效边界，未把配置经验写成普适最佳实践。",
+      "knowledge_organization": "与边缘图片 API 访问控制的对照关系具体，未与云端产品页混合。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

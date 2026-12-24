@@ -1,0 +1,92 @@
+{
+  "task_id": "task-20261223-085",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:24:50+08:00",
+  "updated_at": "2026-12-23T16:26:11+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13555《国际认可度极高的 ChatGPT API 中转方案：OpenRouter 全面解析 + 国内支付指南》",
+  "input": {
+    "post_id": "13555",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "国际认可度极高的 ChatGPT API 中转方案：OpenRouter 全面解析 + 国内支付指南",
+    "url": "/technology/homedatacenter13555/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Chatbox、AI API 和支付相关页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "OpenRouter 作为多模型 API 网关的定位、模型路由和统一接口",
+      "国内用户使用国外 AI API 的支付与地区访问障碍",
+      "信用卡、加密货币、支付宝/微信中转等充值方式及文章当时的费率和风险边界",
+      "Settings、Presets、API Key、Provisioning Key、BYOK、Privacy 和 Activity 的功能",
+      "Preset 的 System Prompt、模型/Provider 路由和生成参数，以及 order 字段的作者观察",
+      "API Key 安全、额度限制、日志/训练隐私、模型身份判断和地区风控限制",
+      "OpenRouter 在 AI Engine、LobeChat 和 Chatbox 中的接入方式"
+    ],
+    "created_files": [
+      "knowledge/pages/openrouter-api-gateway-and-payment.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/openrouter-api-gateway-and-payment.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/chatbox-ai-client.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/chatbox-ai-client.md"
+    ],
+    "page_organization": "新建 OpenRouter 多模型 API 网关页面，承载账户、支付、Preset、API Key、隐私、BYOK 和接入边界；与 Chatbox 客户端页和 Ollama 知识库页形成“模型网关—客户端—知识库”的关系，不把支付细节写成当前操作指南。",
+    "internal_relations": [
+      "OpenRouter 多模型 API 网关 ↔ Chatbox AI 客户端：模型网关与前端接入",
+      "OpenRouter 多模型 API 网关 ↔ Chatbox/Ollama 知识库：生成型 API 与嵌入模型的分工"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向新增 OpenRouter 多模型 API 网关、支付和账户治理主题，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_68": true,
+      "map_count_68_68": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "bd955624cd079d78268d79df36af48fc1f451aeadc11c33cd2944655f7722fd2",
+    "knowledge_file_sha256": {
+      "knowledge/pages/openrouter-api-gateway-and-payment.md": "5f00e77ea200309027a1972dc07ac4a72e0f5e84c4f97ba5b8f213082cdda5ab",
+      "knowledge/index.md": "3431d8bb2e37af0bae1d7eb5fb7e47cebe6efce485dfde80e0da0651e7605eff",
+      "knowledge/knowledge-map.md": "eea5cba7931e873f6dfaeed92df104e4d9c56bc80b22440b47be1cffbe5e741e",
+      "knowledge/pages/chatbox-ai-client.md": "19a297fc27ca178b25570e24b4574eee670d9b5b1c921198f12aed319df18d28"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 OpenRouter 定位、平台比较、账户设置、充值方式、Presets、API Key、Provisioning Key、BYOK、Privacy、Activity 和接入场景的说明；保留作者的地区与风控提醒。",
+      "source_and_inference": "公司背景、费率、支付入口、模型可用性、隐私政策和平台比较均标为文章当时信息，未外部核实；不构成支付、法律或投资建议，也未把模型自述身份当作可靠验证。",
+      "knowledge_organization": "新页面聚焦 API 网关和账户治理，与 Chatbox 客户端页、Ollama 知识库页分工清楚；支付和隐私内容保留时间与风险边界。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-085/backups/index.md",
+      "sha256": "032cd693b811a22cb6689d404a5e25e764b115314cec8ba8f5b079e7f2f2b72e"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-085/backups/knowledge-map.md",
+      "sha256": "41150a8b52f5d0cf0c8c8b3b79efa4fef026151b5ff1546f6c3e8aad208b37ab"
+    },
+    {
+      "original": "knowledge/pages/chatbox-ai-client.md",
+      "backup": "runtime/tasks/task-20261223-085/backups/chatbox-ai-client.md",
+      "sha256": "2809164c1d54b5e2e900debf924cbe6983fc4bc4946cca308b007d530f958b24"
+    }
+  ]
+}

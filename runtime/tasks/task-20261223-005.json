@@ -1,0 +1,63 @@
+{
+  "task_id": "task-20261223-005",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:19:57+08:00",
+  "updated_at": "2026-12-23T08:20:09+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 139《群晖NAS HDD数据硬盘自动休眠》",
+  "input": {
+    "post_id": "139",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "群晖NAS HDD数据硬盘自动休眠",
+    "url": "/technology/nas139/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-005/backups/index.md.bak",
+      "sha256": "cf2b9b9fe85c822cc25b335300b4eb109274f260fcc377f2c70090242b1b03da"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-005/backups/knowledge-map.md.bak",
+      "sha256": "8b2c3178afd6b72ce3709f33f9461471cc58f6884b3adfb6e66d691505579ae6"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "群晖默认 RAID1 导致所有盘唤醒的问题与 SSD/HDD 分工前提",
+      "mdadm -f 暂时故障标记、避免 -r 删除的实践风险",
+      "hdparm -S 参数单位与休眠验证",
+      "黑白群晖重启差异及每日重建/断开/休眠维护周期",
+      "缺失脚本与设备差异的适用边界"
+    ],
+    "created_files": [
+      "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "文章围绕群晖 HDD 休眠这一完整运维实践形成单一页面，不按 RAID、hdparm、脚本拆分。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管方向新增存储主机层的 NAS 休眠实践。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "1a296bdef7b6c1ca8b2f30afc12bcefe67ddd7f521166868d6a440449cd18324",
+    "knowledge_file_sha256": {
+      "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md": "6618243904412a770fee616f0cb9234296765a171b2bccef0a503077b195f37c",
+      "knowledge/index.md": "eb2b4d538d81fff644a36f92cff9eeea8b8def2e8246528f23749f799fca780c",
+      "knowledge/knowledge-map.md": "204d8af3eb2c5448e3d0cf1171c2ba037d4ebf334e752f6a06d03f8c25642b3e"
+    },
+    "external_sources_introduced": []
+  }
+}

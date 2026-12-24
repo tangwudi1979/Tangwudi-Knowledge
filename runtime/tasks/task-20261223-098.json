@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-098",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:41:00+08:00",
+  "updated_at": "2026-12-23T16:42:27+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13360《博客架构的第二次重构：VPS搬家引发的服务迁移与双活容灾实践》",
+  "input": {
+    "post_id": "13360",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "博客架构的第二次重构：VPS搬家引发的服务迁移与双活容灾实践",
+    "url": "/technology/homedatacenter13360/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 多活架构阶段页面的关系",
+    "按时间阶段增量更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "腾讯云续费、国内 VPS 限制和备案变化促使域名/云上冗余节点迁移",
+      "VPS 价格、性能、单向/双向流量、机房位置、回程线路和 TCP 应用质量选型",
+      "Racknerd 882 规格、域名从 DNSPod 迁移 Cloudflare 和注册商转移边界",
+      "A/B/C 应用分类、腾讯云时期 Tailscale 探测灾备的局限",
+      "Cloudflare Pro WAF、Tunnel 多 connector 双活、最多 4 connector 和 service/Docker 模式",
+      "双活必须处理状态同步、读写分离、WordPress 主写节点和 APO 刷新",
+      "理论 99.9994% 可用性估算的独立故障假设和长期验证边界",
+      "全封闭默认拒绝入站、Tunnel/Tailscale 收益、非绝对安全和代理/文件/容器通信代价"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "将第二次重构作为 WordPress 多活架构演进阶段并入性能优化页，放在多活简版之前；保留 VPS 搬家、域名迁移、双活和全封闭的阶段信息，不另建重复架构页。",
+    "internal_relations": [
+      "第二次重构 ↔ 多活简版/第三次调整：WordPress 多活架构的阶段演进",
+      "第二次重构 ↔ 全封闭/Tunnel：入口安全与故障切换"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充第二次 VPS 搬家、Tunnel 双活、可用性估算和全封闭安全策略，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_74": true,
+      "map_count_74_74": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "019bda4f14254fcff3d63f585620ac0f926170f9bcb9b20ab277fb6a32eca269",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-performance-optimization.md": "b14d391e28d0f36e93c66756de6e2030961ab93d7752213c5ec10a26fdee5ffd",
+      "knowledge/knowledge-map.md": "1ff52473f69ad5c51dfcbfa787134179976795765243c3574d046c8fc6c9c3a7"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 VPS 选购、域名迁移、应用分类、Tailscale 探测、Tunnel 双活、可用性估算和全封闭安全策略的说明；保留理论假设和初步测试边界。",
+      "source_and_inference": "VPS 规格/价格、Cloudflare 套餐、connector 限制和 UFW/Docker 行为标为文章背景；未补写未保留的迁移命令或安全配置，未把理论可用性写成实测保证。",
+      "knowledge_organization": "并入 WordPress 性能优化页，按第二次重构、多活简版、第三次调整的先后关系保留阶段，避免架构内容重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-098/backups/wordpress-performance-optimization.md",
+      "sha256": "6e6654fc5691b848cc6dd9102cfddea2b0b8a13ad55f40614b151b225b48903f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-098/backups/knowledge-map.md",
+      "sha256": "07c28306474d2c4ee8361992201dca760c2ac06b7d9e548d624e5e7e3791c1cb"
+    }
+  ]
+}

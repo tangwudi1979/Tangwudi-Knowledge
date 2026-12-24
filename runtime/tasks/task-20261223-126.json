@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-126",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:09:26+08:00",
+  "updated_at": "2026-12-23T20:09:53+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12702《打造私有AI：基于Ollama在本地搭建开源大语言模型的详细教程》",
+  "input": {
+    "post_id": "12702",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "打造私有AI：基于Ollama在本地搭建开源大语言模型的详细教程",
+    "url": "/technology/homedatacenter12702/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Ollama 的本地模型运行、数据隐私、模型管理、CLI/UI 和自定义模型定位",
+      "Docker CPU、NVIDIA GPU、AMD GPU 与源码安装方式的差异",
+      "OLLAMA_HOST、OLLAMA_KEEP_ALIVE、NVIDIA 容器工具包和 GPU 驱动边界",
+      "模型参数规模、内存粗略估算和 GGUF/Modelfile 自定义模型",
+      "Ollama 命令行、模型拉取/查看/删除与 LobeChat 模型列表接入",
+      "仅 CPU 环境下的 CPU 利用率和 1B/3B 速度观察"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/local-llm-ollama-and-clients.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/local-llm-ollama-and-clients.md"
+    ],
+    "page_organization": "将 Ollama 的部署方式、模型管理和 LobeChat 接入并入既有本地大语言模型页面，与 Mac mini 硬件体验和后续 LobeChat/API 供应商文章形成连续线索。",
+    "internal_relations": [
+      "Ollama 部署 ↔ LobeChat：本地模型服务与客户端模型列表",
+      "Ollama CPU/GPU ↔ embedding 基础设施：同一运行时的不同硬件和任务边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向补充 Ollama 部署、模型管理和 CPU/GPU 边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_90": true,
+      "map_count_90_90": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "a06bbcb1732356825ffca8a8b80c2b8bb9c677ed69f82cf4202eafd0feb0da89",
+    "knowledge_file_sha256": {
+      "knowledge/pages/local-llm-ollama-and-clients.md": "23f375f35de356748c5f7594c108bf916c6e77a328687a3e1996075e1560d782",
+      "knowledge/knowledge-map.md": "d4ed5af0b8c6959b9b7c2a22a9afb81f06c7c8f76cfca5447d472f3727c434fb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Ollama 定位、Docker/源码部署、GPU 条件、模型管理、GGUF/Modelfile、命令行和 LobeChat 接入的说明；保留作者 CPU 环境和性能观察。",
+      "source_and_inference": "未补写未保留的完整命令和 Modelfile；内存估算和 1B/3B 速度差异标为作者粗略参考和特定硬件观察。",
+      "knowledge_organization": "增量并入本地大语言模型页，与既有 Mac/Ollama 和后续客户端内容保持同一主题，不重复建页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/local-llm-ollama-and-clients.md",
+      "backup": "runtime/tasks/task-20261223-126/backups/local-llm-ollama-and-clients.md",
+      "sha256": "003b5b8120a5a6333b61917d55f51923230d0050803705cae0942492b67c852d"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-126/backups/knowledge-map.md",
+      "sha256": "e9eb53be3ea7dfc303b7e2aea0e82aeeeddf48d1bde8a83059f5d2eac9fbbda5"
+    }
+  ]
+}

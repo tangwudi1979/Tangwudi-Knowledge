@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-060",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:26:57+08:00",
+  "updated_at": "2026-12-23T15:28:28+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14026《声音的觉醒 · 基础篇（二）：从音名到简谱》",
+  "input": {
+    "post_id": "14026",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒 · 基础篇（二）：从音名到简谱",
+    "url": "/technology/innerlight14026/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建简谱与演唱前旋律结构分析页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "音名绝对位置与唱名相对功能的区别",
+      "简谱作为旋律结构视图而非低配记音法",
+      "开口前分层读谱：音区、调式、主音、实际Key和结构风险",
+      "男声第3组/女声第4组参考约定与八度标记差异",
+      "《情歌》与《人世间》音域相近但结构难度不同的案例",
+      "从简谱分析形成演唱前“心中谱”"
+    ],
+    "created_files": [
+      "knowledge/pages/jianpu-and-vocal-score-reading.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以简谱和演唱前旋律分析为独立实践主题创建页面；按音名/唱名、结构视图、读谱步骤和案例组织，不写成完整乐理教材。",
+    "internal_relations": [
+      "简谱读谱 ↔ 音程和弦和声：音阶、主音和旋律结构",
+      "简谱读谱 ↔ 声部与舒适区：歌曲旋律重心与个人工作音区",
+      "简谱读谱 ↔ 身体觉察与声乐学习：气息和声区规划"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向增加简谱读谱和演唱前旋律结构分析，连接音乐结构与演唱规划。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_53": true,
+      "map_count_53_53": true
+    },
+    "input_record_sha256": "f4f553a4f45560fe33ef7441ceeb9865166803a76466c347532269a43321f542",
+    "knowledge_file_sha256": {
+      "knowledge/pages/jianpu-and-vocal-score-reading.md": "06fb9b04ff862623fa35281e24ac882ebc01dcbb7c97e4460a1caef89b66cc25",
+      "knowledge/index.md": "c268a5308220e1819e3ecb7180e214e6509a7ca1d89e17c430770c2cedb4085e",
+      "knowledge/knowledge-map.md": "a867a6d32cd87e33979d658671e34eb4b2b3af02618c39d5092be3a13d86f5f2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对音名/唱名、简谱结构视图、读谱步骤、Key推算、旋律重心和案例对比的说明。",
+      "source_and_inference": "明确是个人教学性分析，不写成标准乐理；保留不同简谱版本八度标记差异和未外部核实边界。",
+      "knowledge_organization": "以读谱和演唱决策组织，不写成音符碎片页；与音程、声部和个人学习路径关联具体。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-060/backups/index.md",
+      "sha256": "363bdcb815371762c76892c485e87392b03fa856510cc5d64fc9930b2983270d"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-060/backups/knowledge-map.md",
+      "sha256": "995dedc74428c9172f40e0ddc0d5008532039a7049f9ecb683010188b8e26c96"
+    }
+  ]
+}

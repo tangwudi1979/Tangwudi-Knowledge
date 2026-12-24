@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-123",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:05:58+08:00",
+  "updated_at": "2026-12-23T20:06:53+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12759《Policr Mini实战：构建安全高效的Telegram群验证系统》",
+  "input": {
+    "post_id": "12759",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Policr Mini实战：构建安全高效的Telegram群验证系统",
+    "url": "/technology/homedatacenter12759/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "现成 Group Help 与自建 Policr Mini 在控制权、部署成本和安全边界上的取舍",
+      "BotFather 创建机器人、保存 token、Docker Compose 与 PostgreSQL 部署流程",
+      "POLICR_MINI_SERVER_ROOT_URL、数据库连接池、管理员 ID、显示名称和自动命令等环境变量边界",
+      "Long Polling 与 Webhook 两种更新接收方式，以及 Webhook 端口映射、反向代理和 Cloudflare Tunnel/WAF 注意事项",
+      "可选本地 Telegram Bot API 的代理、限流、缓存、日志和与 Webhook 互斥关系",
+      "macOS Docker Desktop 的 .env 差异和 Docker 层代理的启动时序限制"
+    ],
+    "created_files": [
+      "knowledge/pages/telegram-group-verification-policr-mini.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Telegram 群验证页面，承载 Policr Mini 的部署、Webhook/长轮询、本地 Bot API 和网络边界；与现有 Telegram Passkey 页面形成账号登录与群验证的分工。",
+    "internal_relations": [
+      "Telegram 群验证 ↔ Telegram Passkey：同一平台的群机器人与账号登录不同问题",
+      "Policr Mini ↔ Cloudflare Tunnel：Webhook 公网可达性和 WAF 跳过边界"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Telegram 群验证机器人的部署与 Webhook 边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_88": true,
+      "map_count_88_88": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "0c08a867da1ba10af8bc7cf3986b69023693e479c98f563716d0ef9c06cf1e89",
+    "knowledge_file_sha256": {
+      "knowledge/pages/telegram-group-verification-policr-mini.md": "a838f1af7b8ee2912664972c5044e1d3dc0eda977bf95e0a7b34228e727d52d9",
+      "knowledge/index.md": "c4153560a50e96db39b80fcc2bbd1d42739ddea1e007c0bce9fab48b3e8c9383",
+      "knowledge/knowledge-map.md": "c09a77e1be9ca7e630b958c0df8277da534328d42852aa7f4c5dff9cfe8e661b"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Group Help/Policr Mini 选择、BotFather、Docker/PostgreSQL、环境变量、Webhook/长轮询、本地 Bot API 和 macOS/网络差异的说明；保留完整配置未保留的边界。",
+      "source_and_inference": "未补写未保留的 Compose 和环境变量值；将作者的网络环境、端口和 WAF 跳过做法标为特定环境经验，未外部核实项目现状。",
+      "knowledge_organization": "新建群验证主题页，与 Telegram Passkey 和 Tunnel 页面建立有实际含义的关联，避免为同一部署流程拆成多个碎片页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-123/backups/index.md",
+      "sha256": "b3ac6c3e15a04a35c36ce579311dba6277a72a0ea0744ae8e1f121d7159de72b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-123/backups/knowledge-map.md",
+      "sha256": "9167fce079cf1ab8d39a7d6332744b7cad5268e9d95f3b1ba127766cf2b7f540"
+    }
+  ]
+}

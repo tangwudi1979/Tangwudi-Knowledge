@@ -1,0 +1,78 @@
+{
+  "task_id": "task-20261223-158",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:24:05+08:00",
+  "updated_at": "2026-12-23T21:24:17+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12219《配置代理解决docker pull命令无法拉取镜像的问题》",
+  "input": {
+    "post_id": "12219",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "配置代理解决docker pull命令无法拉取镜像的问题",
+    "url": "/technology/skill12219/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Docker 镜像拉取代理需要在 daemon/systemd 层配置",
+      "proxy.conf 中代理地址/端口、重启 systemd 与 Docker、检查环境变量",
+      "proxychains 与 systemd 代理失败的未定位差异"
+    ],
+    "created_files": [
+      "knowledge/pages/docker-proxy-image-pull.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Docker 代理短页，聚焦 daemon 代理和未定位差异；与 Debian 磁盘维护、MASQUE/代理协议和自部署服务页面形成容器运维关联。",
+    "internal_relations": [
+      "Docker 代理 ↔ Debian/Docker 运维：镜像拉取与磁盘镜像",
+      "Docker 代理 ↔ 网络代理：daemon 与命令行代理继承差异"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Docker daemon 代理、镜像拉取和 proxychains 边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_111": true,
+      "map_count_111_111": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "9ee0f40c7beb84fd399e21584b4ebb82e793756e092433bee786b3841462d753",
+    "knowledge_file_sha256": {
+      "knowledge/pages/docker-proxy-image-pull.md": "3c55694ee5e3c9284e6d380201a4e18148d5bbf26552e3a41748e9122cbeee58",
+      "knowledge/index.md": "8ffad8adaef4e24c790197aef3653237de66aff52cb785630ece7969a6578ab8",
+      "knowledge/knowledge-map.md": "640c4c17be0ce198844bcbb24e3b582af33db131f083aaff42bb2efb94896c6b"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 proxy.conf、重启 systemd/Docker、环境检查和 proxychains 异常的说明；未补写缺失配置。",
+      "source_and_inference": "未把 proxychains 失败归因于确定原因；未提供规避网络管理的操作指南，保留代理使用合规边界。",
+      "knowledge_organization": "新建 Docker 代理页，与 Debian 维护、MASQUE 和自部署页面形成容器/网络运维层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-158/backups/index.md",
+      "sha256": "fa72df22004817d3d9f47c6cc337a63f48ce366eda03107ba68b8a9e5577c9b1"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-158/backups/knowledge-map.md",
+      "sha256": "96f93b3fdd752eb1aa703a3357c6298fb83e1326a64f629f9930cb5e19abc95a"
+    }
+  ]
+}

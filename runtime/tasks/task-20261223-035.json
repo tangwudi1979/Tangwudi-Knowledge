@@ -1,0 +1,85 @@
+{
+  "task_id": "task-20261223-035",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:48:27+08:00",
+  "updated_at": "2026-12-23T09:49:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14419《为博客构建“轻量级知识索引”（六）：猜你所想——embedding的真正引入》",
+  "input": {
+    "post_id": "14419",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（六）：猜你所想——embedding的真正引入",
+    "url": "/technology/homedatacenter14419/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-035/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "00b5fe4b44c14aab32acb0643c3ca396d06615bfc9d93035752379eb38a1f6ce"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-035/backups/index.md",
+      "sha256": "627e5e32644376212a3aea792877f5020884a8bbb8172fccd596f024b428cd18"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-035/backups/knowledge-map.md",
+      "sha256": "ddf9ceb3a2989e7f5ec2e092096b29858c8a0f682ea76a108259f17f334536d1"
+    }
+  ],
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充 Embedding 语义推荐与“猜你所想”实验",
+    "更新 knowledge/index.md 描述和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "“猜你所想”的动机与后来因与右侧菜单重叠而移除的状态",
+      "为何不直接复用面向展示的 article-index.json",
+      "semantic-source、semantic-vector 与 semantic-path 三层语义数据",
+      "构建阶段计算、WordPress 运行时读取与去重",
+      "结构化相关文章与 Embedding 语义推荐的差异及实验边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的 Embedding 实验，与系列总览页面合并，不另建“猜你所想”碎片页，并明确记录功能已移除。",
+    "internal_relations": [
+      "Embedding 语义推荐 ↔ 语义向量与相似度：向量生成、清洗、分段与余弦近邻",
+      "Embedding 语义推荐 ↔ AI 摘要语义层：语义输入与可重建数据"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向增加 Embedding 语义推荐来源与知识脉络，页面总数不变。",
+    "checks": {
+      "page_exists": true,
+      "source_trace": true,
+      "embedding_section": true,
+      "internal_links_valid": true,
+      "index_updated_desc": true,
+      "page_count_35": true,
+      "map_count_35_35": true
+    },
+    "input_record_sha256": "3acff9b92dcb1ab1ed3bee438decda7c6931d7af3872048b6453765643d18d4f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "ddf59e1178df33403df5177f7467e5af3561878c36c0d6232de05214f9e4cefb",
+      "knowledge/index.md": "0d0fb7c97593be272dcb42741cb6447f92b0ab04a3fbda7f0d8f36e553a95d42",
+      "knowledge/knowledge-map.md": "5239450158ab754e76356589df1f2614e1d5da52257b5c2d59fa6c77a077aeaa"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对“猜你所想”动机、三层 JSON、构建/运行分工、推荐差异和功能移除的说明。",
+      "source_and_inference": "保留模型、维度、清洗规则和功能移除的时效性，未把实验写成成熟推荐系统。",
+      "knowledge_organization": "与系列总览页合并，与语义向量页、AI 摘要页的关联具体。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

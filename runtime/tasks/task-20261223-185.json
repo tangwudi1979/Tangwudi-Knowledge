@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-185",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:44:44+08:00",
+  "updated_at": "2026-12-23T21:44:56+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11859《软路由系列 爱快+openwrt最佳部署方案探讨(再见吧，旁路由)》",
+  "input": {
+    "post_id": "11859",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "软路由系列 爱快+openwrt最佳部署方案探讨(再见吧，旁路由)",
+    "url": "/technology/ikuai11859/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "多拨、爱快主路由和二级路由/旁路由的演进背景",
+      "爱快负责默认网关/多拨/策略分流、OpenWrt 作为代理节点的最终架构",
+      "OpenWrt 双网卡/虚拟交换机和防火墙区域边界",
+      "客户端默认网关指向爱快而非 OpenWrt 的故障隔离优势",
+      "物理/虚拟设备形态灵活、关键在分流逻辑"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/openwrt-router-and-docker-deployment.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/openwrt-router-and-docker-deployment.md"
+    ],
+    "page_organization": "将爱快+OpenWrt 多拨/策略分流方案并入 OpenWrt 部署页面，与旁路由、Docker 代理节点和后续插件/PVE 内容形成完整系列。",
+    "internal_relations": [
+      "爱快+OpenWrt ↔ 旁路由：默认网关归属与故障隔离",
+      "OpenWrt 代理节点 ↔ 浏览器/App/CLI 代理：分流后的使用方式",
+      "多拨/IPTV ↔ 爱快主路由：网络集中管理"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充爱快+OpenWrt 多拨/策略分流、默认网关和防火墙边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_123": true,
+      "map_count_123_123": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d7d1e1e25ab783e79e21f96f0314aadb939ab0dc370d8435cd91692f3287d3c2",
+    "knowledge_file_sha256": {
+      "knowledge/pages/openwrt-router-and-docker-deployment.md": "659d6dc0efd691465215d36a1263c1352832b579582c0643cce9689c07385619",
+      "knowledge/knowledge-map.md": "a1767591d5709bac9b4ace1cbd42de77ba0d6ff0b891c5766f4929a6e02777f9"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对多拨、爱快默认网关、OpenWrt 代理节点、客户端网关选择、双网卡/防火墙和物理/虚拟形态的说明；保留拓扑未保留边界。",
+      "source_and_inference": "未补写未保留的配置/截图；未把爱快写成唯一可行主路由，也未把 OpenWrt 代理节点写成所有环境必须。",
+      "knowledge_organization": "增量并入 OpenWrt 页面，与旁路由、Docker 代理和后续插件/PVE 内容形成完整系列。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/openwrt-router-and-docker-deployment.md",
+      "backup": "runtime/tasks/task-20261223-185/backups/openwrt-router-and-docker-deployment.md",
+      "sha256": "1f4898669720d4528a58bad73d9fc48fec0b00a11b0022a8f9e7987affc556de"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-185/backups/knowledge-map.md",
+      "sha256": "754db756badfe3f4f3176943e92229f611776f03ae9e80880fa9fe785356f240"
+    }
+  ]
+}

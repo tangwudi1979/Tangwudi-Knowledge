@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-159",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:24:48+08:00",
+  "updated_at": "2026-12-23T21:24:57+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12211《wordpress启用多站点模式并进行老站点到新站点的数据迁移》",
+  "input": {
+    "post_id": "12211",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "wordpress启用多站点模式并进行老站点到新站点的数据迁移",
+    "url": "/technology/homedatacenter12211/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress Multisite 与多节点同步的区别",
+      "旧站点直接开启多站点的子目录限制、子域名/旧域名冲突和插件兼容问题",
+      "新建多站点网络、DNS/泛解析、程序目录迁移和网络管理入口",
+      "XML 内容导入、上传限制和插件重新安装边界",
+      "多站点共享安装的运维/安全耦合和早期规划建议"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-multisite-and-multinode.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 WordPress 多站点/多节点页面，先承载 Multisite 迁移；后续 12174 的多节点同步方案继续增量补充，明确两种扩展路线不同。",
+    "internal_relations": [
+      "WordPress Multisite ↔ WordPress 多节点：同一安装多站点与多安装同步",
+      "Multisite 迁移 ↔ WordPress 性能/多活：扩展架构的不同层次"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增 Multisite 网络迁移、插件兼容和与多节点同步的区分，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_112": true,
+      "map_count_112_112": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "5298085d67b54bac3188713e9472244b57a5c2aa3a0bb2c9d40d9cd8df299e6b",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-multisite-and-multinode.md": "e1349335ee22ef3a245e2a1f0e560be46beb0433377eee6c3b053503d0aeec06",
+      "knowledge/index.md": "c5f856b8373e87c34608947088767514e57e3c594846f5fadd659cf3355130f8",
+      "knowledge/knowledge-map.md": "e080bbc855cdf2352166d986bbfaac95f9b6f49acdc6743f8ed7950a56a8bc8c"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对旧站点开启多站点的限制、新站迁移、程序目录/XML 导入、上传限制、插件兼容和适用边界的说明；保留作者实验环境。",
+      "source_and_inference": "未补写未保留的 wp-config/数据库/命令；未把作者的目录改名应急做法写成通用迁移规范。",
+      "knowledge_organization": "新建多站点/多节点页面，先容纳 Multisite，与 WordPress 性能、多活评论同步和个人建站页面形成层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-159/backups/index.md",
+      "sha256": "8ffad8adaef4e24c790197aef3653237de66aff52cb785630ece7969a6578ab8"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-159/backups/knowledge-map.md",
+      "sha256": "640c4c17be0ce198844bcbb24e3b582af33db131f083aaff42bb2efb94896c6b"
+    }
+  ]
+}

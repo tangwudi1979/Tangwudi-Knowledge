@@ -1,0 +1,86 @@
+{
+  "task_id": "task-20261223-229",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:57:47+08:00",
+  "updated_at": "2026-12-23T22:58:03+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 1071《搭建基于umami的网站流量监测系统》",
+  "input": {
+    "post_id": "1071",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建基于umami的网站流量监测系统",
+    "url": "/technology/docker1071/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Umami 早期 Docker Compose、sql/data 目录、public-net 与 schema.postgresql.sql 初始化",
+      "旧版 admin/umami 默认账号、中文界面和网站/共享链接配置",
+      "追踪代码获取及 WordPress/Argon 页头脚本接入",
+      "反向代理、地区未知优化项和部署部分已过时的阶段标记"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/umami-deployment-and-upgrade.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/umami-deployment-and-upgrade.md"
+    ],
+    "page_organization": "将 Post ID 1071 的早期部署与初始化并入已有 Umami 页面，并明确区分 Post ID 12230 的新版升级/内置初始化阶段，避免把旧 SQL 流程误套新版。",
+    "internal_relations": [
+      "Umami 早期搭建 ↔ Umami 2.11.3 升级：同一系统的不同版本阶段",
+      "Umami ↔ 宝塔非443反向代理：统计服务的域名发布路径",
+      "Umami ↔ WordPress/Argon：追踪脚本嵌入位置"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Umami 页面补充早期 SQL 初始化与追踪代码阶段，并更新文章计数和领域说明。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_143": true,
+      "map_count_223_143": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "0fb72844838f01d7c390a0830151d62bde525d42cd40a301483ca691b92a6292",
+    "knowledge_file_sha256": {
+      "knowledge/pages/umami-deployment-and-upgrade.md": "1de73acb65323f0503ba8fea5af61a541ba20297aba8284c6f760ad942f0ac46",
+      "knowledge/index.md": "23277c91b97fc0fe6d479998475ca0b105aed6571bcefd2d465a5dfe28d3ad55",
+      "knowledge/knowledge-map.md": "77ee9382581787b0104b0085084d0f5f0c2f366229f717be134d7cf5de88dad2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对早期 compose、SQL 初始化、默认账号、反向代理、追踪代码和过时提示的记录；未补写未保留的配置与代码。",
+      "source_and_inference": "明确保留 1071 早期阶段与 12230 新版阶段的差异，未将旧 schema 流程写成当前通用要求。",
+      "knowledge_organization": "在已有 Umami 页面按时间/版本增量补充早期搭建，不创建重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/umami-deployment-and-upgrade.md",
+      "backup": "runtime/tasks/task-20261223-229/backups/umami-deployment-and-upgrade.md",
+      "sha256": "f5f3ae8fef9cc9f4475799be9cdf5e93d0da2653bc5e9b00eb5fd500c0695f88"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-229/backups/index.md",
+      "sha256": "8cabf8911797b20f8fd29284ad0596665f2298a07b88272a1393b062ae7079b7"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-229/backups/knowledge-map.md",
+      "sha256": "57a9b6cfe32c307f1a9439e8fe40ec4d583e6dc469bf960578211dc8f9e551f9"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-251",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:31:49+08:00",
+  "updated_at": "2026-12-23T23:31:49+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 429《家庭数据中心-软件环境选择篇》",
+  "input": {
+    "post_id": "429",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭数据中心-软件环境选择篇",
+    "url": "/technology/homedatacenter429/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "LNMP/LAMP 与 Docker 的部署/迁移/性能取舍",
+      "LXC/VM/PVE 选择与 Esxi 排除理由",
+      "Mac mini 主力 Docker、Intel mini 备用环境",
+      "bt-only LXC、雷池 WAF、Zevenet 与 Docker 应用链路"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md"
+    ],
+    "page_organization": "在家庭数据中心页面补充软件环境和实际分层，连接硬件、虚拟化、反向代理、WAF 和容器应用。",
+    "internal_relations": [
+      "软件环境 ↔ NAS/虚拟化模型：Docker/LXC/VM 的选择",
+      "软件环境 ↔ 反向代理/WAF/负载均衡：实际请求转发链",
+      "软件环境 ↔ 宝塔面板：bt-only LXC 中的面板角色"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有家庭数据中心页面补充软件环境与实际分层，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_155": true,
+      "map_count_244_155": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "301faf41079eb095efb2eaf028a1f4d1db11168dc44663664052149f9af07427",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md": "22c5b2437de413ec4a3e187a133243d04891a88d060ac1f7e336a661258ed281",
+      "knowledge/knowledge-map.md": "55c292dfdfb2d26dd9789594cf5dc36fca31f4cb050d2bda3752707cdbefd5e4"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 LNMP/Docker、LXC/VM/PVE、Esxi 取舍、Mac mini/PVE 环境和反代/WAF/负载均衡链路的说明；未补写未保留的配置。",
+      "source_and_inference": "将 Docker 为主、LXC 为辅和 PVE 选择限定为作者家庭环境，未把少量性能损失或工具偏好写成普遍规律。",
+      "knowledge_organization": "将软件环境并入家庭数据中心应用地图，保留整体架构和分层关系。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-251/backups/knowledge-map.md",
+      "sha256": "aef3e307c3535ff1df3d5d1bae6ec45b1ee368e08a8d9a7f99ab25e7fe5b1cd9"
+    },
+    {
+      "original": "knowledge/pages/home-datacenter-architecture-and-application-map.md",
+      "backup": "runtime/tasks/task-20261223-251/backups/home-datacenter-architecture-and-application-map.md",
+      "sha256": "9eaf9194097a619bccb33c8f56c7c9d4e53dd491c90915275f8bd322775b743f"
+    }
+  ]
+}

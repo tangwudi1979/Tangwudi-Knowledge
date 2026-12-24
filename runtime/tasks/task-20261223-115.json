@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-115",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T19:52:29+08:00",
+  "updated_at": "2026-12-23T19:53:21+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12880《Traefik文件动态配置实战：本地网络负载均衡的高效实现》",
+  "input": {
+    "post_id": "12880",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Traefik文件动态配置实战：本地网络负载均衡的高效实现",
+    "url": "/technology/docker12880/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 HAProxy、家庭网络负载均衡页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Traefik 动态配置、服务发现、HTTPS、中间件、Dashboard 和容器/K8s 定位",
+      "Traefik/Nginx/HAProxy 在吞吐、资源、动态配置、Web UI 和健康检查上的比较",
+      "文件动态配置的静态 traefik.yml 与动态 routers/services 分离及适用场景",
+      "Docker 部署、file provider、Dashboard、Prometheus/Grafana 监控",
+      "多 service 优先级热备、健康检查、serversTransports 和连接复用",
+      "Traefik 文件配置语法敏感、传统负载均衡表达不如 HAProxy 的作者反思"
+    ],
+    "created_files": [
+      "knowledge/pages/traefik-file-provider-load-balancing.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/traefik-file-provider-load-balancing.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Traefik 文件动态配置页面，承载非容器负载均衡和优先级热备实践；与 Roxy-WI/HAProxy 页形成负载均衡工具路线对比，不写成 Traefik 官方教程。",
+    "internal_relations": [
+      "Traefik 文件配置 ↔ Roxy-WI/HAProxy：不同负载均衡工具路线"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Traefik 文件动态配置、优先级热备和配置边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_84": true,
+      "map_count_84_84": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "94dbc298b4c42215f2e69f540011698569274df92b3dbe850126d36a0b7d621f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/traefik-file-provider-load-balancing.md": "be6e2895921380a90f4da8d3f244e2a774e9c7822cf2865e3fc772726a0f7e49",
+      "knowledge/index.md": "41cd1552d9afb0a75f232ccfc877b5d1883281d904dbad5d7b73f2160a3e5848",
+      "knowledge/knowledge-map.md": "1119243a1beda106680ef55abe405890556c1c12ab9e5b79d8d304aad2207cf7"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Traefik 定位/比较、文件动态配置、静态/动态配置、Docker 部署、优先级热备、serversTransports、Dashboard 和作者反思的说明；保留作者阶段性结论。",
+      "source_and_inference": "未补写未保留的完整配置/命令；性能比较、配置行为和监控能力标为文章背景，未外部核实。",
+      "knowledge_organization": "新页面聚焦 Traefik 文件配置和热备，与 HAProxy/Roxy-WI 页面形成不同工具路线，避免重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-115/backups/index.md",
+      "sha256": "cb6bbb1e647b16a8ac98f547a09fb458d28101fcae197ef6a901937310ed99b6"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-115/backups/knowledge-map.md",
+      "sha256": "5af2e7a1d975ec7c48d3adbb729c97abb427de37c9984dfe49b2c65b21b7512b"
+    }
+  ]
+}

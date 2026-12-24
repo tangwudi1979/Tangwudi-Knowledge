@@ -1,0 +1,63 @@
+{
+  "task_id": "task-20261223-011",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:50:46+08:00",
+  "updated_at": "2026-12-23T08:50:59+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14853《六张 SIM 卡、两台手机：一次个人通信方案的重新整理》",
+  "input": {
+    "post_id": "14853",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "六张 SIM 卡、两台手机：一次个人通信方案的重新整理",
+    "url": "/technology/lifeway14853/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-011/backups/index.md.bak",
+      "sha256": "cd4df71c17295496ba66538e158ef1e91a0519c3a0190154c0dd74df6cacbc01"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-011/backups/knowledge-map.md.bak",
+      "sha256": "5fad78a98a62b09a40ce33dccff0ae96e8a3d756d230795709d8be8db8659db5"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "按号码用途重新分配六张 SIM 卡与设备",
+      "iPhone 国行实体卡/eSIM 组合的实测限制与未验证双 eSIM 推测",
+      "Pixel 7a VoLTE/IMS 兼容问题及 Shizuku/Pixel IMS 临时调整路径",
+      "短信盒子与 Bark 转发的能力、隐私风险与稳定性边界",
+      "闲置资源复用需比较场景价值和折腾成本"
+    ],
+    "created_files": [
+      "knowledge/pages/personal-mobile-communication-resource-plan.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "文章围绕个人通信资源重组形成单一实践页面，不将设备、eSIM、VoLTE、短信盒子拆成碎片页面。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增个人通信资源管理实践。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "fdfd4e44b65a32dd78a88b49e9e728a2ac9fd9774cbed9cf5641a1820fee6f27",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-mobile-communication-resource-plan.md": "db3330557eb5f09856f4576b14c59ab2c56cc2783ca3a1037f3067366b14b8ed",
+      "knowledge/index.md": "58c4798988c2c54a423845c2c5e7f98100c9538a7056c42f39482d7b865781e3",
+      "knowledge/knowledge-map.md": "48fa168daa7a13b74a250f028dd9bf00f7fe6a64fd5b2108562c3021e6b89763"
+    },
+    "external_sources_introduced": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "task_id": "task-20261223-003",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:18:31+08:00",
+  "updated_at": "2026-12-23T08:18:50+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 1《从 TrinityCore 开始：为什么我会选择搭建一个属于自己的魔兽世界服务器》",
+  "input": {
+    "post_id": "1",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从 TrinityCore 开始：为什么我会选择搭建一个属于自己的魔兽世界服务器",
+    "url": "/game/trinitycore1/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-003/backups/index.md.bak",
+      "sha256": "76b34f55580b7b6cea4217bb4eda5cd0dec27ca713b3fbfb04c53809351964d0"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-003/backups/knowledge-map.md.bak",
+      "sha256": "db15347d992190ee7f968683dc896c4bd42bfa0624ea6029859c4885befe0e73"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "TrinityCore 3.3.5a 与 master 的版本选择条件",
+      "WLK 作为长期游玩版本的特点及时代滤镜",
+      "搭建之后持续维护的主要问题与学习价值"
+    ],
+    "created_files": [
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "文章属于独立的私服版本选择与维护主题，创建单一页面，不按版本或维护问题碎片拆分。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "首次形成自托管与家庭基础设施方向及 TrinityCore 页面。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true
+    },
+    "input_record_sha256": "765701b9994746fe53a5f988d682e284163e14e140fb4b2bd06aec61f1dd2a83",
+    "knowledge_file_sha256": {
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md": "a419b4c9b77440119d54784f7d9610561c045afafe446f1899d5eaa271d61136",
+      "knowledge/index.md": "61942faabc95c7a2a0a563ca978576e89517ccfabc35d8cbf7d2441f6897bca7",
+      "knowledge/knowledge-map.md": "04cc3983f327ebc9dd9c9d1c69990f487203ecdb0f3b6b94464c697893843bfa"
+    },
+    "external_sources_introduced": []
+  }
+}

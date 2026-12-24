@@ -1,0 +1,91 @@
+{
+  "task_id": "task-20261223-073",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:56:18+08:00",
+  "updated_at": "2026-12-23T15:57:20+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13693《算牌之外：电影《决胜 21 点》里的概率思维》",
+  "input": {
+    "post_id": "13693",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "算牌之外：电影《决胜 21 点》里的概率思维",
+    "url": "/technology/skill13693/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与概率、经验和模型推断页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "蒙提霍尔问题的标准条件、换门 2/3 与不换 1/3 的条件概率解释",
+      "新信息改变概率分布和选择范围的启发式解释",
+      "21 点 Hi-Lo 运行计数、真计数和剩余牌副数校正",
+      "真计数到期望值和下注大小的作者式说明及“每点约 0.5%”经验值的边界",
+      "波动、下注区间、资金管理、Kelly 启发和赌场干预风险",
+      "电影中的探风者/真玩家团队分工、心理战及现实赌场反制",
+      "概率思维作为持续更新判断而非预测未来的普遍启示"
+    ],
+    "created_files": [
+      "knowledge/pages/probability-thinking-monty-hall-and-card-counting.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/probability-thinking-monty-hall-and-card-counting.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md"
+    ],
+    "page_organization": "新建概率思维案例页，围绕“信息更新—概率重分配—决策”组织；不写成赌博教程或电影剧情摘要，并与经验到模型页面建立一般推断框架的关联。",
+    "internal_relations": [
+      "概率思维案例 ↔ 从经验到模型：共同讨论依据证据更新不确定性和模型校准"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "知识推断与认知方法方向新增概率思维案例，并更新领域概述、知识脉络和全局计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_59": true,
+      "map_count_59_59": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "a5f5fc6ce86dadc8ce707f5c718d61dad5e893e1370e3d6d1db39ce605f8d80c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/probability-thinking-monty-hall-and-card-counting.md": "9b767dd6a751beecbfb90ce7c6dc516f035fece4446526636c24ed4203e61519",
+      "knowledge/index.md": "964a86ed0d8bc28c696fa3628b312666befe8a6c9a47d95a22763f50d9f8df03",
+      "knowledge/knowledge-map.md": "46411c3a53f11b979ac1c3675ee6b018c89feb3e84ee516e5f7cd23f08f01096",
+      "knowledge/pages/from-experience-to-models-human-machine-inference.md": "5a76cb68c7aab45440bde7d3c551b93add3cca7d7375d80296e48a2d209902e4"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对蒙提霍尔问题、Hi-Lo 计数、真计数、期望值、风险、团队策略和赌场反制的说明；保留标准假设和“非必胜”的限制。",
+      "source_and_inference": "将作者引用的经验数值、Kelly 启发和赌场反制标为文章说明而非外部核实事实；未把概率优势写成稳定盈利保证，也未提供赌博操作建议。",
+      "knowledge_organization": "新页面围绕概率思维和决策边界，不重复经验到模型页面的科学验证框架；建立一条实质关联。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-073/backups/index.md",
+      "sha256": "7e7e0be7e92a9032f2fdf730b96132c863b6385390593032d38385b22d79a7c4"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-073/backups/knowledge-map.md",
+      "sha256": "799265a7341112e65ffd5ddba00cc7902065e73146869726fe24e21f1e184573"
+    },
+    {
+      "original": "knowledge/pages/from-experience-to-models-human-machine-inference.md",
+      "backup": "runtime/tasks/task-20261223-073/backups/from-experience-to-models-human-machine-inference.md",
+      "sha256": "77b776f6d53009e0c81516caa6559b5083b29907188ded04dc72608f211d29c2"
+    }
+  ]
+}

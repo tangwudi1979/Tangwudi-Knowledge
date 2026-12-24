@@ -1,0 +1,84 @@
+{
+  "task_id": "task-20261223-034",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:47:39+08:00",
+  "updated_at": "2026-12-23T09:48:16+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14445《为博客构建“轻量级知识索引”（七）：AI摘要与可编辑语义层设计》",
+  "input": {
+    "post_id": "14445",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为博客构建“轻量级知识索引”（七）：AI摘要与可编辑语义层设计",
+    "url": "/technology/homedatacenter14445/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20261223-034/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "cf667c0f3167977739084538698cc988213f8be76005c81dc73b1d053b13fd8b"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-034/backups/index.md",
+      "sha256": "0a9f8eef9b26ecc7bcb08b223d66e3aa78e9697840656cbf7a6dc9bc22af6e21"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-034/backups/knowledge-map.md",
+      "sha256": "8de56779803887bc858a9343147d87b1f21fb47be2cf1834d4712bdb62c81a0a"
+    }
+  ],
+  "planned_changes": [
+    "增量更新轻量级知识索引页面，补充 AI 摘要与可编辑语义层",
+    "更新 knowledge/index.md 描述和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "长文阅读决策与文章摘要层的需求",
+      "手工摘要、内容截断和黑盒 AI 插件的局限",
+      "summary-source.json 与 summary-index.json 的离线两阶段数据流",
+      "本地模型、输入控制、提示约束、长度校验、重试和增量更新",
+      "WordPress 按 ID 读取摘要展示与后续语义复用"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/lightweight-blog-knowledge-index.md"
+    ],
+    "page_organization": "本篇是轻量级知识索引系列的 AI 摘要实践，与系列总览页面合并，不另建摘要子页面。",
+    "internal_relations": [
+      "AI 摘要语义层 ↔ 语义向量与相似度：摘要作为向量生成与检索的语义输入"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向增加 AI 摘要来源与知识脉络，页面总数不变。",
+    "checks": {
+      "page_exists": true,
+      "source_trace": true,
+      "summary_section": true,
+      "internal_links_valid": true,
+      "index_updated_desc": true,
+      "page_count_35": true,
+      "map_count_34_35": true
+    },
+    "input_record_sha256": "e934c3a09c6b7446847f53853149a5f666ee62e055ac929a8640a61602bd1a47",
+    "knowledge_file_sha256": {
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "00b5fe4b44c14aab32acb0643c3ca396d06615bfc9d93035752379eb38a1f6ce",
+      "knowledge/index.md": "627e5e32644376212a3aea792877f5020884a8bbb8172fccd596f024b428cd18",
+      "knowledge/knowledge-map.md": "ddf9ceb3a2989e7f5ec2e092096b29858c8a0f682ea76a108259f17f334536d1"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对摘要需求、现有方案、两类 JSON、离线生成和前台展示的说明。",
+      "source_and_inference": "保留模型、提示词、参数和代码未完整呈现的限制，未把 AI 摘要写成原文完全替代。",
+      "knowledge_organization": "与系列总览页合并，与语义向量页的语义输入关系具体。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

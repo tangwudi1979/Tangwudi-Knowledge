@@ -69,3 +69,4 @@ Cloudflare AI Search 把内容摄取、解析、分块、Embedding、关键词�
 
 - [博客知识库实践：AI Search 接入、索引维护与个人知识库决策](./blog-ai-knowledge-base-practice.md)：该页记录把多节点 WordPress 博客作为知识源时遇到的发现、同步、成本问题及最终决策；本页提供 AI Search 的能力与检索/生成边界。
 - [AI 知识库的对外供给：接口、Agent 接入与访问治理](./ai-knowledge-access-mcp-public-endpoints.md)：该页说明 Search、Chat、MCP、Search for Agents 如何向应用和 Agent 提供知识，以及公开访问的安全与成本边界。
+- [语义向量与相似度：AI 如何比较文本内容](./semantic-vectors-and-similarity.md)：该页说明 Embedding 向量如何通过方向、归一化和余弦相似度进行比较；本页记录 AI Search 如何把 Embedding 纳入托管式 RAG 检索链路，两者分别覆盖基础比较机制和产品流程。

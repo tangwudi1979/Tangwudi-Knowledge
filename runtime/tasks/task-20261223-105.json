@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-105",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:49:04+08:00",
+  "updated_at": "2026-12-23T16:49:48+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13204《WordPress 图标字体优化：本地托管 FontAwesome，告别 API 限制》",
+  "input": {
+    "post_id": "13204",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress 图标字体优化：本地托管 FontAwesome，告别 API 限制",
+    "url": "/technology/homedatacenter13204/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 静态化、性能优化页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "FontAwesome 官方 CDN 免费请求限制及按资源请求而非图标数量计数的作者说明",
+      "付费升级、其他图标库、SVG 和本地字体托管的取舍",
+      "完整 Free 包的 css/all.min.css 与 webfonts 目录、字体路径和 WordPress 上传",
+      "header.php 与 Code Snippets/wp_head 两种加载方式及移除旧 CDN 引用",
+      "Cloudflare/其他 CDN/页面缓存清理和静态化导出时的字体完整性风险",
+      "Argon 内置 FontAwesome v4.7、版本时间和仅需旧图标时的简化选择"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md"
+    ],
+    "page_organization": "将 FontAwesome 本地托管并入 Simply Static 静态化页面的 FontAwesome 边界，与已有静态导出字体问题连续；不另建小型字体插件页。",
+    "internal_relations": [
+      "FontAwesome 本地托管 ↔ Simply Static 静态化：字体资源导出与还原",
+      "FontAwesome 本地托管 ↔ WordPress 性能优化：外部资源与缓存"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充 FontAwesome 本地托管、请求限制、缓存清理和静态化字体边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_78": true,
+      "map_count_78_78": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "4270c395178468b1df732d37189260275781eabac6a686a153e2cd100380ad37",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-static-site-generation-simply-static.md": "3d1a104b0292aa644c6b2331c4dbdda251bac932f3e201908346c9273fa77ba5",
+      "knowledge/knowledge-map.md": "78c1d79fa5c1fef5fb54c5885d05a9d927e2452f4e760b03527df4e46c0568a8"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 CDN 限制、方案取舍、CSS/webfonts、WordPress 加载、旧引用移除、缓存清理和 Argon 版本的说明；保留作者对请求计数和版本的描述。",
+      "source_and_inference": "未补写未保留的下载链接、代码和目录截图；CDN 限制、FontAwesome 版本和性能影响标为文章背景，未外部核实。",
+      "knowledge_organization": "与 Simply Static 页已有的 FontAwesome 问题合并，形成动态加载、静态导出和缓存清理的完整边界，避免重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-static-site-generation-simply-static.md",
+      "backup": "runtime/tasks/task-20261223-105/backups/wordpress-static-site-generation-simply-static.md",
+      "sha256": "d3154d30f753e6324baa656db608b60fb33e1868d99aedb54c3683a5e352bdb4"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-105/backups/knowledge-map.md",
+      "sha256": "6a78149fbfd9bf2a29df01eb433d406b48d173971115a6ab2d8510de4f7a51a5"
+    }
+  ]
+}

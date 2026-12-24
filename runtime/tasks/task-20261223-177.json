@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-177",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:37:57+08:00",
+  "updated_at": "2026-12-23T21:38:09+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11916《云主机上部署cloudflare warp来提高网络访问速度(Linux cli版)》",
+  "input": {
+    "post_id": "11916",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "云主机上部署cloudflare warp来提高网络访问速度(Linux cli版)",
+    "url": "/technology/homedatacenter11916/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "云主机独立访问外部网络与 WARP 作为异构备用出口的动机",
+      "Linux CLI 安装/注册 WARP 与 warp 全局接管模式的中断风险",
+      "proxy 模式、SOCKS5 代理、IPv6 出向和 HTTP/SOCKS5 工具差异",
+      "Zero Trust Teams/token 注册和按操作系统下发 warp/proxy profile",
+      "gost 将 SOCKS5 转 HTTP 及云主机带宽/暴露边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/masque-and-warp.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/masque-and-warp.md"
+    ],
+    "page_organization": "将 Linux CLI WARP 的 warp/proxy 模式和 Zero Trust 实践并入 MASQUE/WARP 页面，与协议、平台配置和 UDP 443 边界形成完整主题。",
+    "internal_relations": [
+      "WARP Linux CLI ↔ MASQUE/WARP：不同客户端模式与协议",
+      "WARP proxy ↔ Docker/云主机：服务器出口和远程访问边界",
+      "Zero Trust ↔ WARP profile：组织策略与操作系统差异"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 Linux CLI WARP、proxy 模式、IPv6 和 Zero Trust profile 边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_119": true,
+      "map_count_119_119": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "4b61df909b8472adf97e1df1a8e35bedcd994ba678e284d56d43a63b02ccf4ce",
+    "knowledge_file_sha256": {
+      "knowledge/pages/masque-and-warp.md": "4198b7482c460191fd235737cc6d4427c60b74d736cf25b84812a35aa012e5f9",
+      "knowledge/knowledge-map.md": "f343e93e4844e64824795b781cbc373bec642c0ee4294fb9aa52207354a9736f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 WARP Linux 安装、warp/proxy 模式、IPv6、SOCKS5/HTTP、Zero Trust token/profile 和 gost 的说明；保留命令未保留边界。",
+      "source_and_inference": "未补写未保留的安装命令/token；未把 warp 模式写成适合云主机，也未提供规避网络管理的操作指南。",
+      "knowledge_organization": "增量并入 MASQUE/WARP 页面，与协议、平台配置和 UDP 443 边界形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/masque-and-warp.md",
+      "backup": "runtime/tasks/task-20261223-177/backups/masque-and-warp.md",
+      "sha256": "28028eb51b84916eb86519661a2cb942f0855afe6f9d67c4452a702bef05f151"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-177/backups/knowledge-map.md",
+      "sha256": "e2c72d045c1bc48fa2d77ff8ca49789a7b9a3a9361705418089c246feab1045b"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-194",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:10:40+08:00",
+  "updated_at": "2026-12-23T22:11:04+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11772《家庭数据中心IPv4/IPv6双栈网络架构及应用访问流程优化》",
+  "input": {
+    "post_id": "11772",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "家庭数据中心IPv4/IPv6双栈网络架构及应用访问流程优化",
+    "url": "/technology/homedatacenter11772/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "家庭数据中心原有多入口/HTTP 明文/IPv6 未利用的问题",
+      "腾讯云 CDN、Cloudflare Tunnel、阿里云 IPv6 CDN 和 Emby/PT 的多线路分流",
+      "v4/v6 网关、IPv4 端口映射、IPv6 动态域名和 ACL 限制",
+      "长亭 WAF、Nginx stream 主备负载均衡和 Emby 例外",
+      "CDN 限频/封顶、旧 TLS、WAF 高频、Cloudflare 自定义主机名清洗和重拨换 IP 的人工安全预案"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md"
+    ],
+    "page_organization": "将家庭 v4/v6 双栈架构并入 IPv6 入向页面，与过渡方案、路由器中心化/边缘化、Lucky 和安全策略形成完整主题。",
+    "internal_relations": [
+      "双栈架构 ↔ IPv6 入向：网关/ACL/动态域名",
+      "双栈架构 ↔ DDoS 防护演进：CDN/WAF/Cloudflare 应急",
+      "双栈架构 ↔ 家庭软路由：多线路和爱快分流"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充家庭 v4/v6 双栈架构、多线路分流、网关/ACL/WAF 和安全预案边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_126": true,
+      "map_count_126_126": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "cfccbe966b7e43c18ce62c8cc6ef4f05f83efe918821eca4a62afa19bbaafbd5",
+    "knowledge_file_sha256": {
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md": "03739463c92b3dadd1a96cf464c1c06043250f2effd244870a242eaaa015bc28",
+      "knowledge/knowledge-map.md": "9d46f736aae64b746b19383d2081b51bfbf29c49c95f8d3e5f2dadf8efedaa4f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对多线路、v4/v6 网关、IPv6 ACL、WAF、Nginx 主备、CDN 限频/封顶、Cloudflare 应急和重拨换 IP 的说明；保留拓扑/设备/套餐边界。",
+      "source_and_inference": "未补写未保留的拓扑/配置；未把人工重拨/Cloudflare 应急切换写成商业级自动清洗，也未把 Emby 绕 WAF 写成无风险。",
+      "knowledge_organization": "增量并入 IPv6 入向页面，与过渡方案、路由器方案、Lucky 和安全策略形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md",
+      "backup": "runtime/tasks/task-20261223-194/backups/ipv6-inbound-access-and-lucky-gateway.md",
+      "sha256": "e62be8410bf89ca3068aaefc73f20ee8dcd72cb76b4094919ee9323399779506"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-194/backups/knowledge-map.md",
+      "sha256": "5ef6f6915ff35afa4d4ca812c51ea47d950045913e7231f8dfc52037e85e2491"
+    }
+  ]
+}

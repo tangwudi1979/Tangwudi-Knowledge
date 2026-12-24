@@ -1,0 +1,99 @@
+{
+  "task_id": "task-20261223-070",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:51:44+08:00",
+  "updated_at": "2026-12-23T15:53:11+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13725《佛教理论系统梳理（二）：觉醒之树——佛教理论的生长脉络：缘起、五蕴与因果》",
+  "input": {
+    "post_id": "13725",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "佛教理论系统梳理（二）：觉醒之树——佛教理论的生长脉络：缘起、五蕴与因果",
+    "url": "/technology/innerlight13725/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与现有佛教理论页面的增量整合",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "以“觉醒之树”组织佛教理论的整体脉络：缘起、无我、业与轮回、苦与解脱、智慧与涅槃",
+      "缘起的外在与内在层面、十二因缘及从观察到改变条件的实践意义",
+      "五蕴的构成、五蕴皆空、无常与空的区别，以及无我与自在的关系",
+      "业作为行为与心理惯性、轮回作为反馈循环，以及六道作为心理世界的作者式解释",
+      "四圣谛、八正道和苦与解脱的循环结构",
+      "智慧、涅槃、慈悲的作者式解释及科学与佛法类比的边界"
+    ],
+    "created_files": [
+      "knowledge/pages/buddhist-theory-awakening-tree.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/buddhist-theory-awakening-tree.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/dependent-origination-and-emptiness.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/dependent-origination-and-emptiness.md",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md"
+    ],
+    "page_organization": "新建“佛教理论的觉醒之树”页面承载整体理论—实践脉络；既有“缘起性空”页面继续承担本体论专题，不合并为重复页面；仅在系统视角页面补充相互依存与反馈的对照关联。",
+    "internal_relations": [
+      "佛教理论觉醒之树 ↔ 缘起性空：整体修行框架与本体论专题的层次关系",
+      "佛教理论觉醒之树 ↔ 系统视角：缘起、业力反馈与跨领域系统思维的实质对照"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "认知、文化与社会理解方向新增佛教理论整体脉络页面，并更新领域描述和全局计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_56": true,
+      "map_count_56_56": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1a6f08a19f6173e370b1d36a1af3df7fde70cf4e63a36bcc53b47c0c97a18d12",
+    "knowledge_file_sha256": {
+      "knowledge/pages/buddhist-theory-awakening-tree.md": "831d29b5eeefd5894bafde87042aae109a70dfa0b95182cfd6bd16aec675607e",
+      "knowledge/index.md": "51a9ed5e499d0bf31ed022aabdd1de9e86f89373048e526c2ec229afb08f3e7f",
+      "knowledge/knowledge-map.md": "dc64ea171f41065adb6db6daba988c964ef9575651b78181f3a8739a4a1b146c",
+      "knowledge/pages/dependent-origination-and-emptiness.md": "d2556fbbc0bb0b5692282ebbb5ca7d1aa70ac023799a79eeae5c3d76a3645697",
+      "knowledge/pages/systems-thinking-from-parts-to-whole.md": "b330bd4145c68e521d10dd1ad9b9036624a68bf1136ca8ca10a32620cb93a0a4"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文的树状结构、缘起、五蕴、业与轮回、四圣谛、八正道、智慧和涅槃；保留作者对六道、轮回和现代科学的解释性限定。",
+      "source_and_inference": "将原文中的佛教解释、心理学/系统论/量子物理类比与页面整理区分；没有把未附文献的类比写成科学事实或宗教权威结论。",
+      "knowledge_organization": "整体理论脉络新建页面，与既有缘起性空本体论页面分工明确；不机械拆成多个术语碎片页，并建立实质关联。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-070/backups/index.md",
+      "sha256": "55ce3084f4bca04a32d5a68eb3ae5a09fe39a0b59a83bc0aa7fcc7004cf9a999"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-070/backups/knowledge-map.md",
+      "sha256": "213f0984e969a3ded8a286642f90e93f567823a552768ad03afd46a03b559a99"
+    },
+    {
+      "original": "knowledge/pages/dependent-origination-and-emptiness.md",
+      "backup": "runtime/tasks/task-20261223-070/backups/dependent-origination-and-emptiness.md",
+      "sha256": "ef9b4ade288d46c9e838df71c06b72120cd910ed23009431e0f00d90906c2356"
+    },
+    {
+      "original": "knowledge/pages/systems-thinking-from-parts-to-whole.md",
+      "backup": "runtime/tasks/task-20261223-070/backups/systems-thinking-from-parts-to-whole.md",
+      "sha256": "ae1eb36f79c8a8df09afa6c4fc020554acddbf3cb93f3c5ac1aec550a0babda1"
+    }
+  ]
+}

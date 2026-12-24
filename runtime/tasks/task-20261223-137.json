@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-137",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:18:44+08:00",
+  "updated_at": "2026-12-23T20:18:52+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12507《cloudflare教程(九) Zero Trust常用功能介绍及多场景使用教程》",
+  "input": {
+    "post_id": "12507",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "cloudflare教程(九) Zero Trust常用功能介绍及多场景使用教程",
+    "url": "/technology/homedatacenter12507/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "零信任的持续验证、最小权限、细粒度控制和传统 VPN 对比",
+      "Cloudflare Tunnel、connector、Public Hostname 的职责与多 connector 冗余/负载分担",
+      "connector 与应用同机/异机、混合位置和 loopback 地址边界",
+      "Routes 的网络路由作用及 WARP+/My Team 的国内可用性限制",
+      "Access 的 OTP、OAuth/SSO、Access Group、策略和审计",
+      "OAuth 基本角色/流程及第三方 IdP 只解决认证、不自动完成授权的边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-zero-trust-access.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare Zero Trust 页面，承载零信任、Tunnel/connector/Public Hostname、Routes 和 Access/OAuth；与 Tunnel 传输、MASQUE/WARP、Emby Tunnel 案例形成关联。",
+    "internal_relations": [
+      "Zero Trust Access ↔ Tunnel 传输：应用发布与传输协议",
+      "Zero Trust Routes ↔ WARP/MASQUE：网络路由与客户端接入",
+      "Zero Trust Tunnel ↔ Emby/个人博客：内网服务发布案例"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Zero Trust 的 Tunnel/connector/Routes/Access 和 OAuth 边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_98": true,
+      "map_count_98_98": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "d3b392446a862e285368442a063f41c62e6c407910e5244cbcaec9052457ec2c",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-zero-trust-access.md": "670b8b8e84d653bd5e7f105dc2e14aab64bbbdee006249e174741ba694dd5548",
+      "knowledge/index.md": "0458b94ad6a710239d639660d04c831e9c6a5d9cd14ea478e65b0d31b6d3191e",
+      "knowledge/knowledge-map.md": "03a32f8d02b3ad5e21e7287e554624bb4480cafcae9cb884df22ad5c01951469"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对零信任、Tunnel/connector/Public Hostname、Routes、Access、OTP/OAuth 和国内回源边界的说明；保留完整配置未保留的边界。",
+      "source_and_inference": "未补写未保留的命令/配置；将 WARP+、Routes 国内可用性和 Tunnel 速度写成作者当时环境，未外部核实当前状态。",
+      "knowledge_organization": "新建 Zero Trust 页面，与 Tunnel 传输、MASQUE/WARP、Emby 案例和个人博客路线形成层次，避免把访问控制塞入传输协议页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-137/backups/index.md",
+      "sha256": "6c304262996a368b526b0a257a4155c2a01e56e988f05670d15231de99aabd4b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-137/backups/knowledge-map.md",
+      "sha256": "2aaaa65220cd65c028eda200b0b6a4ecaeb9e9f2bd8f59fac3d9388783b8e4cb"
+    }
+  ]
+}

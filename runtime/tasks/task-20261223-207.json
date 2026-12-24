@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-207",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:22:49+08:00",
+  "updated_at": "2026-12-23T22:23:03+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 8423《使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份》",
+  "input": {
+    "post_id": "8423",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份",
+    "url": "/technology/docker8423/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "数据库误操作后的 WordPress 从站点/定期备份动机",
+      "Docker MariaDB/WordPress、public-net 和 Compose 部署",
+      "WPvivid FTP 远程备份、被动模式/ForcePassiveIP/相对路径/防火墙",
+      "FTP 单远程节点和恢复验证问题，改用 Syncthing 同步本地备份",
+      "从站点家庭/云部署差异、定期备份灾备与实时同步边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-multisite-and-multinode.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-multisite-and-multinode.md"
+    ],
+    "page_organization": "将 WordPress 从站点/WPvivid 备份方案并入多站点/多节点页面，与 Syncthing/MariaDB 同步形成灾备与同步的层次对照。",
+    "internal_relations": [
+      "WPvivid/FTP ↔ Syncthing：备份传输与多点同步",
+      "从站点 ↔ 多节点：灾备恢复与持续同步",
+      "FTP 被动模式 ↔ 云防火墙：端口/ForcePassiveIP 边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向补充 WPvivid/FTP 从站备份、Syncthing 替代和灾备边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_131": true,
+      "map_count_131_131": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "01ff16d1b8bd5ee61990c9d4d9f25fdcb3651f64caee97817146e16781145112",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-multisite-and-multinode.md": "e13a735d10bedd81778d5c80d798bb436224da743ab5c100be1c1bd005539f72",
+      "knowledge/knowledge-map.md": "aaa8b62a80a5299aba9e58a798740e388a2ebf5fab0e0656c9c2d5adaf6a2456"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Docker WordPress/从站点、WPvivid FTP、被动模式、Syncthing 替代和灾备边界的说明；保留配置未保留边界。",
+      "source_and_inference": "未补写未保留的 Compose/FTP 配置；未把定期备份写成实时同步，也未忽略从站点与主站共享停电/断网风险。",
+      "knowledge_organization": "增量并入多站点/多节点页面，与 Syncthing/MariaDB 同步形成灾备与同步的层次对照。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-multisite-and-multinode.md",
+      "backup": "runtime/tasks/task-20261223-207/backups/wordpress-multisite-and-multinode.md",
+      "sha256": "0b825aa3ab9741d40d9b39d8c83cd794961be66fddac5169e381ce5feb437ff9"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-207/backups/knowledge-map.md",
+      "sha256": "74e00a17aa46c72b8b6cd997636570847b40a294aed181c0a58668122375da39"
+    }
+  ]
+}

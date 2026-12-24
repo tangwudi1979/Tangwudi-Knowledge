@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-166",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:29:46+08:00",
+  "updated_at": "2026-12-23T21:29:56+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12126《压力测试成功完成！感谢兄弟的帮忙，已经可以了！》",
+  "input": {
+    "post_id": "12126",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "压力测试成功完成！感谢兄弟的帮忙，已经可以了！",
+    "url": "/technology/homedatacenter12126/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "持续 HTTP Flood 期间 M1 Mac mini CPU 623% 和源站压力",
+      "Cloudflare Tunnel 主机 IP 白名单导致长亭 WAF 未拦截的排查",
+      "在负载均衡层限制 WordPress 端口最大连接数的方案",
+      "Uptime 健康检查、访问/评论可用性和 Zevenet 统计边界",
+      "攻击规模/硬件/拓扑数据的特定环境限制"
+    ],
+    "created_files": [
+      "knowledge/pages/home-datacenter-ddos-defense-evolution.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建家庭数据中心 DDoS 防护演进页面，先承载压力测试；后续 12120/12037 的二次/首次攻击复盘继续增量补充。",
+    "internal_relations": [
+      "家庭 DDoS 演进 ↔ Cloudflare WAF/DDoS：理论框架与实际源站压力",
+      "家庭 DDoS 演进 ↔ admin-ajax 事件：不同攻击入口",
+      "家庭 DDoS 演进 ↔ WordPress 可用性：攻击期间的健康检查和用户体验"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增家庭数据中心压力测试、WAF 白名单和负载均衡限流边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_115": true,
+      "map_count_115_115": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "7b7be3e19af2abb7057b4d897e770c74598ec4364eec92cd3681be0a1ca94b44",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-datacenter-ddos-defense-evolution.md": "68cfe2bc38957f1f4514a925316bfc3400c4dd6e9d0628bb84b26f685d7704a4",
+      "knowledge/index.md": "e260a9de7fffd5e9abbd9f1f70c762a4e9060ec30a1d3121fd5d704ba8f8064e",
+      "knowledge/knowledge-map.md": "47e8ca1d63870d42bc5fa542ca734716ddf77f79cd264d6e2401260a36a17f37"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对攻击持续、CPU/流量/健康检查、长亭 WAF 白名单、负载均衡端口连接数限制和 Zevenet 统计的说明；保留作者环境数据。",
+      "source_and_inference": "未补写未保留的配置/阈值；未把 CPU 623% 等数据外推为所有家庭数据中心容量，也未把 WAF 未拦截直接归因于产品无效。",
+      "knowledge_organization": "新建家庭 DDoS 演进页，先容纳压力测试，与 Cloudflare WAF/DDoS、admin-ajax 事件和可用性页面形成层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-166/backups/index.md",
+      "sha256": "e88a52011dc7538f38e194747367854f7a7594037520bd0c3e12a13f0986ed9d"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-166/backups/knowledge-map.md",
+      "sha256": "015f5d703b399d5f8a82fc1750f871099b6820b349320d36a6faeab856b35dfd"
+    }
+  ]
+}

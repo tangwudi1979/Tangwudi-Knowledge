@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-131",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:14:14+08:00",
+  "updated_at": "2026-12-23T20:14:24+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12627《告别”SSL证书即将过期”的烦恼：acme.sh原理介绍及详细使用教程》",
+  "input": {
+    "post_id": "12627",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "告别”SSL证书即将过期”的烦恼：acme.sh原理介绍及详细使用教程",
+    "url": "/technology/homedatacenter12627/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "ACME 协议的域名验证、证书签发/续期和 ACME 客户端比较",
+      "HTTP-01/webroot、standalone、DNS-01/手动/API、TLS-ALPN-01 的适用条件和限制",
+      "acme.sh 脚本/Docker 安装、默认目录、cron、alias 和 CA/邮箱账户",
+      "ZeroSSL/Let's Encrypt 默认 CA 变化与 Cloudflare Key/Token 差异",
+      "证书文件组成、install 部署、Nginx/Apache 文件差异和 Docker 传递边界",
+      "升级、调试、证书查看及统一签发/多节点分发延伸"
+    ],
+    "created_files": [
+      "knowledge/pages/acme-sh-certificate-automation.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 acme.sh/ACME 证书自动化页面，聚焦域名验证、证书部署和续期；与 Tunnel、Debian 维护和自部署页面形成基础设施维护关联。",
+    "internal_relations": [
+      "acme.sh ↔ Cloudflare Tunnel：本地服务证书与边缘/源站 TLS",
+      "acme.sh ↔ Debian 主机维护：证书目录、cron 和长期运维"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 ACME/acme.sh 证书申请、验证、部署和续期边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_93": true,
+      "map_count_93_93": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "eaf8563173212c8dcf86f4091af6fab05ed37b30a862290932a3a2e174c29904",
+    "knowledge_file_sha256": {
+      "knowledge/pages/acme-sh-certificate-automation.md": "3451a064ffbc18c0d489fb7dcacd09c95a5229dd3d8af49e0143d7e96c8704c0",
+      "knowledge/index.md": "2194e134d170f297c6bc022aa6611dd0cfaf827e42e82e87d5bb6d38ff72a1a3",
+      "knowledge/knowledge-map.md": "cf3856d425016987d62b72191bab7651f8b481f191ef7da6bb0db413b074d856"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 ACME 挑战、acme.sh 安装、CA、证书文件、申请/部署、Docker 和运维的说明；保留命令未保留和 CDN 证书不适用边界。",
+      "source_and_inference": "未补写未保留的完整命令和配置；把 ZeroSSL/Let's Encrypt 默认变化、Cloudflare Key/Token 差异写成文章背景，未外部核实当前状态。",
+      "knowledge_organization": "新建证书自动化页面，与 Tunnel、Debian 维护和自部署页面形成基础设施层关联，避免塞入无关 Cloudflare/WordPress 页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-131/backups/index.md",
+      "sha256": "94db22b278691e3230f810e68ac3c0b59e773b73fda9ecbce8f5dc9c09b6f5ba"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-131/backups/knowledge-map.md",
+      "sha256": "ded4e3f8db6ac54802080a570373117c3c5bb249fe956bfd4d93c86e378b9e6d"
+    }
+  ]
+}

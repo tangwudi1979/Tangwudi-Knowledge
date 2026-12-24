@@ -1,0 +1,75 @@
+{
+  "task_id": "task-20261223-065",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T15:38:39+08:00",
+  "updated_at": "2026-12-23T15:40:23+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13773《声音的觉醒（四）：科班声乐体系与普通人自学唱歌的天然断层——语言、方式与结构的差异》",
+  "input": {
+    "post_id": "13773",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "声音的觉醒（四）：科班声乐体系与普通人自学唱歌的天然断层——语言、方式与结构的差异",
+    "url": "/technology/innerlight13773/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "增量更新身体觉察与声乐学习路径页面，补充科班与流行断层",
+    "更新 knowledge/knowledge-map.md 中的声乐学习脉络"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "科班声乐五类训练模块与职业型歌者画像",
+      "科班能力在流行中的加分项和结构性减分项",
+      "声乐术语脱离教师示范和身体语境后的网络化误导",
+      "普通人自我觉察式练习、松弛感与喉位自由",
+      "共鸣优化作为减少阻塞而非寻找玄学腔体",
+      "自然咬字和练歌即练声的普通学习者路径"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md"
+    ],
+    "page_organization": "科班/自学差异直接并入身体觉察与学习路径页，不另建科班或练声碎片页；保留原有觉察型/学院派理想类型和融合学习主线。",
+    "internal_relations": [],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "声乐与身体觉察方向补充科班与流行差异、术语断层和自我觉察式学习路径。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_53": true,
+      "map_count_53_53": true
+    },
+    "input_record_sha256": "3789cfb04e2c077cdb3ea8fc39fdcc2ed545a342586eb6e11c09804c3a47b1b4",
+    "knowledge_file_sha256": {
+      "knowledge/pages/body-awareness-and-singing-learning-paths.md": "ee784811abe64d804f967efaf00b48c3a9838724e59d1861f966f6f004f44148",
+      "knowledge/knowledge-map.md": "d36b2bc91178e29e7c57612515903219b993a8652181d706430c496f8cc74da8"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对科班模块、能力画像、流行加分/减分项、术语断层、自我觉察练习、喉位/共鸣/咬字和练声练歌关系的说明。",
+      "source_and_inference": "明确是作者经验性教学观，不写成实证教学法；保留科班/自学均非绝对、具体发声安全需专业指导的边界。",
+      "knowledge_organization": "并入既有身体觉察与学习路径页，保留理想类型与融合学习；不机械拆分科班或训练技巧页面。",
+      "engineering_integrity": "页面结构、来源、内部链接、知识地图和任务状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/body-awareness-and-singing-learning-paths.md",
+      "backup": "runtime/tasks/task-20261223-065/backups/body-awareness-and-singing-learning-paths.md",
+      "sha256": "ebe5905698421fb1701b764fe71b4ba560a1b1aa0e3f4db92d50f53a36d956ce"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-065/backups/knowledge-map.md",
+      "sha256": "dc3a4978d389885f59c6922a5799f2680d7daa6e28aad4fa057ccd6290d8f5eb"
+    }
+  ]
+}

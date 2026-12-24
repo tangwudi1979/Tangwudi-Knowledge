@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-136",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:17:59+08:00",
+  "updated_at": "2026-12-23T20:18:08+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12522《cloudflare教程(十)最终章 重定向功能介绍及多场景配置教程》",
+  "input": {
+    "post_id": "12522",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "cloudflare教程(十)最终章 重定向功能介绍及多场景配置教程",
+    "url": "/technology/homedatacenter12522/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "301/302 及重定向规则支持的 303/307/308 的语义背景",
+      "页面规则、重定向规则、批量列表、Worker 和 URL 重写的能力与优先级差异",
+      "静态重定向与动态重定向的适用场景",
+      "页面规则通配符捕获与重定向规则表达式字段/函数的差异",
+      "图床域名迁移、URI 保留、地理位置跳转和多级域名两步跳转案例",
+      "规则额度、跳转次数和体验边界"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-traffic-rules-and-cache.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare 流量规则页面，先承载重定向规则；后续同批的流量序列和 Cache Rules 文章继续增量补充，形成请求顺序/缓存/重定向的连续主题。",
+    "internal_relations": [
+      "Cloudflare 重定向 ↔ 流量序列：规则优先级和请求流向",
+      "Cloudflare 重定向 ↔ 缓存清除：规则与缓存/APO 的交互"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增重定向规则、表达式和规则优先级边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_97": true,
+      "map_count_97_97": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1ab0b3932d78c286b0bb43a878058bd531ffb05bb6ad64d5c1e53a669f15e520",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-traffic-rules-and-cache.md": "636a567c822565165342cd5ba1e17371e84e188698c02399bf996a6594fe88a3",
+      "knowledge/index.md": "6c304262996a368b526b0a257a4155c2a01e56e988f05670d15231de99aabd4b",
+      "knowledge/knowledge-map.md": "2aaaa65220cd65c028eda200b0b6a4ecaeb9e9f2bd8f59fac3d9388783b8e4cb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对重定向类型、页面规则/重定向规则、静态/动态、批量列表、表达式、两步跳转和 Worker/重写的说明；保留规则额度和界面时间背景。",
+      "source_and_inference": "未补写未保留的完整表达式和截图；将多级域名两步方案标为作者不推荐的复杂案例，未外推为常规做法。",
+      "knowledge_organization": "新建流量规则页，先容纳重定向并预留后续流量序列/缓存规则增量，避免为同一 Cloudflare 规则主题拆成多页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-136/backups/index.md",
+      "sha256": "d4a0a4288b04193eb30a7ac45064e05984005d5dd69c25a4260bdc770f06198b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-136/backups/knowledge-map.md",
+      "sha256": "4410bd84066995ee139d846e82bedd28c5e8fa05e6638114650f53a2af50972e"
+    }
+  ]
+}

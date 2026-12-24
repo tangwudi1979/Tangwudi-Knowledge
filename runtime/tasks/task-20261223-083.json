@@ -1,0 +1,92 @@
+{
+  "task_id": "task-20261223-083",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:22:33+08:00",
+  "updated_at": "2026-12-23T16:23:27+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13578《从零理解 RAG(一)：原理与完整流程解析》",
+  "input": {
+    "post_id": "13578",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从零理解 RAG(一)：原理与完整流程解析",
+    "url": "/technology/homedatacenter13578/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与本地 RAG、Chatbox、Cloudflare AI Search 页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "大语言模型知识固定、过时或不全面与 RAG 的外部知识补充动机",
+      "RAG 五步流程：切分、向量化、向量存储、检索和生成",
+      "知识库作为向量存储与检索机制组合的定位，以及自建知识库的适用条件",
+      "文本切分/预处理、Embedding、向量数据库、Top-k/混合检索/重排序和 Prompt 约束",
+      "Chatbox、企业/个人知识管理及医疗、法律、教育、客服等应用场景",
+      "数据清洗、更新、组织、一致性和可信度等维护挑战及 RAG 优化策略"
+    ],
+    "created_files": [
+      "knowledge/pages/rag-principles-and-pipeline.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/rag-principles-and-pipeline.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/local-rag-demo-transformers-faiss.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/local-rag-demo-transformers-faiss.md"
+    ],
+    "page_organization": "新建 RAG 原理与完整流程页面，作为本地 Demo、Chatbox 实践和托管 RAG 页面的概念框架；不把一般原理塞入某个具体产品页，也不重复创建第二篇本地 Demo。",
+    "internal_relations": [
+      "RAG 原理与流程 ↔ 本地 RAG Transformers+FAISS：总论与最小实现",
+      "RAG 原理与流程 ↔ Chatbox/Ollama 知识库：总论与桌面应用实践",
+      "RAG 原理与流程 ↔ Cloudflare AI Search：总论与托管 RAG 产品"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向新增 RAG 原理与完整流程总论，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_66": true,
+      "map_count_66_66": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "41c08fecb7ec74c4aebcf95eadf5337a55e9d6b354c7afd3422da5e2fdd3c0dc",
+    "knowledge_file_sha256": {
+      "knowledge/pages/rag-principles-and-pipeline.md": "10731bb41aa8c205152dc9d8539dd1bb9c921b20fdc4430f4b32d35637d42fbd",
+      "knowledge/index.md": "8b5d77d3aad6978b1346269e00aa79444d0af45989965e70908e3c0a238c6028",
+      "knowledge/knowledge-map.md": "ad5633eded9703336cffbd2c283639435a307de5a468b8ff04d5a0e2f82466ca",
+      "knowledge/pages/local-rag-demo-transformers-faiss.md": "a2d0d01a2d8911e0e5c33d660bd4214a679a1de38d2cfe850e623db6cd74838c"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 RAG 动机、五步流程、知识库、技术实现、应用、维护挑战和优化策略的论述；保留作者对高风险场景和自建条件的提醒。",
+      "source_and_inference": "未把模型、向量数据库、应用和性能判断写成外部核实事实；医疗、法律场景明确保留专业判断和来源追溯边界。",
+      "knowledge_organization": "新页面作为 RAG 总论，与本地 Demo、Chatbox 实践和托管 AI Search 页面形成原理—实现—产品层次，避免重复页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-083/backups/index.md",
+      "sha256": "a6457dc51bed63f90d93444f27e201cbb1ab8d43e3ac69ec0f88cc3145db1b29"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-083/backups/knowledge-map.md",
+      "sha256": "e36bb5040b1e7aa34c41a873616f6810c03c74b5adeb69f15aa690c421b563e8"
+    },
+    {
+      "original": "knowledge/pages/local-rag-demo-transformers-faiss.md",
+      "backup": "runtime/tasks/task-20261223-083/backups/local-rag-demo-transformers-faiss.md",
+      "sha256": "617ccaa71676051445498b321b1519a204bd742b1107d16652d939f79fba87d9"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-027",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:40:58+08:00",
+  "updated_at": "2026-12-23T09:41:40+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14641《WordPress 7.0.3 升级后联网请求失败：一次 SSRF 防护与 Fake-IP 冲突的排查》",
+  "input": {
+    "post_id": "14641",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress 7.0.3 升级后联网请求失败：一次 SSRF 防护与 Fake-IP 冲突的排查",
+    "url": "/technology/homedatacenter14641/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md",
+      "backup": "runtime/tasks/task-20261223-027/backups/wordpress-availability-monitoring-and-frontend-incident.md",
+      "sha256": "d44e321339cc238fe36f2038d7000b92706a17b78fba259a2840d1064ed44ad5"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-027/backups/index.md",
+      "sha256": "25b948169e2574b7c627bf463afc2f82a6e23864839dd66c83928fbd22fc8890"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-027/backups/knowledge-map.md",
+      "sha256": "e9ad94c2cbe70412946902dd3c7a64c505c56238f172db31b4ee5b87faaed6c1"
+    }
+  ],
+  "planned_changes": [
+    "新建 WordPress SSRF 与 Fake-IP 冲突页面",
+    "为既有 WordPress 可用性故障页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "WordPress 7.0.3 SSRF 防护的解析与特殊地址检查",
+      "Fake-IP 通过虚拟 IP 保留域名映射的机制",
+      "SSRF 安全边界与 Fake-IP 地址语义的冲突",
+      "完全关闭检查、地址池例外和绕开 Fake-IP 等方案的取舍",
+      "现代网络多层组件对同一地址的不同解释"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-ssrf-and-fake-ip.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md"
+    ],
+    "page_organization": "文章以 WordPress 出站请求与 Fake-IP 的 SSRF 冲突为独立故障页面，与前端资源可用性页面建立出站/入站对照关系。",
+    "internal_relations": [
+      "WordPress SSRF/Fake-IP ↔ WordPress 可用性监控：服务端出站请求与客户端资源加载"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增 SSRF/Fake-IP 故障页面，并与可用性监控页建立对照关联。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_33": true,
+      "map_count_27_33": true
+    },
+    "input_record_sha256": "d4fec80fce137e71e79f09bc264e3ad0207bf2dcd52c6f72b24a1c57ee8aa590",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-ssrf-and-fake-ip.md": "118e1fd27697071898e110ed771cc16293f12da6fde069784f73aaac48456d5d",
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md": "0448dccc2def9b461c58a8190b4bd9af9108918c800c4e9ee1fc21802276b03c",
+      "knowledge/index.md": "d5217085e18f22e415db34fd4c10ae67bc5636186d9f7e41ce1dde4e21642dfa",
+      "knowledge/knowledge-map.md": "d44383074403f0650d7e0bf0afd8f6314757cb7c269648987b398ede281603c5"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 SSRF 修复、Fake-IP、冲突和修复方案的说明。",
+      "source_and_inference": "保留特定版本和家庭网络语境，未把修复写成通用安全建议。",
+      "knowledge_organization": "与前端可用性页面的对照关系具体，未与请求性能页混合。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

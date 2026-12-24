@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-163",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:27:25+08:00",
+  "updated_at": "2026-12-23T21:27:37+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12163《使用rclone和cloudflare R2打造chevereto的异地容灾图床》",
+  "input": {
+    "post_id": "12163",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用rclone和cloudflare R2打造chevereto的异地容灾图床",
+    "url": "/technology/homedatacenter12163/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Chevereto 两地三中心与 R2 异地容灾图床的背景",
+      "Chevereto images 目录与 R2 对象键/URL 路径兼容",
+      "R2 桶、Access Key/Secret Key、Rclone 初始化和 public-read 边界",
+      "rclone sync/copy、进度/校验、自定义域和域名切换",
+      "Rclone 手动执行、launchctl/crontab/fsnotify 自动化边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/cloudflare-r2-image-hosting.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/cloudflare-r2-image-hosting.md"
+    ],
+    "page_organization": "将 Rclone + R2 的 Chevereto 异地容灾并入 R2 图床页面，与手动/PicGo/Rclone 三种方式和访问控制形成完整图床主题。",
+    "internal_relations": [
+      "R2 图床 ↔ Chevereto 多节点：本地同步与对象存储异地容灾",
+      "Rclone ↔ PicGo：批量迁移与写作时上传的不同场景",
+      "R2 自定义域 ↔ DNS：图片 URL 兼容和域名切换"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向补充 Chevereto 异地容灾、Rclone、R2 自定义域和自动化边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_112": true,
+      "map_count_112_112": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "27ed9665d945d36310eb76a34b1939c137589934dbd9a4b8d9499377692c1374",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-r2-image-hosting.md": "9dd72dfa309cb72f24bad5dd5a22d0409d8d72a236efad494f56c154f8f63c5e",
+      "knowledge/knowledge-map.md": "f991b5c05ae6a41285f73dbfab717b9f11d385b81c2f6978c286c86f1b7077b6"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 R2 桶/凭证、Rclone、Chevereto images 路径、同步、自定义域和自动化边界的说明；保留产品/额度时间背景。",
+      "source_and_inference": "未补写未保留的凭证和完整命令；未把 Rclone 写成自动触发工具，也未忽略 sync 的删除语义。",
+      "knowledge_organization": "增量并入 R2 图床页面，与手动/PicGo/Rclone 三种方式和访问控制形成完整图床主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/cloudflare-r2-image-hosting.md",
+      "backup": "runtime/tasks/task-20261223-163/backups/cloudflare-r2-image-hosting.md",
+      "sha256": "26cc4e9f3b83998d6186d535f7889a94d4dfb38d23b39e2291e23f8e912ff4a0"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-163/backups/knowledge-map.md",
+      "sha256": "d5707aba2c0595c00987b34b1488da1954b9253519e6e415b015f83667cb530a"
+    }
+  ]
+}

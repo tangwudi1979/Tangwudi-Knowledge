@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-227",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:55:49+08:00",
+  "updated_at": "2026-12-23T22:55:59+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 1282《搭建基于portainer的图形化docker管理界面》",
+  "input": {
+    "post_id": "1282",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建基于portainer的图形化docker管理界面",
+    "url": "/technology/docker1282/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Portainer 的浏览器容器管理定位与功能范围",
+      "9000 端口、docker.sock 挂载和本地/远程环境入口",
+      "Stacks/Images/Networks/Containers 界面与 Duplicate/Edit 重部署",
+      "NPM、宝塔非443、备案云主机与 Cloudflare Tunnel 发布路线"
+    ],
+    "created_files": [
+      "knowledge/pages/portainer-docker-management.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Portainer 页面，聚焦 Docker 图形管理、容器重部署和发布边界；与 NPM、IT-Tools 和自部署服务页面关联。",
+    "internal_relations": [
+      "Portainer ↔ NPM：Docker 管理入口与反向代理发布路径",
+      "Portainer ↔ IT-Tools：浏览器自托管工具的不同职责",
+      "Portainer ↔ 自部署服务取舍：图形化管理与维护门槛"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Portainer 页面，并更新文章、页面计数和领域脉络。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_142": true,
+      "map_count_221_142": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "aeb416645bc521effbe29fef9547708bec97a6b553961b0b0abf53544e71464a",
+    "knowledge_file_sha256": {
+      "knowledge/pages/portainer-docker-management.md": "db6a4c072ffe99f52f330fc611fa279ca6eb12c8c4e5075f81e36a43afc4432d",
+      "knowledge/index.md": "11d20599dde7ff93c8ec8e6f31b4c031d3ed0fad66022cc85d674e27afa34226",
+      "knowledge/knowledge-map.md": "57847462f9520ef99589279a891c91447bafbeaaadae2baa08008c940fa4e459"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Portainer 功能、docker.sock、界面操作、Duplicate/Edit 和发布路线的记录；未补写未保留的部署命令。",
+      "source_and_inference": "将公网发布建议限定为作者家庭网络经验，并将 socket 权限边界标为页面归纳而非原文安全结论。",
+      "knowledge_organization": "新建 Portainer 页面承载 Docker 图形管理主题，与反向代理、工具箱和自部署取舍页面区分。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-227/backups/index.md",
+      "sha256": "ba4f1324dd0cb06bed18087662981fef6cc70283345ec3e488dca71f0048ced2"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-227/backups/knowledge-map.md",
+      "sha256": "75126651856db8c5c186c3680e68bef020459a619ed0e6ef2ad6d8f292cd6cb2"
+    }
+  ]
+}

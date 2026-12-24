@@ -1,0 +1,65 @@
+{
+  "task_id": "task-20261223-012",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T08:51:30+08:00",
+  "updated_at": "2026-12-23T08:51:42+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14837《生命与医学（二）：HIV 与艾滋病——从感染机制到现代医学的攻防战》",
+  "input": {
+    "post_id": "14837",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "生命与医学（二）：HIV 与艾滋病——从感染机制到现代医学的攻防战",
+    "url": "/technology/cognition14837/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-012/backups/index.md.bak",
+      "sha256": "58c4798988c2c54a423845c2c5e7f98100c9538a7056c42f39482d7b865781e3"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-012/backups/knowledge-map.md.bak",
+      "sha256": "48fa168daa7a13b74a250f028dd9bf00f7fe6a64fd5b2108562c3021e6b89763"
+    }
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "HIV 与艾滋病区别及三阶段进展",
+      "CD4⁺ T 细胞作用和 HIV 进入/逆转录/整合/复制过程",
+      "CD4⁺ T 细胞损耗的直接损伤、免疫清除与慢性炎症机制",
+      "cART 多靶点联合治疗、耐药与潜伏储存库导致长期用药",
+      "U=U 前提、机会性感染/IRIS 与综合治疗",
+      "PEP/PrEP 时间窗口、适用条件和预防边界"
+    ],
+    "created_files": [
+      "knowledge/pages/hiv-aids-infection-treatment-prevention.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "page_organization": "文章为系统医学科普，形成单一页面并按机制—治疗—预防组织，不按免疫细胞或药物碎片拆页。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "首次形成生命科学与医学方向及 HIV/AIDS 科普页面。",
+    "checks": {
+      "front_matter_complete": true,
+      "required_sections_present": true,
+      "internal_links_valid": true,
+      "source_id_title_url_present": true,
+      "state_matches_files": true,
+      "medical_boundary_preserved": true
+    },
+    "input_record_sha256": "eb4ec9d8c84c6196a8022911b2c2404ca12f3d5b7a3201706d4c520e8b21b081",
+    "knowledge_file_sha256": {
+      "knowledge/pages/hiv-aids-infection-treatment-prevention.md": "575327ffaa7dc14119a9063744d36e460d93b282ab22d7057170f67964924810",
+      "knowledge/index.md": "1f8157e526baa316a0481acfeae11cc9f02f8aeb751752041a80b2b4f931587b",
+      "knowledge/knowledge-map.md": "c08c9d7aa065529bd2991ceb466cc9253dd2fcf0e91b997d13ed8341cc31e21f"
+    },
+    "external_sources_introduced": []
+  }
+}

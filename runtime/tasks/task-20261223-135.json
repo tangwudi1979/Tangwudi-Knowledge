@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-135",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:17:12+08:00",
+  "updated_at": "2026-12-23T20:17:20+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12540《从零开始搭建个人博客之完整攻略(最低成本)》",
+  "input": {
+    "post_id": "12540",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "从零开始搭建个人博客之完整攻略(最低成本)",
+    "url": "/technology/homedatacenter12540/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "个人博客是否值得自建、最低成本的含义和长期写作/维护投入",
+      "国内/国外建站路线、备案、云主机、家庭数据中心和免费静态托管",
+      "静态与动态博客、WordPress/Docker、图床、反向代理和 CDN 的取舍",
+      "Cloudflare Tunnel、WAF、DDoS、R2 和免费额度在个人博客中的位置",
+      "Markdown/图片上传、文件分享、监控通知、访问统计和灾备多节点运维"
+    ],
+    "created_files": [
+      "knowledge/pages/personal-blog-setup-and-argon-theme.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建个人博客搭建页面，先承载建站路线、静态/动态、图床/反代/CDN 和运维全景，后续 Argon/WordPress 基础文章继续增量补充。",
+    "internal_relations": [
+      "个人博客搭建 ↔ 轻量级知识索引：博客基础设施与内容组织",
+      "个人博客搭建 ↔ Cloudflare CDN/Tunnel：发布、回源和加速",
+      "个人博客搭建 ↔ WordPress 性能：建站路线与运行优化"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增个人博客建站路线、静态/动态、图床/反代/CDN 和运维全景，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_96": true,
+      "map_count_96_96": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1f7e2c86630bf8979a91be0f6eb3ac71528161a7bac0cebe77579ea5a9c8a900",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-blog-setup-and-argon-theme.md": "f10697785769e48aaabe4d69ac8ac1b6b8a8cb5ebb7e7d583e59bed408f257a2",
+      "knowledge/index.md": "d4a0a4288b04193eb30a7ac45064e05984005d5dd69c25a4260bdc770f06198b",
+      "knowledge/knowledge-map.md": "4410bd84066995ee139d846e82bedd28c5e8fa05e6638114650f53a2af50972e"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对是否自建、国内/国外路线、静态/动态、图床/反代/CDN、文件分享、监控统计和长期维护的说明；保留作者对免费/成本和合规的限定。",
+      "source_and_inference": "未补写未保留的配置和产品报价；将免费额度、平台和网络情况写成作者当时背景，未外部核实。",
+      "knowledge_organization": "新建个人博客搭建页，后续并入 WordPress/Argon 基础，与知识索引、WordPress 性能和 Cloudflare 页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-135/backups/index.md",
+      "sha256": "e72c3a7db89b4a5ca99191d624739260ea524e8ab88856a63a8f50432e64558f"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-135/backups/knowledge-map.md",
+      "sha256": "c7184c5971dedcf913b809bf435eab6b6ee65c3162ad6c0a214471d7dcdebbc9"
+    }
+  ]
+}

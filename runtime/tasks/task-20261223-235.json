@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-235",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:15:30+08:00",
+  "updated_at": "2026-12-23T23:15:30+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 792《搭建家庭数据中心所涉及到的关键应用介绍》",
+  "input": {
+    "post_id": "792",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "搭建家庭数据中心所涉及到的关键应用介绍",
+    "url": "/technology/homedatacenter792/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "家庭数据中心的应用分层与低成本选择原则",
+      "Web、PHP、Redis、MariaDB/PostgreSQL、图床、网盘、对象存储和短链",
+      "Emby、PeerTube、Pingvin Share、反向代理、OHTTPS、WAF 和负载均衡",
+      "Tailscale、邮件、DNS、监控、Bark、Umami、Portainer 与宝塔"
+    ],
+    "created_files": [
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建家庭数据中心应用地图，按 Web/数据、媒体/文件、网络/运维分层组织；后续用拓扑、运维、硬件、软件和建设动因文章增量补充。",
+    "internal_relations": [
+      "家庭数据中心应用地图 ↔ Nextcloud/Chevereto/Portainer：各专题页面在整体架构中的位置",
+      "家庭数据中心应用地图 ↔ 虚拟组网：底层远程访问能力",
+      "家庭数据中心应用地图 ↔ DDoS/访问流程：安全与发布层次"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增家庭数据中心应用地图，并更新文章、页面计数和领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_148": true,
+      "map_count_228_148": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "fe0dab5f656fb56b9b10d8cc97b7d061806a9321ea29180561d4b8bc202d7dde",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-datacenter-architecture-and-application-map.md": "3f8e3ab606e869c4c6116d72488ef7ce16a8bd902d6defda4760c5918f43a1ce",
+      "knowledge/index.md": "b00d56496031cc0b8bea83a1642e078afccdc7753c4a67b2b69d6631fac49822",
+      "knowledge/knowledge-map.md": "c706058c520c632d04637717f80d18367a7d554d7bdc3fb900bacf4837340ada"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对应用分类、成本原则、Web/数据层、媒体/文件、网络/运维组件和作者偏好的说明；未补写未保留的部署命令。",
+      "source_and_inference": "明确将应用地图限定为作者的低成本个人实践，未把免费版偏好或产品选择写成普遍结论。",
+      "knowledge_organization": "以家庭数据中心应用地图组织跨组件关系，后续按主题增量更新，避免为每个应用重复建页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-235/backups/index.md",
+      "sha256": "9284b1a868c1eac9851b23443a7490de8268259cc78bc6f053d0afaf51c7ff28"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-235/backups/knowledge-map.md",
+      "sha256": "54d41f978cc7b27e55b631983c3c18fb5db39036d854b8b19ce168bceed81745"
+    }
+  ]
+}

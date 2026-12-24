@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-183",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:42:45+08:00",
+  "updated_at": "2026-12-23T21:42:58+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11882《使用docker基于lucky搭建简版公网IPv6访问入向网关》",
+  "input": {
+    "post_id": "11882",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于lucky搭建简版公网IPv6访问入向网关",
+    "url": "/technology/docker11882/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Lucky Docker 版的定位：IPv6→IPv4 入向网关和多功能集合",
+      "动态域名、网卡 IPv6 获取、运营商前缀匹配和 DUID/MAC 查询边界",
+      "Web 服务/反向代理/重定向/文件/文本/端口转发/STUN",
+      "SSL 证书文件/路径/ACME 和 HTTPS 边界",
+      "Docker/host 轻量使用、大流量原生部署和专用工具替代"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md"
+    ],
+    "page_organization": "将 Lucky Docker 入向网关并入 IPv6 页面，与过渡方案、路由器中心化/边缘化和安全策略形成完整主题。",
+    "internal_relations": [
+      "Lucky ↔ IPv6 入向：单一公网入口到内网 IPv4",
+      "Lucky ↔ Nginx/爱快/Tailscale：不同功能替代",
+      "Lucky ↔ Docker：轻量容器与 host 网络/原生部署边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向补充 Lucky 动态域名/端口转发/反代/STUN 和 Docker 部署边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_122": true,
+      "map_count_122_122": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "262af36b9500fa24cbe07f040e4cc3f997cef0e9dd6902f5c2efcbd49dc40a26",
+    "knowledge_file_sha256": {
+      "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md": "e62be8410bf89ca3068aaefc73f20ee8dcd72cb76b4094919ee9323399779506",
+      "knowledge/knowledge-map.md": "4db72ba2e207dffa05854dce200cb8d5c71b150450dcdd3cb86d06e81a4a6fb5"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Lucky Docker、动态域名、Web/反代/重定向/文件/文本、端口转发、STUN、SSL 和安全管理边界的说明；保留配置未保留边界。",
+      "source_and_inference": "未补写未保留的命令/配置；未把 Lucky 写成所有功能都优于专门工具，也未把 STUN 写成比 Tailscale 更安全。",
+      "knowledge_organization": "增量并入 IPv6 入向页面，与过渡方案、路由器方案和安全策略形成完整主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/ipv6-inbound-access-and-lucky-gateway.md",
+      "backup": "runtime/tasks/task-20261223-183/backups/ipv6-inbound-access-and-lucky-gateway.md",
+      "sha256": "c2e657e4b7efa068082662336e6617239d7c8ba736433f349bb90d8971208734"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-183/backups/knowledge-map.md",
+      "sha256": "8df1e4ac01793a6523dd2324666a1e0f094a9fa3f0bb18c3fa9dc591f250d5eb"
+    }
+  ]
+}

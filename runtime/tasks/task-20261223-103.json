@@ -1,0 +1,83 @@
+{
+  "task_id": "task-20261223-103",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:46:53+08:00",
+  "updated_at": "2026-12-23T16:47:47+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13224《通过 Cloudflare 实现精准缓存清除：Cache-Tag 与前缀方式实战》",
+  "input": {
+    "post_id": "13224",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "通过 Cloudflare 实现精准缓存清除：Cache-Tag 与前缀方式实战",
+    "url": "/technology/homedatacenter13224/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 Cloudflare 缓存、WordPress 性能和边缘图片页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "全站缓存清除对 HTML/CSS/JS/图片的性能、流量和 SEO 副作用",
+      "Cloudflare 按 URL、主机名、Cache-Tag、路径前缀四种自定义清除方式",
+      "Cache-Tag 由源站响应头设置、Cloudflare 关联缓存、访客响应中移除",
+      "WordPress PHP、Nginx、Apache 等源站添加 Cache-Tag 的层次差异",
+      "URL 路径前缀作为隐式缓存分组和规划原则",
+      "Cloudflare API 按 tag/prefix 清除、专用 Token 权限和自动化集成",
+      "源站/浏览器验证方法与 APO 对内容事件和 PHP/模板结构修改的不同覆盖"
+    ],
+    "created_files": [
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Cloudflare 精准缓存清除页面，承载 Cache-Tag、URL 前缀、API 和 APO 边界；与 WordPress 性能页和边缘图片缓存页形成通用缓存管理、应用缓存和图片 API 缓存的层次关系。",
+    "internal_relations": [
+      "Cloudflare 缓存清除 ↔ WordPress 性能优化：页面缓存与 APO 失效",
+      "Cloudflare 缓存清除 ↔ 边缘图片 API 缓存：通用 CDN 缓存与特定 API 缓存"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Cloudflare 边缘应用与架构方向新增 Cache-Tag、路径前缀、清除 API 和 APO 结构修改边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_77": true,
+      "map_count_77_77": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "e9386a5605abc0268934e532531aaea08abcc35a951df588e7de149e3827d052",
+    "knowledge_file_sha256": {
+      "knowledge/pages/cloudflare-cache-invalidation-cache-tag-prefix.md": "a5339e57a5b4528f0deebd4e0b9b6c4656a6ecc4cfe6f0a8d18ee7e3dce45714",
+      "knowledge/index.md": "032358c2fb2156b1f0c8e85c2be7888f874358fe1590b142efe2e1460791d1b5",
+      "knowledge/knowledge-map.md": "e0b19d7c6e416eac1a9cce62aba1fca3cc71d67789f52bc664b7050a1fba89f2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对全站清除副作用、四种清除方式、Cache-Tag 设置、路径前缀、API 权限、验证和 APO 边界的说明；保留作者对套餐和缓存行为的观察。",
+      "source_and_inference": "未补写未保留的代码、API Endpoint/请求体；套餐能力、APO 行为和缓存状态标为文章背景，未外部核实。",
+      "knowledge_organization": "新页面聚焦 Cloudflare 缓存失效机制，与 WordPress 性能优化页的缓存框架和边缘图片 API 缓存页分工明确。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-103/backups/index.md",
+      "sha256": "4d2992c062867d6f993916d3a321d11aa2750b87439613e4f1d60e786f206be9"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-103/backups/knowledge-map.md",
+      "sha256": "4fbd9a72fdab09c076c25e79a467cffcccfd6db1bf7649f997e7aca818001efb"
+    }
+  ]
+}

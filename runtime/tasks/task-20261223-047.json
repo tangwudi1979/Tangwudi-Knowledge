@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-047",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T14:49:01+08:00",
+  "updated_at": "2026-12-23T14:50:56+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14154《为什么 Bing 的 favicon 看起来像“玄学”？一次从现象到机制的拆解》",
+  "input": {
+    "post_id": "14154",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "为什么 Bing 的 favicon 看起来像“玄学”？一次从现象到机制的拆解",
+    "url": "/technology/skill14154/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "新建 Bing favicon 与站点识别机制页面",
+    "更新 knowledge/index.md 与 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Bing favicon 不显示与 Google 正常显示的现象差异",
+      "站龄、收录、外链、流量和 favicon 配置等常见解释的不足",
+      "搜索引擎从页面还原站点的识别阶段与展示判断阶段",
+      "标题重复、内容区分度和站长工具滞后案例",
+      "Support 刷新作为触发器而非规则绕过",
+      "favicon 是站点理解结果而非独立技术问题"
+    ],
+    "created_files": [
+      "knowledge/pages/bing-favicon-site-recognition-and-display.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章以 Bing favicon 现象为入口、以站点识别和展示判断为独立主题创建页面；不写成泛化 SEO 教程，与个人数字人格页建立站点识别关联。",
+    "internal_relations": [
+      "Bing favicon 展示 ↔ 个人数字人格：搜索引擎/AI 对站点与作者身份的理解"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "AI 检索与个人知识库方向补充搜索引擎站点识别、展示判断和内容区分度观察。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_41": true,
+      "map_count_41_41": true
+    },
+    "input_record_sha256": "c7ff454b359fe3feb9ad24444a5d3ce9fbc3aaeb0907dd6d8f3592b1aa5ae32e",
+    "knowledge_file_sha256": {
+      "knowledge/pages/bing-favicon-site-recognition-and-display.md": "9104f3d62222888a2f6bfefeb90616ea025f4a67ba51c22a4872b5598f0d2694",
+      "knowledge/index.md": "6f27e6fddf3e5419266e5aec904ba2c029a146d82bdbd5157edd058bc76bc092",
+      "knowledge/knowledge-map.md": "a1efec0ae7cdebd2acd3e7cdaf15be306b232c3413f90928a51589d537938f0a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对现象、常见解释、站点识别、两阶段展示判断、标题重复案例、站长工具滞后和 Support 的说明。",
+      "source_and_inference": "明确这是黑盒观察和机制推测，不写成 Bing 官方规则或确定因果；保留产品时效性。",
+      "knowledge_organization": "以 favicon 为入口但聚焦站点识别与展示判断，未写成图标配置教程；与个人数字人格页关联具体。",
+      "engineering_integrity": "页面结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-047/backups/index.md",
+      "sha256": "0b70cb749a98f588c1acc4b2d95c0963ddcc9eda7c88996f5b43a9ed2c7be7d3"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-047/backups/knowledge-map.md",
+      "sha256": "bad806c4de0d53e35722fbc885c962098ddba5fb48734b41630dfa943e2e0055"
+    }
+  ]
+}

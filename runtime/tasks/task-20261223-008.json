@@ -1,0 +1,115 @@
+{
+  "task_id": "task-20261223-008",
+  "task_type": "quality_correction",
+  "created_at": "2026-12-23T08:39:44+08:00",
+  "updated_at": "2026-12-23T08:41:13+08:00",
+  "status": "completed",
+  "goal": "根据第一阶段质量复核报告对五篇知识页面进行定点修正，不重新摄入",
+  "backups": [
+    {
+      "original": "knowledge/pages/trinitycore-server-version-and-maintenance.md",
+      "backup": "runtime/tasks/task-20261223-008/backups/trinitycore-server-version-and-maintenance.md.bak",
+      "sha256": "a419b4c9b77440119d54784f7d9610561c045afafe446f1899d5eaa271d61136"
+    },
+    {
+      "original": "knowledge/pages/komga-comic-library-selection-and-deployment.md",
+      "backup": "runtime/tasks/task-20261223-008/backups/komga-comic-library-selection-and-deployment.md.bak",
+      "sha256": "08b58326d1f2d2bb8e0e3ca05ed85c0b7606554105233fbb6ef785845fde0293"
+    },
+    {
+      "original": "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md",
+      "backup": "runtime/tasks/task-20261223-008/backups/synology-hdd-spin-down-and-raid-maintenance.md.bak",
+      "sha256": "6618243904412a770fee616f0cb9234296765a171b2bccef0a503077b195f37c"
+    },
+    {
+      "original": "knowledge/pages/macos-automount-smb-network-drive.md",
+      "backup": "runtime/tasks/task-20261223-008/backups/macos-automount-smb-network-drive.md.bak",
+      "sha256": "5c111d6400093a91fb7731dc64f2cd7f3e34fb787ed687dd23b5b562a4446122"
+    },
+    {
+      "original": "knowledge/pages/chevereto-watermark-configuration.md",
+      "backup": "runtime/tasks/task-20261223-008/backups/chevereto-watermark-configuration.md.bak",
+      "sha256": "243c1f27017fbb8b70600c21ce77fc15c7d2f2b5e41d501b0c2281154b70aced"
+    }
+  ],
+  "result": {
+    "modified_files": [
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md",
+      "knowledge/pages/komga-comic-library-selection-and-deployment.md",
+      "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md",
+      "knowledge/pages/macos-automount-smb-network-drive.md",
+      "knowledge/pages/chevereto-watermark-configuration.md"
+    ],
+    "changes": {
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md": "将主要成本判断限定在作者长期稳定运营目标与实践语境下。",
+      "knowledge/pages/komga-comic-library-selection-and-deployment.md": "标注Docker/NAS一般解释为LLM分析；将SMB需求改为条件性；保留权限描述不确定性；说明Mangebox/Mangabox拼写差异。",
+      "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md": "补回脚本执行权限提醒；说明rebulid_md.sh与rebuild_md.sh拼写差异。",
+      "knowledge/pages/macos-automount-smb-network-drive.md": "补全/etc/auto_master与/etc/auto_smb；将@原因标为未核实模型分析；将密钥管理标为模型建议；Komga需求改为条件性。",
+      "knowledge/pages/chevereto-watermark-configuration.md": "将参数共同影响可见度与干扰程度标为LLM一般性分析，保留原文参数与偏好。"
+    },
+    "unchanged_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "runtime/state/ingest-state.json"
+    ],
+    "review_issues_addressed": {
+      "general": 5,
+      "improvement": 5,
+      "unresolved_confirmed_issues": 0
+    },
+    "analysis_handling": {
+      "retained_and_labeled": [
+        "Komga Docker/NAS一般性技术分析",
+        "macOS凭证管理安全建议",
+        "Chevereto参数综合影响的一般性分析"
+      ],
+      "removed_as_fact": [
+        "macOS密码@与URL分隔语法冲突的确定因果"
+      ],
+      "kept_as_original_observation": [
+        "SMB密码不能包含@",
+        "macOS配置路径与数据卷限制",
+        "Komga条件性NAS/SMB需求",
+        "Chevereto作者参数偏好"
+      ]
+    },
+    "checks": {
+      "rechecked_against_original": true,
+      "review_issues_resolved": true,
+      "new_unsupported_facts_introduced": false,
+      "markdown_structure_valid": true,
+      "internal_links_valid": true,
+      "source_trace_complete": true,
+      "unrelated_content_unchanged": true,
+      "index_and_map_unchanged": true
+    },
+    "hashes": {
+      "knowledge/pages/trinitycore-server-version-and-maintenance.md": {
+        "before": "a419b4c9b77440119d54784f7d9610561c045afafe446f1899d5eaa271d61136",
+        "after": "c841bc854868527b8d6ec856b34af23f29261be1ed97eb16cc6966213342e847",
+        "changed": true
+      },
+      "knowledge/pages/komga-comic-library-selection-and-deployment.md": {
+        "before": "08b58326d1f2d2bb8e0e3ca05ed85c0b7606554105233fbb6ef785845fde0293",
+        "after": "c04ad7909d247f4fe763f83883bb95dd3f44f733ea30ea8a1a973e931c0c20e5",
+        "changed": true
+      },
+      "knowledge/pages/synology-hdd-spin-down-and-raid-maintenance.md": {
+        "before": "6618243904412a770fee616f0cb9234296765a171b2bccef0a503077b195f37c",
+        "after": "d18caa289c5ec9b2d4ddd8a4af55e674e382c11e5565cfdb1f6651cafeb4ec9e",
+        "changed": true
+      },
+      "knowledge/pages/macos-automount-smb-network-drive.md": {
+        "before": "5c111d6400093a91fb7731dc64f2cd7f3e34fb787ed687dd23b5b562a4446122",
+        "after": "7c98d394f3ef6637c7f48aef7a7c471079455e51a7873f92c6af826c8beb27af",
+        "changed": true
+      },
+      "knowledge/pages/chevereto-watermark-configuration.md": {
+        "before": "243c1f27017fbb8b70600c21ce77fc15c7d2f2b5e41d501b0c2281154b70aced",
+        "after": "606f015586833a9f3fe928bc627a5443871f800fbccdc3e3ad85ee66b2f5984d",
+        "changed": true
+      }
+    },
+    "correction_report": "runtime/tasks/stage1-quality-correction-20261223.md"
+  }
+}

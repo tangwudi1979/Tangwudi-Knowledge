@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-263",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:44:23+08:00",
+  "updated_at": "2026-12-23T23:44:23+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 310《emby系列 高端：快速迁移新旧emby服务器的媒体库数据》",
+  "input": {
+    "post_id": "310",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "emby系列 高端：快速迁移新旧emby服务器的媒体库数据",
+    "url": "/movie/emby310/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "programdata 目录承载用户/插件/媒体库/路径/元数据",
+      "同平台与跨平台 programdata 路径差异",
+      "媒体库路径失效、重新添加和网络盘符即插即用条件",
+      "MovieDB 刮削、DNS 与 NAS 代理的不确定结论"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/emby-playback-selection-and-library-migration.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/emby-playback-selection-and-library-migration.md"
+    ],
+    "page_organization": "在 Emby 页面补充 programdata 迁移和媒体路径边界，形成播放、选择、迁移的完整主题。",
+    "internal_relations": [
+      "Emby 迁移 ↔ Emby 媒体库预处理：元数据整理与迁移",
+      "Emby 迁移 ↔ NAS 选型/存储：分布式媒体路径",
+      "Emby 迁移 ↔ 数据库/容器迁移：配置与路径的依赖"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Emby 页面补充 programdata 迁移，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_158": true,
+      "map_count_256_158": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "cac720ab789a519656a6ebeb14946967f5737d44c1d08fef38fe6370acb3bcfa",
+    "knowledge_file_sha256": {
+      "knowledge/pages/emby-playback-selection-and-library-migration.md": "70b3c640d550cb5d6ee5e50676080fc43cbf6965dca17095ddcc92c95256593e",
+      "knowledge/knowledge-map.md": "e7a95e9b01eb2668f6fc979a9d3c488de3c6ffd1aa4317a6470f1acf14de0bf2"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 programdata、路径差异、媒体库路径、网络盘符、重新添加和 MovieDB 刮削的说明；未补写未保留的路径截图和日志。",
+      "source_and_inference": "明确将 40 分钟、数天和刮削 95% 等保留为作者经验/估计，未把 DNS/代理结论写成已确认事实。",
+      "knowledge_organization": "将迁移并入 Emby 播放/迁移页面，保持客户端、选择、迁移连续。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-263/backups/knowledge-map.md",
+      "sha256": "6193fd474ca64389aea7217c7e33bdb4e9e01425ac6645c561b01276ad108aca"
+    },
+    {
+      "original": "knowledge/pages/emby-playback-selection-and-library-migration.md",
+      "backup": "runtime/tasks/task-20261223-263/backups/emby-playback-selection-and-library-migration.md",
+      "sha256": "73028b35fa3b36d1788420dde702443743a8401a179034906f6d589c29280c16"
+    }
+  ]
+}

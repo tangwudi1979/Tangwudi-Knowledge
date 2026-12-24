@@ -1,0 +1,60 @@
+{
+  "task_id": "task-20261223-010",
+  "task_type": "batch_ingestion_stage",
+  "created_at": "2026-12-23T08:49:20+08:00",
+  "updated_at": "2026-12-23T08:56:48+08:00",
+  "status": "completed",
+  "goal": "首次全量摄入第二轮试运行：按 Post ID 降序摄入前 5 篇，完成后停止并验收",
+  "scope_post_ids": [
+    "14853",
+    "14837",
+    "14831",
+    "14823",
+    "14816"
+  ],
+  "article_task_ids": [
+    "task-20261223-011",
+    "task-20261223-012",
+    "task-20261223-013",
+    "task-20261223-014",
+    "task-20261223-015"
+  ],
+  "result": {
+    "scope_post_ids": [
+      "14853",
+      "14837",
+      "14831",
+      "14823",
+      "14816"
+    ],
+    "article_task_ids": [
+      "task-20261223-011",
+      "task-20261223-012",
+      "task-20261223-013",
+      "task-20261223-014",
+      "task-20261223-015"
+    ],
+    "completed_articles": 5,
+    "created_knowledge_pages": 5,
+    "updated_existing_pages": [
+      "knowledge/pages/wordpress-request-processing-and-performance.md"
+    ],
+    "new_directions": [
+      "生命科学与医学",
+      "Web 页面生命周期与前端架构",
+      "知识推断与认知方法"
+    ],
+    "stage_report": "runtime/tasks/second-batch-trial-stage-20261223.md",
+    "checks": {
+      "all_tasks_completed": true,
+      "state_matches_tasks": true,
+      "page_hashes_match_latest_tasks_or_correction": true,
+      "index_links_all_21_pages": true,
+      "map_links_all_21_pages": true,
+      "no_broken_links": true,
+      "no_duplicate_titles": true,
+      "lock_held_until_stage_completion": true
+    },
+    "remaining_articles_not_started": 249
+  }
+}

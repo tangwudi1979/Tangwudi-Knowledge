@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-102",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:46:08+08:00",
+  "updated_at": "2026-12-23T16:46:43+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13256《Cloudflare 监控告警组合实战：运行状况检查 + 事件警报带来的轻量化运维体验》",
+  "input": {
+    "post_id": "13256",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "Cloudflare 监控告警组合实战：运行状况检查 + 事件警报带来的轻量化运维体验",
+    "url": "/technology/homedatacenter13256/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 可用性监控页面的关系",
+    "按知识组织原则增量更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "自建 Uptime 的资源浪费、WAF 白名单、探测路径误报和低收益问题",
+      "Cloudflare 运行状况检查的 URL、状态码、频率/超时和 Pro 以上限制",
+      "Cloudflare 边缘回源探测与 Tunnel/WAF/DDoS 事件组合的故障定位优势",
+      "邮件、139 邮箱短信、Webhook 和 Bark 通知的取舍",
+      "按事件类型和终端拆分 Bark 通知以区分告警内容",
+      "Cloudflare 原生监控的套餐限制、通知延迟和真实页面测试边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md"
+    ],
+    "page_organization": "将 Cloudflare 运行状况检查与通知并入 WordPress 可用性监控页，与自建 Uptime、204 探活和真实用户体验故障形成监控演进；不另建监控页面。",
+    "internal_relations": [
+      "WordPress 可用性监控 ↔ Cloudflare Health Checks/Notifications：边缘回源探测与事件告警",
+      "WordPress 可用性监控 ↔ 204 探活：机器探活与真实页面体验"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向补充 Cloudflare 运行状况检查、事件通知、Webhook/Bark 和套餐边界，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_76": true,
+      "map_count_76_76": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "1b6ad9018b0d6268877b7238a2719e954b5c62eb747deaf51c1a8415be68de1f",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md": "775b32ae6453b450e12aa0b55d26ea2628c79cf30ef372c1a15bb162e057358c",
+      "knowledge/knowledge-map.md": "4fbd9a72fdab09c076c25e79a467cffcccfd6db1bf7649f997e7aca818001efb"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Uptime 局限、Cloudflare Health Checks、Notifications、139/Webhook/Bark 和总结的说明；保留作者对套餐和通知方式的观察。",
+      "source_and_inference": "Pro 套餐、检查数量、通知类型和延迟标为文章当时背景；未补写未保留的界面/配置，也未把 Cloudflare 原生监控写成真实页面体验的替代。",
+      "knowledge_organization": "并入 WordPress 可用性监控页，与 204 探活和前端故障排查连续，避免重复创建监控页。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-availability-monitoring-and-frontend-incident.md",
+      "backup": "runtime/tasks/task-20261223-102/backups/wordpress-availability-monitoring-and-frontend-incident.md",
+      "sha256": "cf33c47f10826ea64af5fd26e9e8b1667a2e76e739277756661376b3be20a716"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-102/backups/knowledge-map.md",
+      "sha256": "37c19e624ceb2de69ad3fb9c8a285f977815ae6774f154860bb6b178da63a0e9"
+    }
+  ]
+}

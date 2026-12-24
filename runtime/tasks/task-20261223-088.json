@@ -1,0 +1,81 @@
+{
+  "task_id": "task-20261223-088",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:28:40+08:00",
+  "updated_at": "2026-12-23T16:29:30+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13504《WordPress多活架构(简版)在个人博客中的落地方案》",
+  "input": {
+    "post_id": "13504",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress多活架构(简版)在个人博客中的落地方案",
+    "url": "/technology/homedatacenter13504/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与 WordPress 多活架构、缓存和评论同步页面的关系",
+    "按知识组织阶段差异更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "家庭断网导致单节点不可用，促使作者尝试 WordPress 多活/灾备",
+      "多活架构的流量调度、数据同步和写入冲突三类技术难题",
+      "个人博客以读多写少、允许最终一致换取部署简单的取舍",
+      "Cloudflare Tunnel 的多连接器分发、出站连接和全封闭安全边界",
+      "rsync 数据库同步、Syncthing/SCP 的跨境问题及断点续传/重试",
+      "家庭主写节点与 Worker 同时写多节点评论的两种方案及一致性取舍",
+      "Cloudflare APO 边缘 HTML 缓存、自动清理、减重云化、监控告警和静态站点兜底"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/wordpress-performance-optimization.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/wordpress-performance-optimization.md"
+    ],
+    "page_organization": "将较早的多活简版并入 WordPress 性能优化页的多活架构部分，放在第三次调整之前，明确保留阶段差异；不另建重复的多活页面。",
+    "internal_relations": [
+      "WordPress 多活简版 ↔ 第三次多节点调整：同一架构的不同阶段",
+      "WordPress 多活简版 ↔ WordPress 可用性监控：Tunnel、APO 与探活告警"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "Web 应用性能方向补充较早的 WordPress 多活简版、Tunnel/rsync/Worker 评论和 APO 缓冲架构，并更新文章计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_69": true,
+      "map_count_69_69": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "43aba4c910511ffbcfa0840be504e21b55e1d005169cfc2b326a3416a725a4b0",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-performance-optimization.md": "196ed088b767f54d3c9b2be7c4be43a3683d5f417b933edbe5a42e884456cc20",
+      "knowledge/knowledge-map.md": "1416555a028b22bab02f811cc3a572d4822b93d77abfc80c533b86bcf1f73810"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对多活难题、Cloudflare Tunnel、rsync、主写节点、Worker 评论、APO、减重云化、监控和静态兜底的说明；保留个人博客弱一致取舍。",
+      "source_and_inference": "将 APO 价格、套餐、Tunnel 网络模式和跨境链路判断标为文章当时背景；未补写未保留的脚本/仓库，也未把多活简版写成企业级高可用方案。",
+      "knowledge_organization": "并入 WordPress 性能优化页，按时间阶段放在第三次调整之前，保留原有缓存、CDN、APO 和静态导出内容。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/wordpress-performance-optimization.md",
+      "backup": "runtime/tasks/task-20261223-088/backups/wordpress-performance-optimization.md",
+      "sha256": "335e04856b80ba714779d6a678aa1ffbd8b9a8602a2c0a28f36f40a2f1075bd4"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-088/backups/knowledge-map.md",
+      "sha256": "54f5d5d84ce72e56ec3633affe0c57635cb747f580b21ee5cbe653895cb52bea"
+    }
+  ]
+}

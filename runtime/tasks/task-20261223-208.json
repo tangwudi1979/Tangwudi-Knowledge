@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-208",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:23:38+08:00",
+  "updated_at": "2026-12-23T22:23:52+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 7812《使用docker基于bitwarden搭建自己的密码管理系统》",
+  "input": {
+    "post_id": "7812",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker基于bitwarden搭建自己的密码管理系统",
+    "url": "/technology/docker7812/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Vaultwarden 作为 Bitwarden 兼容自建密码管理的定位",
+      "Docker 数据目录、域名发布、账号/主密码和语言设置",
+      "Chrome/macOS 密码导入、CSV 格式和明文导出文件边界",
+      "Chrome 扩展、自托管 URL、URI 匹配、自动填充和解锁频率",
+      "iOS/iPadOS 系统密码管理替换、macOS 客户端限制",
+      "Send、密码生成器和多实例高可用同步边界"
+    ],
+    "created_files": [
+      "knowledge/pages/vaultwarden-password-manager.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Vaultwarden 密码管理页面，聚焦 Docker/客户端/导入和高可用；与 Cryptgeon Send、NPM 和 Passkey 页面形成账号/密码主题。",
+    "internal_relations": [
+      "Vaultwarden ↔ Cryptgeon：Send/阅后即焚替代",
+      "Vaultwarden ↔ NPM：自托管服务的反向代理/HTTPS",
+      "Vaultwarden ↔ Passkey：密码库与设备信任根"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Vaultwarden 密码管理、客户端、导入和高可用边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_132": true,
+      "map_count_132_132": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "849ef9567266b65322e6214d687deec375a4eb1a70d685824f76b46e6540b469",
+    "knowledge_file_sha256": {
+      "knowledge/pages/vaultwarden-password-manager.md": "6b5d49081ac1a8ddc1232b7b3eedc952392cbe15fdf81b293b9be7a4293cb64c",
+      "knowledge/index.md": "7d1959c5eb878dd559dcb82f8d93ebdb50f46795e054ae010460ff88542c33a2",
+      "knowledge/knowledge-map.md": "e7157c48cd33a54dbabe0cd2bdd4f4b0870183f99c40ce14f68c0d377f25986c"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Vaultwarden 部署、账号/主密码、导入、扩展/iOS 客户端、Send 和高可用边界的说明；保留版本/界面背景。",
+      "source_and_inference": "未补写未保留的 Docker 命令/截图；未把多实例负载均衡写成无需同步，也未忽略密码库高敏感性和明文导出风险。",
+      "knowledge_organization": "新建 Vaultwarden 页面，与 Cryptgeon、NPM 和 Passkey 页面形成账号/密码主题。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-208/backups/index.md",
+      "sha256": "91cbfb8e239c77b9e02251f65733e4786667106e7330a7d6a124c3e68d4c7cbf"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-208/backups/knowledge-map.md",
+      "sha256": "aaa8b62a80a5299aba9e58a798740e388a2ebf5fab0e0656c9c2d5adaf6a2456"
+    }
+  ]
+}

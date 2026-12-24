@@ -1,0 +1,91 @@
+{
+  "task_id": "task-20261223-080",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T16:18:22+08:00",
+  "updated_at": "2026-12-23T16:19:39+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 13618《AI时代个人博客的价值重构（一）：成为可信知识锚点》",
+  "input": {
+    "post_id": "13618",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "AI时代个人博客的价值重构（一）：成为可信知识锚点",
+    "url": "/technology/homedatacenter13618/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与个人数字人格、知识索引和博客价值页面关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "AI 时代个人博客的处境：信息传播价值受 AI 冲击，但通用答案不能覆盖所有知识需求",
+      "作者归纳的 AI 五类局限：原创来源、真实体验、时效与动态理解、专业深度与实践边界、认知水平镜像效应",
+      "个人博客五项核心特质：独特视角、情感与故事、持续更新、深度分析与跨界融合、高维认知引导",
+      "可信知识锚点的定义与三项构成：来源明确、真实依据与独立判断、长期积累与持续修正",
+      "可信知识锚点对人类读者、AI 知识来源和互联网知识多样性的意义及收录边界"
+    ],
+    "created_files": [
+      "knowledge/pages/personal-blog-trusted-knowledge-anchor.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/personal-blog-trusted-knowledge-anchor.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md",
+      "knowledge/pages/personal-digital-persona-and-ai-readable-blog.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/personal-digital-persona-and-ai-readable-blog.md"
+    ],
+    "page_organization": "新建个人博客可信知识锚点页面，承载 AI 时代博客价值理论；与“个人数字人格”形成系列前后篇关系，与轻量级知识索引和 AI 使用层次页面建立不同层面的关联，不把 AI 局限写成完整评测。",
+    "internal_relations": [
+      "个人博客可信知识锚点 ↔ 个人数字人格：系列前篇与后篇",
+      "个人博客可信知识锚点 ↔ 轻量级知识索引：价值来源与内容组织",
+      "个人博客可信知识锚点 ↔ AI 使用层次：AI 能力边界与人类判断"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "个人知识工程与语义组织方向新增个人博客可信知识锚点主题，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_64": true,
+      "map_count_64_64": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "e1afbf89f54d86cf3c170f3531aeadebd97f037eb4c1f0c3868314792c90c966",
+    "knowledge_file_sha256": {
+      "knowledge/pages/personal-blog-trusted-knowledge-anchor.md": "ca1839184d23c7b49cc387d7b76d4787d4aa38b5042683bf7083c5f795608c20",
+      "knowledge/index.md": "8ec0a040e494911363bfaf7b75553175aafec35a8f403f7f0bfc03236dc1f469",
+      "knowledge/knowledge-map.md": "bdc77f2cd7b21af52cb6c3c99e1a4a8c20fdafcb7b3d3c1187bac11b34853ce0",
+      "knowledge/pages/personal-digital-persona-and-ai-readable-blog.md": "edd3536a95a0a8c8d537520472af7318c1ccff79cdbf015c5893d56a47b1be2f"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对博客危机、AI 五类局限、五项核心特质、可信知识锚点定义与意义、结语的论述；保留作者的价值判断和概念限定。",
+      "source_and_inference": "明确“可信知识锚点”是作者的概括性说法而非学术概念；未补充 AI 能力评测、传播统计或外部研究，也未把公开内容写成必然被 AI 收录。",
+      "knowledge_organization": "新页面与个人数字人格、轻量级知识索引、AI 使用层次形成清晰层次关系，避免把价值理论塞入 AI 理解或技术索引页面。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-080/backups/index.md",
+      "sha256": "1f2aae9da605096372d3a0cad662eb6d4269489bc7bbc48a868f2b94d6e1ca88"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-080/backups/knowledge-map.md",
+      "sha256": "25b671b60eb1c18da3b836e1ca3ad9ef4dcba2101d42c351eb19ca9d55ee44a9"
+    },
+    {
+      "original": "knowledge/pages/personal-digital-persona-and-ai-readable-blog.md",
+      "backup": "runtime/tasks/task-20261223-080/backups/personal-digital-persona-and-ai-readable-blog.md",
+      "sha256": "d1ee9f30e001fb76840da1848d95916bc2c063db26f27336ce3400f94e768881"
+    }
+  ]
+}

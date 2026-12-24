@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-154",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:21:15+08:00",
+  "updated_at": "2026-12-23T21:21:25+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12266《谈谈Safari浏览器中的”欺骗性网站警告”功能》",
+  "input": {
+    "post_id": "12266",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "谈谈Safari浏览器中的”欺骗性网站警告”功能",
+    "url": "/technology/skill12266/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Safari 欺骗性网站警告的功能和外部安全浏览数据库",
+      "中国大陆/香港地区安全浏览提供商差异的时间背景",
+      "Google Safe Browsing Lookup API 与 Update API 的 URL/哈希查询和隐私差异",
+      "安全库误判、地区策略和用户信任对开关决策的影响",
+      "关闭警告的安全收益/隐私取舍边界"
+    ],
+    "created_files": [
+      "knowledge/pages/safari-deceptive-website-warning.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Safari 安全警告页面，聚焦浏览器安全浏览、隐私和地区提供商；与跨境访问、页面生命周期和个人建站页面形成网络环境关联。",
+    "internal_relations": [
+      "Safari 安全警告 ↔ 跨境访问：地区安全浏览服务商和网络治理",
+      "Safari 安全警告 ↔ Web 页面生命周期：页面加载前的浏览器安全拦截"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Safari 安全浏览、地区提供商和隐私边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_108": true,
+      "map_count_108_108": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b971f06f880a04a2858f1c2d8aed470780e1e23b5a618ac312d3fb08af46e4f1",
+    "knowledge_file_sha256": {
+      "knowledge/pages/safari-deceptive-website-warning.md": "2c533ccbd41be77db0fa918323d1dd98792832ce49bc1c724b4bcc118fcd6a73",
+      "knowledge/index.md": "09304115fcbc0a26e5350da516e1656397180890e5e6acecd005c9bc3840ba75",
+      "knowledge/knowledge-map.md": "68b07c4cee2ba301137cbe60787c2fe726c1eab7019b67feb5e8eef269cbada8"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 Safari 警告、地区安全浏览、Lookup/Update API、隐私和开关取舍的说明；保留作者对腾讯/Google 的时间背景观察。",
+      "source_and_inference": "未把作者对服务商的主观评价写成已核实事实；未提供关闭警告的操作建议，也未补写官方文档内容。",
+      "knowledge_organization": "新建浏览器安全警告页，与跨境访问、页面生命周期和个人建站页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-154/backups/index.md",
+      "sha256": "643cbcd8a4e5c2d89766792e47aaa897364f2e91c806257372081357fb3d5a56"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-154/backups/knowledge-map.md",
+      "sha256": "c2bca8b5e00b3bf7d122b36d7bc19de8c96079864b9ee51b43729a6fa092f4b0"
+    }
+  ]
+}

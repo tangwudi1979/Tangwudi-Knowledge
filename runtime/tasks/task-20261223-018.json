@@ -1,0 +1,77 @@
+{
+  "task_id": "task-20261223-018",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:31:54+08:00",
+  "updated_at": "2026-12-23T09:32:29+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14755《佛教理论系统梳理（三）：如果一切皆由因缘而生，那么“存在”究竟是什么？》",
+  "input": {
+    "post_id": "14755",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "佛教理论系统梳理（三）：如果一切皆由因缘而生，那么“存在”究竟是什么？",
+    "url": "/technology/cognition14755/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-018/backups/index.md",
+      "sha256": "17f4caa89b9906db43de7c80fa5ee660214870a953c037ec508239eb4b4303af"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-018/backups/knowledge-map.md",
+      "sha256": "d52f779eb489c8d6c28b7196bcd6eb4c52df749127b1cb1fcb154cdc1de54315"
+    }
+  ],
+  "planned_changes": [
+    "新建缘起性空哲学页面",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "从属性、部分与核心追问“存在”的论证路径",
+      "佛教“自性”概念与日常“自己的性质”的区别",
+      "缘起、无自性、空与虚无的区分",
+      "色空关系及缘起性空的一体两面",
+      "存在作为依条件展开的过程"
+    ],
+    "created_files": [
+      "knowledge/pages/dependent-origination-and-emptiness.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "文章围绕“缘起性空如何理解存在”形成一个独立哲学概念页面，不把自性、缘起、空等术语拆成碎片页面。",
+    "internal_relations": [],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "新增认知、文化与社会理解方向，记录佛教存在论的概念性梳理。",
+    "checks": {
+      "page_exists": true,
+      "front_matter_title": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_24": true
+    },
+    "input_record_sha256": "a13b582a3303886fa5f78ccb528a74772124584c1ae7ed4dd5f108c987ba0080",
+    "knowledge_file_sha256": {
+      "knowledge/pages/dependent-origination-and-emptiness.md": "ef9b4ade288d46c9e838df71c06b72120cd910ed23009431e0f00d90906c2356",
+      "knowledge/index.md": "88fc76923e50b5d0afa2d082b0617b95a59efae3c5f857ad4922dfc35b3ef062",
+      "knowledge/knowledge-map.md": "9af3e1dbc35487cba6467ccb8bbd0047f2f83f093340068d50aed075c6cd4a9a"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对自性、缘起、空、色空和缘起性空的论证，未改写为作者未表达的宗派结论。",
+      "source_and_inference": "保留作者概念性梳理和未附学术文献的边界；未将现代语言解释当作原典定论。",
+      "knowledge_organization": "页面主题独立，暂未强行建立跨文章关联。",
+      "engineering_integrity": "模板结构、来源、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-130",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T20:13:02+08:00",
+  "updated_at": "2026-12-23T20:13:24+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 12665《WordPress聊天机器人插件”AI Engine”的功能探索及内置工具的研究》",
+  "input": {
+    "post_id": "12665",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "WordPress聊天机器人插件”AI Engine”的功能探索及内置工具的研究",
+    "url": "/technology/homedatacenter12665/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "AI Engine 在 WordPress 中的聊天机器人、内容生成、图像、Playground 和标题/摘要功能",
+      "Environments for AI 与 Default Environments 的 API Key、Endpoint、部署名称和模型版本配置",
+      "Azure OpenAI 网络可达性、部署名匹配和模型能力差异",
+      "Chatbots 的模式、模型、阈值、外观、函数/短代码/主题和 Site-Wide Chatbot 成本风险",
+      "Dashboard 模块、Content/Images/Playground 工具和文章标题/摘要的 Token 消耗边界"
+    ],
+    "created_files": [
+      "knowledge/pages/wordpress-ai-engine.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 WordPress AI Engine 页面，承载插件配置、聊天机器人、内容/图像工具和 API 成本边界；与 WordPress 性能/SEO 页面形成应用层关联。",
+    "internal_relations": [
+      "AI Engine ↔ WordPress 性能：插件功能和 API 调用增加主机/费用开销",
+      "AI Engine ↔ WordPress SEO：AI 标题/摘要与内容生产/搜索展示的分工"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "WordPress 运维与自动化方向新增 AI Engine 插件的模型接入、聊天机器人、内容/图像工具和成本边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_92": true,
+      "map_count_92_92": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "b06cc8dbb01a688cf08cc0b43d405c9927c1034de5ada58694877b994bd5fbfc",
+    "knowledge_file_sha256": {
+      "knowledge/pages/wordpress-ai-engine.md": "0457ba23ed139ba8713821222ff50a7be11e106438228083e3887ddef5bc749d",
+      "knowledge/index.md": "94db22b278691e3230f810e68ac3c0b59e773b73fda9ecbce8f5dc9c09b6f5ba",
+      "knowledge/knowledge-map.md": "ded4e3f8db6ac54802080a570373117c3c5bb249fe956bfd4d93c86e378b9e6d"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 AI Engine 功能、Environments/Default Environments、Chatbots 设置、Site-Wide Chatbot、Dashboard 和 Content/Images/Playground 的说明；保留作者 Azure OpenAI 环境和版本边界。",
+      "source_and_inference": "未补写未保留的界面截图和具体模型参数；未将文章中的功能、费用或模型能力写成当前版本保证。",
+      "knowledge_organization": "新页面聚焦 WordPress AI 插件，与 WordPress 性能、SEO 和本地模型客户端页面形成不同层次，避免与通用 AI 页面重复。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-130/backups/index.md",
+      "sha256": "038db20707dc85e6898f16a435dc366a76f980713ee82d4b2123b1f785cda3ed"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-130/backups/knowledge-map.md",
+      "sha256": "db8d370ecb2acd466b504c7794212b5d60a8f24885f1c14ada2cc9612c4366db"
+    }
+  ]
+}

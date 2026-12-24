@@ -1,0 +1,89 @@
+{
+  "task_id": "task-20261223-016",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T09:29:40+08:00",
+  "updated_at": "2026-12-23T09:30:44+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14797《生命与医学（一）：从细胞到免疫系统——认识人体的防御机制》",
+  "input": {
+    "post_id": "14797",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "生命与医学（一）：从细胞到免疫系统——认识人体的防御机制",
+    "url": "/technology/cognition14797/",
+    "source_version": "v1"
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/hiv-aids-infection-treatment-prevention.md",
+      "backup": "runtime/tasks/task-20261223-016/backups/hiv-aids-infection-treatment-prevention.md",
+      "sha256": "575327ffaa7dc14119a9063744d36e460d93b282ab22d7057170f67964924810"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-016/backups/index.md",
+      "sha256": "5e161a49ffd948b772b9481dfc864417115181686b00665fb7840b7e3e04995c"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-016/backups/knowledge-map.md",
+      "sha256": "b9fac1d9f296a2ecbff612bddcc5672781cd838b508264314e5629a51a67cc61"
+    }
+  ],
+  "planned_changes": [
+    "新建人体细胞与免疫防御页面",
+    "为既有 HIV 页面补充相关知识链接",
+    "更新 knowledge/index.md 和 knowledge/knowledge-map.md"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "细胞膜、细胞质、细胞核、分裂与分化的基础关系",
+      "常见细胞类型与功能分工",
+      "细胞自身防御、先天免疫和特异性免疫的三层协作模型",
+      "MHC-I、NK、CD8⁺ T、B/浆细胞和 Treg 的分工与边界",
+      "HIV 与癌症例子说明的免疫失衡和逃逸机制"
+    ],
+    "created_files": [
+      "knowledge/pages/human-cells-and-immune-defense.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/hiv-aids-infection-treatment-prevention.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/hiv-aids-infection-treatment-prevention.md"
+    ],
+    "page_organization": "文章以细胞基础、免疫三层协作和疾病例子形成单一基础页面；不把细胞类型、补体、MHC-I 等拆成碎片页面。",
+    "internal_relations": [
+      "人体细胞与免疫防御 ↔ HIV 与艾滋病：基础免疫机制与具体疾病实践"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "生命科学与医学方向新增细胞与免疫防御基础页面，并补充 HIV 页面的基础关联。",
+    "checks": {
+      "page_exists": true,
+      "front_matter_title": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "index_has_page": true,
+      "map_has_page": true,
+      "page_count_22": true
+    },
+    "input_record_sha256": "461c6bedf99c2caab3976aa71fd8ea4d4d04415d23760d80a4d5f408fce1072b",
+    "knowledge_file_sha256": {
+      "knowledge/pages/human-cells-and-immune-defense.md": "81ef560298f1facb68690c1b0e5b3fe4d235785183a175c6c1d7bcbb379c0993",
+      "knowledge/pages/hiv-aids-infection-treatment-prevention.md": "936a8602d4b724ef991acfd7b3f5ce7a25fb554ba9928450dd79663de8d692b8",
+      "knowledge/index.md": "78a7fc1dc82461161d6c1b52026f47a77e3b7f3765592b6a1fa5516a725ac17f",
+      "knowledge/knowledge-map.md": "ed58bb25d39be3bf8424165e252aab8aae193ff5aa24ab339ead0b9c088a7668"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已对照原文核对细胞结构、细胞类型、三层防御和 HIV/癌症例子；保留“三层防御”与“三道防线”视角差异。",
+      "source_and_inference": "明确区分原文科普与页面归纳；未引入外部医学资料，保留未核实和非医疗建议边界。",
+      "knowledge_organization": "基础免疫页面具有独立价值，与 HIV 页面建立实质关联；未创建碎片页面。",
+      "engineering_integrity": "模板结构、来源 ID/标题/URL、内部链接、index、knowledge-map、任务和状态均已检查。"
+    }
+  }
+}

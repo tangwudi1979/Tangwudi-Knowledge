@@ -1,0 +1,80 @@
+{
+  "task_id": "task-20261223-219",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T22:34:01+08:00",
+  "updated_at": "2026-12-23T22:34:25+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 3408《使用docker搭建基于浏览器的DOS怀旧游戏库》",
+  "input": {
+    "post_id": "3408",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用docker搭建基于浏览器的DOS怀旧游戏库",
+    "url": "/technology/docker3408/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "oldiy/dosgame-web-docker 镜像内置 42 款游戏",
+      "首次不带挂载启动、复制 /app/static/games、重建挂载的正确顺序",
+      "浏览器访问、DOS 游戏键盘/鼠标差异和公网发布",
+      "游戏镜像/ROM 版权与访问控制边界"
+    ],
+    "created_files": [
+      "knowledge/pages/browser-retro-games-emulatorjs.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建浏览器怀旧游戏页面，先承载 DOS 游戏库；后续 2650 EmulatorJS 和 2775 Profile 按键同步继续增量补充。",
+    "internal_relations": [
+      "DOS 游戏库 ↔ EmulatorJS：浏览器怀旧游戏工具",
+      "游戏服务 ↔ 导航页：个人娱乐入口",
+      "游戏镜像/ROM ↔ 版权/访问控制"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 DOS 游戏库、内置资源挂载和版权边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_137": true,
+      "map_count_137_137": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "bcc5a64b90d554fb5c0582c9a3c2c32ce7dc5e85306f6850f9606d126a950106",
+    "knowledge_file_sha256": {
+      "knowledge/pages/browser-retro-games-emulatorjs.md": "dcbbed82f8d5f4687d77150a0194eb3e8727137a3ae5e97f3594f1517ff4b206",
+      "knowledge/index.md": "2bc7c0a0afe3ae95579da925c3a8905710452e153a48bfbd9ed9d8cf8254516e",
+      "knowledge/knowledge-map.md": "c9f106cb2332bd3fba6beceff4f3d5b82717f2c6c137382a506ca45e16e2b263"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 DOS 游戏镜像、内置游戏复制/挂载、访问操作和公网发布的说明；保留命令/镜像时间背景。",
+      "source_and_inference": "未补写未保留的 Docker 命令/截图；未把游戏镜像/ROM 写成无版权风险，也未忽略访问控制。",
+      "knowledge_organization": "新建浏览器怀旧游戏页面，先容纳 DOS 游戏库，后续并入 EmulatorJS/Profile 按键同步。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-219/backups/index.md",
+      "sha256": "73981136344bf191bde18fe745452546105c08f39e8097f2cc0011751311f07b"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-219/backups/knowledge-map.md",
+      "sha256": "1d739f5922e4a38ffbdb3ab8f7f21f7b0f0d4fe6e17fa86acc868cdb16b9b28a"
+    }
+  ]
+}

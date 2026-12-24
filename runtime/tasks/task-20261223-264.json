@@ -1,0 +1,79 @@
+{
+  "task_id": "task-20261223-264",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T23:44:39+08:00",
+  "updated_at": "2026-12-23T23:44:39+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 299《debian系列 系统常规初始化步骤整理》",
+  "input": {
+    "post_id": "299",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "debian系列 系统常规初始化步骤整理",
+    "url": "/technology/debian299/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Debian mini 镜像初始化顺序",
+      "SSH、root/密码登录和公钥推荐",
+      "Debian 11 interfaces 与 Debian 12 NetworkManager 差异",
+      "DNS、网络工具、apt 源和 Docker 安装边界"
+    ],
+    "created_files": [],
+    "updated_files": [
+      "knowledge/pages/debian-system-operations-and-autostart.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/debian-system-operations-and-autostart.md"
+    ],
+    "page_organization": "在 Debian 系统运维页面补充新系统初始化流程，与开机启动、SSH、SMB 挂载形成连续运维主题。",
+    "internal_relations": [
+      "系统初始化 ↔ SSH 公钥：初始化后的远程管理",
+      "系统初始化 ↔ Docker：容器运行环境前置",
+      "系统初始化 ↔ Debian 11/12 差异：网络配置边界"
+    ],
+    "index_updated": false,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "既有 Debian 运维页面补充系统初始化，并更新文章计数和自托管领域来源。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_158": true,
+      "map_count_257_158": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "e9c120049f10e42ecfcdcbe6d76bcfe58173d60398dc606a5020c52f7c844eb1",
+    "knowledge_file_sha256": {
+      "knowledge/pages/debian-system-operations-and-autostart.md": "32aa8dfc656a41897f07f0ae4e94952f47c02ee2bf856d85771b0888956e991d",
+      "knowledge/knowledge-map.md": "7d1e97627c9cf2eadd5bfaa28d617ca37a6a11e0d1e0c72b26caa09a7b113736"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 vim、SSH、时区、hostname、Debian 11/12 网络、DNS、网络/DNS 工具、apt 源和 Docker 安装的说明；未补写未保留的命令和配置文本。",
+      "source_and_inference": "明确区分 Debian 11/12 网络配置和临时/永久修改，未把作者使用密码登录的习惯写成安全建议。",
+      "knowledge_organization": "将系统初始化并入 Debian 运维页面，避免拆成重复 Debian 文章。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-264/backups/knowledge-map.md",
+      "sha256": "e7a95e9b01eb2668f6fc979a9d3c488de3c6ffd1aa4317a6470f1acf14de0bf2"
+    },
+    {
+      "original": "knowledge/pages/debian-system-operations-and-autostart.md",
+      "backup": "runtime/tasks/task-20261223-264/backups/debian-system-operations-and-autostart.md",
+      "sha256": "71d1c2c847ee8f9e180f0ae24612629c59817acc9e10654ec587b4c1a3644f5f"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "task_id": "task-20261223-180",
+  "task_type": "ingest",
+  "created_at": "2026-12-23T21:40:02+08:00",
+  "updated_at": "2026-12-23T21:40:13+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 11900《使用PVE基于Home Assistant OS打造自己的智能设备管理平台》",
+  "input": {
+    "post_id": "11900",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "使用PVE基于Home Assistant OS打造自己的智能设备管理平台",
+    "url": "/technology/skill11900/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文并评估与相关已有知识页面的关系",
+    "按知识组织原则创建或更新页面",
+    "检查索引、知识地图、来源和内部链接"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "Home Assistant 安装形式比较与 PVE/HA OS 选择",
+      "HA OS qcow2、UEFI/OVMF、磁盘导入、引导顺序和 8123 访问",
+      "首次初始化网络依赖和 IPv6 兼容性经验",
+      "Xiaomi Miot Auto 批量接入小米设备与设备黑白名单",
+      "Terminal & SSH、Samba share 和 configuration.yaml",
+      "HomeKit Bridge 与 HomeKit 设备的方向区别、域选择和自动化场景"
+    ],
+    "created_files": [
+      "knowledge/pages/home-assistant-pve-smart-home.md"
+    ],
+    "updated_files": [
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [],
+    "page_organization": "新建 Home Assistant OS 页面，聚焦 PVE 部署、小米设备接入和 HomeKit 桥接；与 PVE/LXC、家庭网络和家庭数据中心页面形成关联。",
+    "internal_relations": [
+      "Home Assistant ↔ PVE/LXC：家庭虚拟化服务",
+      "Home Assistant ↔ 家庭网络：设备发现、初始化网络和 Samba 共享",
+      "HomeKit Bridge ↔ 苹果生态：跨平台设备接入方向"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "自托管与家庭基础设施方向新增 Home Assistant OS、PVE 部署、小米设备、HomeKit Bridge 和自动化边界，并更新文章和页面计数。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_121": true,
+      "map_count_121_121": true,
+      "index_and_map_cover_all_pages": true
+    },
+    "input_record_sha256": "9be04449837b7470987607f99e56e437b754ba29860fb126b50887ac584f9fa3",
+    "knowledge_file_sha256": {
+      "knowledge/pages/home-assistant-pve-smart-home.md": "4b225219a31c125d44b0475d8cfcbcab299a208e0035432634aa77ea2eda03e8",
+      "knowledge/index.md": "0de3b7ce48c34488089335315d6be24eed5789eda72891b15ad292bfe2758c98",
+      "knowledge/knowledge-map.md": "08126620779c564357f77afdc0718d5e20b86c9bca2e8b2f5ccc64ec8868c285"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对 HA 安装形式、PVE/HA OS、Xiaomi Miot Auto、Samba share、configuration.yaml、HomeKit Bridge 和自动化的说明；保留版本/网络环境边界。",
+      "source_and_inference": "未补写未保留的命令/配置；未把作者初始化网络和 IPv6 经验写成所有环境必须如此，也未混淆 HomeKit Bridge 与 HomeKit 设备方向。",
+      "knowledge_organization": "新建 Home Assistant 页面，与 PVE、家庭网络和家庭数据中心页面形成不同层次。",
+      "engineering_integrity": "已检查页面结构、来源、内部链接、索引、知识地图、备份和任务状态。"
+    }
+  },
+  "backups": [
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20261223-180/backups/index.md",
+      "sha256": "88066a525accf0cd6d3e7273ef730e9a1964a08f2223dbfd31eed60572ceaf11"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20261223-180/backups/knowledge-map.md",
+      "sha256": "f4bcb227797ece6da1ff1032dfeb7183c600cbb54cb67a27174c11274b620262"
+    }
+  ]
+}
