@@ -46,3 +46,7 @@ id_ed25519*
 *.pem
 *.key
 *.p12
+
+# Blog JSON input data (local-only)
+/sources/blog/json/summary-source.json
+/sources/blog/json/summary-index.json
