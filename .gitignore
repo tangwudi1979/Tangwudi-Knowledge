@@ -50,3 +50,6 @@ id_ed25519*
 # Blog JSON input data (local-only)
 /sources/blog/json/summary-source.json
 /sources/blog/json/summary-index.json
+
+# Personal local-only scripts
+/scripts/sync-blog-data.sh
