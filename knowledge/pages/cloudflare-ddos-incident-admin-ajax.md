@@ -72,4 +72,4 @@ Post ID 12771 进一步记录了一个围绕同一类 admin-ajax 入口的持续
 ## 相关知识
 
 - [Cloudflare Free 与 Pro 的取舍：速度、APO、WAF、Bot 与可观测性](./cloudflare-free-vs-pro-tradeoffs.md)：该页比较 Free/Pro 的 WAF、Bot 和日志可见性；本页记录 Free 统计有限背景下的一次 admin-ajax DDoS 事件。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页记录 Tunnel 的传输选择、边缘端口和 Public Hostname 配置边界；本页补充按 URI 路径拆分 admin-ajax 与 TranslatePress 请求的实践。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页记录 Tunnel 的传输选择与边缘入口端口边界；本页承载 Public Hostname URI 路径分流和 admin-ajax/TranslatePress 限流案例。

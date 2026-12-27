@@ -103,6 +103,6 @@ Post ID 12320 从整体上说明请求进入 Cloudflare 边缘后、发往源站
 
 ## 相关知识
 
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 传输和 Public Hostname；本页讨论边缘重定向规则。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页讨论边缘重定向规则。
 - [Cloudflare 精准缓存清除：Cache-Tag、路径前缀与 API](./cloudflare-cache-invalidation-cache-tag-prefix.md)：该页讨论缓存清除；本页讨论重定向规则及后续缓存规则。
 - [Cloudflare CDN、Anycast 与“自选/优选 IP”：加速原理和优化优先级](./cloudflare-cdn-ip-selection.md)：该页讨论 CDN/回源；本页补充边缘规则对请求流向的控制。

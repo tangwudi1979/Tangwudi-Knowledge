@@ -1,7 +1,7 @@
 ---
 title: "WordPress 全站静态化：Simply Static 导出、部署与还原边界"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
@@ -96,3 +96,4 @@ Simply Static 支持本地目录、ZIP 打包和远程部署（FTP、S3、GitHub
 
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页把全站静态导出放在动态生成、缓存和内容交付的整体取舍中；本页展开 Simply Static 的配置、导出和还原边界。
 - [WP-CLI：WordPress 命令行管理与自动化](./wp-cli-wordpress-command-line.md)：该页讨论用 WP-CLI 触发 Simply Static Pro 导出、等待任务完成和后续部署；本页侧重插件界面、URL/路径设置和静态站点还原问题。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页把静态站点兜底放在多节点架构边界中；本页展开 Simply Static 导出和还原。

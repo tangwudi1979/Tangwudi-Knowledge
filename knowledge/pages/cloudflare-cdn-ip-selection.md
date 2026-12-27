@@ -62,6 +62,6 @@ Anycast IP 把同一 IP 地址分配给多个位置的节点，网络根据路�
 ## 相关知识
 
 - [Cloudflare Free 与 Pro 的取舍：速度、APO、WAF、Bot 与可观测性](./cloudflare-free-vs-pro-tradeoffs.md)：该页比较套餐和优化能力；本页从 Anycast、回源和缓存优先级解释国内访问速度。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 传输和 Public Hostname；本页补充 Tunnel 回源在整体 CDN 路径中的位置。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页补充 Tunnel 回源在整体 CDN 路径中的位置。
 - [Cloudflare Worker + R2 + KV：随机图片 API 架构与演进](./cloudflare-edge-random-image-api.md)：该页是 Worker 的具体应用；本页讨论 Worker 在 WordPress 动态缓存中的优化思路。
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页讨论 WordPress 缓存和内容交付；本页补充 Cloudflare 边缘缓存和回源的关系。

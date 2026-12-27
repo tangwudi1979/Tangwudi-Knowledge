@@ -25,8 +25,9 @@ LLM Wiki 是一个以个人已有知识为锚点、持续积累和扩展的知�
 ### 已建立的知识页面
 
 - [WordPress 页面请求处理与性能开销](./pages/wordpress-request-processing-and-performance.md)：WordPress 动态请求的处理链路、性能开销来源，以及内部优化与外部优化的划分。
-- [WordPress 性能优化：缓存复用与内容交付](./pages/wordpress-performance-optimization.md)：OPcache、对象缓存、页面缓存、插件治理，以及 CDN、多活部署和全站静态导出等性能优化与内容交付方式的作用、适用条件和实践边界。
+- [WordPress 性能优化：缓存复用与内容交付](./pages/wordpress-performance-optimization.md)：OPcache、对象缓存、页面缓存、插件治理，以及 CDN、APO、Super Page Cache 和全站静态导出等性能优化与内容交付方式的作用、适用条件和实践边界。
 - [WordPress 多站点与多节点：网络迁移、程序/数据库同步和边界](./pages/wordpress-multisite-and-multinode.md)：区分 Multisite 与多节点，说明旧站点迁移、程序目录/XML 导入、插件兼容、DNS/反代和后续同步方案。
+- [WordPress 多节点架构与演进](./pages/wordpress-multinode-architecture-evolution.md)：记录从单节点灾备、WPvivid/FTP 与 Syncthing、多节点半自动同步，到 Cloudflare Tunnel 双活、读写分离、自动同步探索和控制面/读节点分离的架构演进。
 - [WP-CLI：WordPress 命令行管理与自动化](./pages/wp-cli-wordpress-command-line.md)：WP-CLI 的能力边界、部署方式、常见管理命令，以及用命令行调度静态导出和处理长任务等待的实践研究。
 - [Cloudflare Worker + R2 + KV：随机图片 API 架构与演进](./pages/cloudflare-edge-random-image-api.md)：Worker、R2、KV 的职责与协作、基于文件夹的资源管理、随机图片 API 从 v1.0 到 v3.0 的设计演进及实践状态。
 - [Cloudflare R2 图床：对象存储、PicGo 上传与 Chevereto 迁移](./pages/cloudflare-r2-image-hosting.md)：说明图床/对象存储、R2 免费额度、手动/PicGo/Rclone 方案、访问控制和备份边界。
@@ -139,7 +140,7 @@ LLM Wiki 是一个以个人已有知识为锚点、持续积累和扩展的知�
 - [Cloudflare Free 与 Pro 的取舍：速度、APO、WAF、Bot 与可观测性](./pages/cloudflare-free-vs-pro-tradeoffs.md)：从 TTFB、规则配额、Polish/Mirage、Rocket Loader、APO、托管 WAF、Bot 和日志分析比较 Free/Pro，并说明国内速度和站点类型边界。
 - [Cloudflare Zaraz：第三方脚本的云端加载、迁移与性能边界](./pages/cloudflare-zaraz-third-party-scripts.md)：说明 TBT、Zaraz 模板/触发器、Font Awesome/Umami/AdSense/GA4 迁移、缓存清理、性能结果和适用边界。
 - [Roxy-WI 与 HAProxy：图形化负载均衡管理的部署和取舍](./pages/roxy-wi-haproxy-management.md)：说明 Roxy-WI 功能、Docker/APT 部署、SSH 目标、HAProxy Stats/Logs、rsyslog 配置和作者对 GUI 管理的反思。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./pages/cloudflare-tunnel-transport-quic-http2.md)：比较 QUIC/HTTP2、UDP/TCP 443、长连接、systemd/Docker/config.yml 配置和日志验证。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./pages/cloudflare-tunnel-transport-and-edge-ports.md)：比较 QUIC/HTTP2、UDP/TCP 443、长连接、配置验证，以及非标准边缘端口与 SEO/WAF 边界。
 - [Cloudflare Zero Trust：Tunnel、Connector、Routes 与 Access 访问控制](./pages/cloudflare-zero-trust-access.md)：说明零信任与 VPN、Tunnel/connector/Public Hostname、Routes、Access、OTP/OAuth 和国内使用边界。
 - [Cloudflare 平台与接入路径：边缘网络、橙云、回源方式与 SSL 模式](./pages/cloudflare-platform-and-access-paths.md)：说明边缘网络、橙云、自选 IP/Workers/WARP、公网 IP/Tunnel 回源、端口和 SSL/TLS 模式。
 - [Cloudflare CDN、Anycast 与“自选/优选 IP”：加速原理和优化优先级](./pages/cloudflare-cdn-ip-selection.md)：解释 DNS/CDN/Anycast、国内访问与回源、缓存/Worker/Argo/Tunnel 优化，以及自选 IP 的边界。

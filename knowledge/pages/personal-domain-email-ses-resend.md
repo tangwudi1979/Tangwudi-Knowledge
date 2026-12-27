@@ -90,5 +90,5 @@ Post ID 11562 介绍 Cloudflare 的“电子邮件路由”（Email Routing）�
 ## 相关知识
 
 - [WordPress 邮件机制与多节点发送控制](./wordpress-mail-control-multinode.md)：该页讨论 WordPress 内部邮件发送和节点隔离；本页讨论外部发信服务的域名验证和 SMTP 接入。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Cloudflare 网络服务；本页涉及 Cloudflare DNS 的邮件记录配置边界。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Cloudflare Tunnel 的传输协议与边缘入口端口；本页涉及 Cloudflare DNS 的邮件记录配置边界。
 - [自部署与托管服务的取舍：以 Umami 迁移为例](./self-hosted-vs-managed-service-tradeoffs.md)：该页讨论自建与托管服务的维护成本；本页是邮件服务从自建转向 SES/Resend 的案例。

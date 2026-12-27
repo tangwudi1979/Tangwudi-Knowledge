@@ -1,7 +1,7 @@
 ---
 title: "WordPress 邮件机制与多节点发送控制"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
@@ -83,3 +83,4 @@ updated: 2026-12-23
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录作者的一写两读多节点架构、同步和交付问题；本页把同一节点角色差异用于邮件发送职责隔离，二者共同说明多节点 WordPress 不能只看单节点行为。
 - [WordPress 页面请求处理与性能开销](./wordpress-request-processing-and-performance.md)：该页说明 WordPress 请求内执行 PHP 和业务逻辑；本页说明邮件发送是请求内的同步副作用，并通过节点级拦截避免非主节点承担外部通知。
 - [WordPress 内网管理地址与评论回复链接：多域名环境的 URL 一致性](./wordpress-internal-ip-comment-reply-links.md)：该页记录评论回复链接中的内网地址和 `comment1.tangwudi.com` 邮件链接遗留；本页讨论多节点邮件发送职责隔离，两者分别处理评论 URL 与邮件通知的不同层次。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页说明多节点角色从双活到控制面/读节点分离的演进，为邮件发送职责隔离提供架构背景。

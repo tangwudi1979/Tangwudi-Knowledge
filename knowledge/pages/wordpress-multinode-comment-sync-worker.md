@@ -1,7 +1,7 @@
 ---
 title: "WordPress 多活评论同步：Cloudflare Worker 中转与双写边界"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
@@ -80,3 +80,4 @@ Worker 代码中，作者还做了两个可观测性处理：删除原请求的 
 - [WordPress 内网管理地址与评论回复链接：多域名环境的 URL 一致性](./wordpress-internal-ip-comment-reply-links.md)：该页处理评论链接中的内网地址和域名一致性；本页处理评论请求在多节点之间的写入、ID 和审核状态同步。
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录多活架构、节点角色和 APO/缓存背景；本页展开评论写入路径与 Worker 双写的具体取舍。
 - [WordPress 邮件机制与多节点发送控制](./wordpress-mail-control-multinode.md)：该页讨论多节点邮件通知职责隔离；本页的新评论通知采用 Worker → Flask → Bark 的另一条通知路径。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页说明评论 Worker 双写在整体多节点架构中的位置、节点角色和一致性取舍。

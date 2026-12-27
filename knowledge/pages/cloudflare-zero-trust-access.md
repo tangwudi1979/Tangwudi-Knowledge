@@ -93,7 +93,7 @@ Post ID 6719 介绍用 Cloudflare Tunnel 为无公网 IP/无 443 端口的家庭
 
 ## 相关知识
 
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 传输协议、边缘端口和 URI 路径分流；本页讨论 Tunnel/connector/Access 的整体使用。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页讨论 Tunnel/Connector/Access 的整体使用。
 - [MASQUE 与 WARP：QUIC/HTTP/3 传输、平台配置和 UDP 443 边界](./masque-and-warp.md)：该页讨论 WARP 的传输协议；本页讨论 WARP/My Team 与 Zero Trust Routes 的关系。
 - [Emby 公网影视展示站：Cloudflare Tunnel、Guest 账号与访问体验优化](./emby-public-display-with-cloudflare.md)：该页是 Tunnel 发布和访问体验的具体案例；本页提供 Zero Trust 的通用概念和边界。
 - [个人博客搭建：路线选择、WordPress 基础与 Argon 主题](./personal-blog-setup-and-argon-theme.md)：该页把 Tunnel 作为建站路线之一；本页补充 Zero Trust 的访问控制和路由能力。

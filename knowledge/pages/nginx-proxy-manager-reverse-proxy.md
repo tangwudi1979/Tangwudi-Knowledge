@@ -52,5 +52,5 @@ NPM 的 Advanced 可设置传给后端的 Host、端口等头，覆盖 Details �
 ## 相关知识
 
 - [NginxWebUI：图形化 Nginx 反向代理、负载均衡、Stream 与证书管理](./nginxwebui-graphical-nginx.md)：该页讨论另一种 Nginx 图形化管理；本页讨论 NPM 反代。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 回源；本页补充 NPM 作为本地反代入口。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页补充 NPM 作为本地反代入口。
 - [IT-Tools 自建在线工具箱：Docker 部署、工具分类与公网发布](./it-tools-self-hosted-toolbox.md)：该页是 NPM 可发布的应用案例。

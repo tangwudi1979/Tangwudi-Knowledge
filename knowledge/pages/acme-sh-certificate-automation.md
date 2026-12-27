@@ -69,6 +69,6 @@ Post ID 11472 介绍 OHTTPS 作为证书一站式管理工具：它通过域名 
 
 ## 相关知识
 
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 传输和边缘端口；本页补充 Tunnel 或本地服务证书的自动续期。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议和边缘入口端口；本页补充 Tunnel 或本地服务证书的自动续期。
 - [Debian/Linux 磁盘空间清理：日志、Docker 镜像与 APT 缓存](./debian-disk-space-cleanup.md)：该页讨论主机维护；本页补充证书文件的长期自动更新和部署边界。
 - [自部署与托管服务的取舍：以 Umami 迁移为例](./self-hosted-vs-managed-service-tradeoffs.md)：该页讨论自建服务的长期维护；本页是证书自动化这一具体维护任务。

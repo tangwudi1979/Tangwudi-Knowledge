@@ -39,5 +39,5 @@ IT-Tools 通过 Docker 运行；作者用 `docker run` 启动容器后，通过�
 ## 相关知识
 
 - [Nginx Proxy Manager：Docker 反向代理、证书与高级配置](./nginx-proxy-manager-reverse-proxy.md)：该页讨论反向代理；本页补充 IT-Tools 的发布入口。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 回源；本页把 Tunnel 作为无公网 IP 发布方案。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页把 Tunnel 作为无公网 IP 发布方案。
 - [自建文件分享工具：go-file、Pingvin Share 与轻量级分发边界](./self-hosted-file-sharing-tools.md)：该页讨论文件分享；本页讨论工具集合。

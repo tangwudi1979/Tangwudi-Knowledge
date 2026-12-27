@@ -1,7 +1,7 @@
 ---
 title: "WordPress 内网管理地址与评论回复链接：多域名环境的 URL 一致性"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
@@ -80,3 +80,4 @@ Post ID 11813 补充了 WordPress 多域名访问的配置方法。默认 WordPr
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录作者的一写多读多节点架构和评论写入问题；本页从评论回复链接的 URL 一致性角度补充同一多节点环境下的边界。
 - [WordPress 邮件机制与多节点发送控制](./wordpress-mail-control-multinode.md)：该页讨论多节点 WordPress 的邮件发送职责隔离；本页记录的 `comment1.tangwudi.com` 邮件链接遗留问题说明评论链接、节点写入和邮件通知并非同一层问题。
 - [WordPress 多活评论同步：Cloudflare Worker 中转与双写边界](./wordpress-multinode-comment-sync-worker.md)：该页处理评论请求在多节点之间的写入和 ID 同步；本页处理评论链接中的内网地址、域名一致性和邮件链接遗留，两者属于评论链路的相邻层次。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页说明多节点/多域名环境的架构背景；本页处理评论链接和 URL 一致性。

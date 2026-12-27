@@ -82,4 +82,4 @@ Post ID 3911 记录用已备案云主机 + Cloudflare 实现国外访问国内�
 
 - [个人博客搭建：路线选择、WordPress 基础与 Argon 主题](./personal-blog-setup-and-argon-theme.md)：该页讨论国内/国外建站和备案约束；本页补充备案系统和巡检要求。
 - [静态站点托管：Hexo、GitHub、Cloudflare Pages 与国内 COS/CDN 路线](./static-site-hosting-options.md)：该页讨论国内 COS/CDN 静态托管；本页补充备案前提和页面规范。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 回源；本页对比国内备案/接入商约束。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页对比国内备案/接入商约束。

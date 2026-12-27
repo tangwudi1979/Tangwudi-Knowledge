@@ -1,7 +1,7 @@
 ---
 title: "跨国 VPS 文件同步：rsync 断点续传、目录同步与自动重试"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
@@ -86,3 +86,4 @@ updated: 2026-12-23
 
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录 WordPress 多活架构、数据库导出/rsync/导入和节点角色调整；本页展开 rsync 断点续传、目录同步和脚本重试的具体机制。
 - [跨境访问治理与“白名单”趋势：从协议、路径到主体](./cross-border-access-whitelist-trends.md)：该页讨论跨境访问的协议、路径和主体层限制；本页从文件传输角度记录跨境链路的限速、丢包和不可预测性。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页把 rsync 数据同步放入 WordPress 多节点架构演进；本页展开传输参数和跨境链路。

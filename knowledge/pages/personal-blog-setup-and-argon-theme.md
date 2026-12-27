@@ -141,4 +141,4 @@ Post ID 12252 是作者面向新手的“从无到有”建站原则梳理，强
 - [个人博客的轻量级知识索引体系](./lightweight-blog-knowledge-index.md)：该页讨论博客内容组织和知识索引；本页讨论建站路线与基础设施。
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页讨论 WordPress 性能和缓存；本页补充博客搭建和运维全景。
 - [Cloudflare CDN、Anycast 与“自选/优选 IP”：加速原理和优化优先级](./cloudflare-cdn-ip-selection.md)：该页解释 CDN 加速和回源；本页从建站路线角度讨论 CDN 的取舍。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 传输和回源；本页把 Tunnel 作为家庭/云主机发布方案之一。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页把 Tunnel 作为家庭/云主机发布方案之一。

@@ -131,4 +131,4 @@ IPv4 通常分配单个公网地址，IPv6 则分配一个前缀（作者电信�
 
 - [家庭软路由硬件与固件实践：NanoPi R2S Plus、FriendlyWrt 与 X-WRT 小主机](./home-soft-router-hardware-and-firmware.md)：该页讨论家庭软路由；本页补充 IPv6 入向和专用网关。
 - [OpenWrt 路由与容器部署：旁路由、Docker、PVE 与插件边界](./openwrt-router-and-docker-deployment.md)：该页讨论 OpenWrt 部署；本页补充 OpenWrt+Lucky 的 IPv6 中心化方案。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 回源；本页对比 IPv6 公网入向与 Tunnel/虚拟组网。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 传输协议与边缘入口端口；本页对比 IPv6 公网入向与 Tunnel/虚拟组网。

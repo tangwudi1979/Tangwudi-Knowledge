@@ -182,7 +182,7 @@
 
 当前知识形成十二个方向：Web 应用性能、WordPress 运维与自动化、Cloudflare 边缘应用与架构、声乐与身体觉察、AI 检索与个人知识库、自托管与家庭基础设施、生命科学与医学、Web 页面生命周期与前端架构、知识推断与认知方法、个人知识工程与语义组织，认知、文化与社会理解，以及日常生活与个人实践。
 
-前三个方向属于基础设施与应用技术，WordPress 性能与运维通过全站静态导出、多节点请求与邮件控制建立联系；WordPress 运维方向同时扩展 204 探活、Cloudflare 健康检查、评论 Worker 双写、社交分享与 Cookie 同意、Simply Static 静态化、FontAwesome 本地托管和 AI Engine 插件接入；Cloudflare 方向以随机图片 API 为例讨论边缘组件协作、安全缓存和访问主体评估，并扩展到 API Shield、Cache-Tag/前缀清除、Worker+KV 阅读统计、APO BYPASS、健康检查和 Free/Pro 取舍。
+前三个方向属于基础设施与应用技术，WordPress 性能与运维通过全站静态导出、缓存交付、多站点与多节点运维和邮件控制建立联系；WordPress 运维方向同时扩展 204 探活、Cloudflare 健康检查、评论 Worker 双写、社交分享与 Cookie 同意、Simply Static 静态化、FontAwesome 本地托管和 AI Engine 插件接入；WordPress 多站点与多节点页面保留早期迁移与同步边界，WordPress 多节点架构页面进一步把异地备份、Tunnel 双活、读写分离和控制面/读节点分离整理为独立演进脉络；Cloudflare 方向以随机图片 API 为例讨论边缘组件协作、安全缓存和访问主体评估，并扩展到 API Shield、Cache-Tag/前缀清除、Worker+KV 阅读统计、APO BYPASS、健康检查和 Free/Pro 取舍。
 
 声乐方向围绕表达目的、身体模型、音程/和弦/和声结构、觉察学习和歌曲耐听性与创作制作差异形成个人艺术认识。
 
@@ -200,34 +200,35 @@ Web 页面生命周期方向形成内容模型、页面生成权、浏览器生�
 
 日常生活与个人实践方向从骑行配件经验开始，知识推断与认知方法方向补充了概率思维案例。
 
-现有积累来自二百六十五篇、一百五十九个页面，仍处于早期阶段。
+现有积累来自二百六十五篇、一百六十个页面，仍处于早期阶段。
 
 ### 6.2 知识领域
 
 #### Web 应用性能
 
-**领域概述：** 关注 Web 应用处理请求与交付内容时的性能开销来源、可复用的处理结果，以及不同优化手段的适用条件。当前知识来自 WordPress 的性能优化实践。
+**领域概述：** 关注 Web 应用处理请求与交付内容时的性能开销来源、可复用的处理结果，以及不同优化手段的适用条件。当前知识围绕 WordPress 请求处理、缓存复用、边缘 HTML 缓存和全站静态交付；多站点与多节点同步、部署及架构演进归入 WordPress 运维与自动化。
 
-**知识脉络：** 从一次动态页面请求的处理链路出发，区分 PHP 编译、数据查询与计算、页面生成和内容交付等开销；在应用内部，通过 OPcache、对象缓存和页面缓存复用不同层次的结果，并治理插件带来的复杂度；在应用外部，通过静态资源外置、CDN 和多活部署改善交付。第二次重构记录了腾讯云到 Racknerd 的 VPS 搬家、域名迁移、Tunnel 多 connector 双活和全封闭安全策略；较早的多活简版以 Cloudflare Tunnel 分发、家庭节点主写、rsync 同步数据库、Worker 多点写评论和 APO 边缘 HTML 缓存为核心；后续多节点实践把 Mac mini 退为只写与控制节点，两台 Debian 12 读节点通过数据库导出、rsync 和自动导入提供服务，并暴露了 Docker Desktop/Keychain 不适合无人值守节点、MariaDB 次版本不一致导致 SQL 导入失败等问题。各手段可相互配合，但缓存命中、内容动态性和节点角色边界构成其适用条件。另一篇文章补充了全站静态导出的具体实现，以及导出完成判断对后续自动化流水线的影响；Instant.page 实践进一步补充悬停预加载、缓存/CDN/APO 协同、性能指标和敏感链接边界；Simply Static 实践进一步记录 URL 替换、本地目录/Docker 挂载、兼容性诊断、主题还原和 Font Awesome 边界，FontAwesome 本地托管进一步补充 CSS/webfonts、Code Snippets/wp_head、缓存清理和版本边界；数据变更感知的早期方案用 wp_posts/wp_comments 时间戳和服务化脚本记录自动同步尝试，但文章已标记废弃；Cloudflare 缓存线索进一步区分 APO、旧 Worker 方案和 Super Page Cache，说明本地页面缓存、边缘 HTML 缓存规则与内容更新清理之间的协作。
+**知识脉络：** 从一次动态页面请求的处理链路出发，区分 PHP 编译、数据查询与计算、页面生成和内容交付等开销；在应用内部，通过 OPcache、对象缓存和页面缓存复用不同层次的结果，并治理插件带来的复杂度；在应用外部，通过静态资源外置、CDN、APO/Super Page Cache 改善内容交付；多站点与多节点同步、双活、读写分离和控制面/读节点分离等架构与运维内容分别由 WordPress 多站点与多节点、WordPress 多节点架构与演进页面承载，本领域只保留性能、缓存和交付相关结论。另一篇文章补充了全站静态导出的具体实现，以及导出完成判断对后续自动化流水线的影响；Instant.page 实践进一步补充悬停预加载、缓存/CDN/APO 协同、性能指标和敏感链接边界；Simply Static 实践进一步记录 URL 替换、本地目录/Docker 挂载、兼容性诊断、主题还原和 Font Awesome 边界，FontAwesome 本地托管进一步补充 CSS/webfonts、Code Snippets/wp_head、缓存清理和版本边界；Cloudflare 缓存线索进一步区分 APO、旧 Worker 方案和 Super Page Cache，说明本地页面缓存、边缘 HTML 缓存规则与内容更新清理之间的协作。
 
 **已有知识：**
 
 - [WordPress 页面请求处理与性能开销](./pages/wordpress-request-processing-and-performance.md)：说明 PHP 与 WordPress 动态请求的主要处理环节、开销来源，以及内部和外部优化的划分。
 - [WordPress 性能优化：缓存复用与内容交付](./pages/wordpress-performance-optimization.md)：说明内部缓存和插件治理、外部内容交付手段、全站静态导出，以及根据瓶颈和内容特点进行取舍的原则。
-- [WordPress 多站点与多节点：网络迁移、程序/数据库同步和边界](./pages/wordpress-multisite-and-multinode.md)：区分 Multisite 与多节点，说明旧站点迁移、WPvivid/FTP 从站备份、Syncthing、MariaDB 同步、inotify 和插件兼容边界。
 - [WordPress 全站静态化：Simply Static 导出、部署与还原边界](./pages/wordpress-static-site-generation-simply-static.md)：说明预渲染原理、URL/目录设置、Docker 挂载、兼容性诊断、主题还原、Font Awesome 和自动化边界。
 
-**当前状态：** 由 Post ID `14844` 建立请求处理和优化方法两个页面，Post ID `13517` 补充了全站静态导出与自动化条件，Post ID `13789` 补充了一写两读多节点架构的第三次调整和数据库导入边界，Post ID `13602` 补充 Cloudflare APO 与 Super Page Cache 的边缘 HTML 缓存联动和刷新边界，Post ID `13504` 记录较早的多活简版、Tunnel/rsync/Worker 评论和 APO 缓冲架构，Post ID `13421` 补充 Simply Static 全站静态化、URL/目录配置和还原边界，Post ID `13400` 记录已废弃的数据库时间戳变更感知与自动导出方案，Post ID `13360` 记录腾讯云到 Racknerd 的 VPS 搬家、域名迁移、Tunnel 多 connector 双活、可用性估算和全封闭安全策略，形成三个页面；仍缺少来自更多来源的验证和不同场景的实践对照。
+**当前状态：** 由 Post ID `14844` 建立请求处理和优化方法两个页面，Post ID `13517` 补充全站静态导出与自动化条件，Post ID `13602` 补充 Cloudflare APO 与 Super Page Cache 的边缘 HTML 缓存联动和刷新边界，Post ID `13421` 补充 Simply Static 全站静态化、URL/目录配置和还原边界，Post ID `13504` 提供 APO/边缘缓存的性能背景，形成三个页面；仍缺少来自更多来源的验证和不同场景的实践对照。
 
 #### WordPress 运维与自动化
 
-**领域概述：** 关注 WordPress 管理操作的命令行化、执行环境部署、自动化编排、可用性监控、前端资源故障、服务端出站请求安全、数据库连接稳定性、评论链接一致性和邮件发送控制。当前知识由 WP-CLI、一次前端资源故障、一次 SSRF/Fake-IP 冲突排查、数据库连接错误分析和多节点邮件隔离实践组成。
+**领域概述：** 关注 WordPress 管理操作的命令行化、执行环境部署、自动化编排、多站点与多节点同步、多节点架构演进、可用性监控、前端资源故障、服务端出站请求安全、数据库连接稳定性、评论链接一致性和邮件发送控制。当前知识由 WP-CLI、多站点与多节点同步、多节点架构演进、一次前端资源故障、一次 SSRF/Fake-IP 冲突排查、数据库连接错误分析和多节点邮件隔离实践组成。
 
-**知识脉络：** 一条线索从 WP-CLI 作为 WordPress 命令入口的定位出发，界定能力、限制、部署与长任务自动化；另一条线索从博客监控体系演进到真实用户体验，说明 204 探活、Cloudflare 多区域健康检查仍无法覆盖插件前端资源、浏览器权限和外部网络可达性；第三条线索从插件安装/更新失败出发，分析 WordPress 7.0.3 SSRF 防护如何解析目标 IP，以及家庭透明代理 Fake-IP 返回虚拟地址后，两个系统对同一 IP 的不同解释如何造成误判；数据库连接线索则从 WordPress 配置/插件/PHP 资源和 MariaDB 卡死、Docker I/O、入门级 VPS 资源波动出发，区分恢复操作与用双活架构降低单点风险；第四条线索从默认 wp_mail() 的事件耦合、同步副作用和多节点重复通知出发，说明节点角色与邮件发送职责不匹配时，可用本地常量和 mu-plugin 做部署级隔离；评论链接线索则从内网 IP 管理后台回复评论导致公网访客无法打开链接出发，讨论多域名、多节点环境下的 URL 一致性、wp-config Host 白名单和邮件域名遗留问题；健康检查线索进一步从自定义 200 页面转向 REST API 204 探活接口，并结合 Cloudflare 运行状况检查、Tunnel/WAF 事件和 Webhook/Bark 通知，区分机器探活、回源路径和真实用户体验；文件同步线索则从 SCP 跨境传输中断出发，说明 rsync 的断点续传、目录同步、校验重试和链路不可预测性；评论同步线索则比较跨域、反向代理和 Worker 中转，说明主节点写入、Worker 双写、评论 ID/审核状态和手动同步边界；社交分享线索则比较分享插件、GDPR/CCPA、Cookie 同意和动态分享计数对页面缓存的影响；SEO 线索则比较 Yoast/AIOSEO/Rank Math，说明 Sitemap、Schema、元信息、404/重定向、Instant Indexing 和 SiteLink/排名边界；AI Engine 线索则补充 WordPress 内接入商业模型的聊天机器人、内容/图像工具、站点级聊天和 API 成本边界；多站点/多节点线索则区分 Multisite 网络与多节点同步，记录旧站点迁移、程序目录/XML 导入、插件兼容、WPvivid/FTP 从站备份、Syncthing 同步和 MariaDB 导出/导入边界；上传限制线索则补充 php.ini/.htaccess/Nginx/functions.php/插件和直接上传的适用边界；多语言翻译线索则比较 GTranslate/TranslatePress、CSR/SSR、多语言 SEO 和短期统计观察；致命错误恢复线索则补充插件/主题隔离、debug 日志、恢复邮件和多节点自动更新边界；Tailscale 升级事件则说明固定 IP、灾备探测和 Tunnel 多 connector 的隐式依赖。
+**知识脉络：** 一条线索从 WP-CLI 作为 WordPress 命令入口的定位出发，界定能力、限制、部署与长任务自动化；另一条线索从博客监控体系演进到真实用户体验，说明 204 探活、Cloudflare 多区域健康检查仍无法覆盖插件前端资源、浏览器权限和外部网络可达性；第三条线索从插件安装/更新失败出发，分析 WordPress 7.0.3 SSRF 防护如何解析目标 IP，以及家庭透明代理 Fake-IP 返回虚拟地址后，两个系统对同一 IP 的不同解释如何造成误判；数据库连接线索则从 WordPress 配置/插件/PHP 资源和 MariaDB 卡死、Docker I/O、入门级 VPS 资源波动出发，区分恢复操作与用双活架构降低单点风险；第四条线索从默认 wp_mail() 的事件耦合、同步副作用和多节点重复通知出发，说明节点角色与邮件发送职责不匹配时，可用本地常量和 mu-plugin 做部署级隔离；评论链接线索则从内网 IP 管理后台回复评论导致公网访客无法打开链接出发，讨论多域名、多节点环境下的 URL 一致性、wp-config Host 白名单和邮件域名遗留问题；健康检查线索进一步从自定义 200 页面转向 REST API 204 探活接口，并结合 Cloudflare 运行状况检查、Tunnel/WAF 事件和 Webhook/Bark 通知，区分机器探活、回源路径和真实用户体验；文件同步线索则从 SCP 跨境传输中断出发，说明 rsync 的断点续传、目录同步、校验重试和链路不可预测性；评论同步线索则比较跨域、反向代理和 Worker 中转，说明主节点写入、Worker 双写、评论 ID/审核状态和手动同步边界；社交分享线索则比较分享插件、GDPR/CCPA、Cookie 同意和动态分享计数对页面缓存的影响；SEO 线索则比较 Yoast/AIOSEO/Rank Math，说明 Sitemap、Schema、元信息、404/重定向、Instant Indexing 和 SiteLink/排名边界；AI Engine 线索则补充 WordPress 内接入商业模型的聊天机器人、内容/图像工具、站点级聊天和 API 成本边界；多站点/多节点线索则区分 Multisite 网络与多节点同步，记录旧站点迁移、程序目录/XML 导入、插件兼容、WPvivid/FTP 从站备份、Syncthing 同步和 MariaDB 导出/导入边界；WordPress 多节点架构演进线索则把单节点灾备、WPvivid/FTP 与 Syncthing、Cloudflare Tunnel 双活、读写分离、自动同步探索和第三次控制面/读节点分离串联起来，明确历史方案、废弃方案与当前架构的边界；上传限制线索则补充 php.ini/.htaccess/Nginx/functions.php/插件和直接上传的适用边界；多语言翻译线索则比较 GTranslate/TranslatePress、CSR/SSR、多语言 SEO 和短期统计观察；致命错误恢复线索则补充插件/主题隔离、debug 日志、恢复邮件和多节点自动更新边界；Tailscale 升级事件则说明固定 IP、灾备探测和 Tunnel 多 connector 的隐式依赖。
 
 **已有知识：**
 
 - [WP-CLI：WordPress 命令行管理与自动化](./pages/wp-cli-wordpress-command-line.md)：说明 WP-CLI 的能力与限制、宿主机或容器内直接部署与官方镜像部署、常见命令管理的资源，以及静态导出自动化的插件条件和任务等待策略。
+- [WordPress 多节点架构与演进](./pages/wordpress-multinode-architecture-evolution.md)：串联单节点灾备、WPvivid/FTP 与 Syncthing、Cloudflare Tunnel 双活、读写分离、已废弃自动同步探索和控制面/读节点分离。
+- [WordPress 多站点与多节点：网络迁移、程序/数据库同步和边界](./pages/wordpress-multisite-and-multinode.md)：区分 Multisite 与多节点，说明旧站点迁移、WPvivid/FTP 从站备份、Syncthing、MariaDB 同步、inotify 和插件兼容边界。
 - [WordPress 可用性监控与前端故障排查：服务正常不等于页面可用](./pages/wordpress-availability-monitoring-and-frontend-incident.md)：说明监控体系、蜂窝网络故障、WP Editor.md 内网资源根因、CDN 恢复验证及真实用户体验测试边界。
 - [WGCloud 运维监控：主机、进程、端口、Docker、数据源和告警功能](./pages/wgcloud-ops-monitoring.md)：梳理 Java/数据库、server/agent 部署、主机/进程/端口/日志/文件/Docker/数据/接口/PING/SNMP/FTP、巡检、指令下发、告警和免费额度边界。
 - [WordPress SSRF 防护与 Fake-IP 冲突：一次联网请求失败排查](./pages/wordpress-ssrf-and-fake-ip.md)：说明 WordPress 7.0.3 SSRF 检查、Fake-IP 映射机制、冲突根因、修复方案和安全边界。
@@ -243,7 +244,7 @@ Web 页面生命周期方向形成内容模型、页面生成权、浏览器生�
 - [WordPress 多语言翻译与 SEO：GTranslate、TranslatePress 与索引边界](./pages/wordpress-multilingual-translation-seo.md)：比较静态/动态翻译、GTranslate/TranslatePress、CSR/SSR、多语言 SEO 和短期统计观察。
 - [WordPress 致命错误恢复：插件/主题定位、debug 日志与多节点自动更新边界](./pages/wordpress-fatal-error-recovery.md)：说明后台不可用时的目录隔离/重启、debug 日志、恢复邮件和多节点自动更新风险。
 
-**当前状态：** 初始积累阶段，由 Post ID `13517`、`14823`、`14641`、`14059`、`13700`、`13762`、`13534`、`13256`、`12799`、`13475`、`13434`、`13292`、`12865`、`12665`、`12466`、`12413`、`12311`、`12211`、`12174`、`11813`、`8423` 贡献十五个页面；尚未形成完整的 WordPress 监控、故障排查和运维体系，SSRF/Fake-IP、邮件隔离和数据库连接分析也受特定版本、节点架构、VPS 环境和家庭网络限制。
+**当前状态：** 初始积累阶段，由 Post ID `13517`、`14823`、`14641`、`14059`、`13700`、`13762`、`13534`、`13256`、`12799`、`13475`、`13434`、`13292`、`12865`、`12665`、`12466`、`12413`、`12311`、`12211`、`12174`、`13360`、`13504`、`13400`、`13789`、`11813`、`8423` 贡献十七个页面；尚未形成完整的 WordPress 监控、故障排查和运维体系，SSRF/Fake-IP、邮件隔离和数据库连接分析也受特定版本、节点架构、VPS 环境和家庭网络限制。
 
 #### Cloudflare 边缘应用与架构
 
@@ -276,7 +277,7 @@ Web 页面生命周期方向形成内容模型、页面生成权、浏览器生�
 - [Cloudflare Worker + KV 文章阅读统计：云端计数、前端展示与主题适配](./pages/cloudflare-worker-kv-reading-stats.md)：说明 Worker/KV 计数、PHP slug、首页/详情页展示、无刷新加载、主题适配和统计准确性边界。
 - [Cloudflare Free 与 Pro 的取舍：速度、APO、WAF、Bot 与可观测性](./pages/cloudflare-free-vs-pro-tradeoffs.md)：说明 TTFB、规则配额、Polish/Mirage、Rocket Loader、APO、WAF、Bot、日志和站点类型升级建议。
 - [Cloudflare Zaraz：第三方脚本的云端加载、迁移与性能边界](./pages/cloudflare-zaraz-third-party-scripts.md)：说明 TBT、Zaraz 模板/触发器、Font Awesome/Umami/AdSense/GA4 迁移、缓存清理和性能边界。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./pages/cloudflare-tunnel-transport-quic-http2.md)：说明 QUIC/HTTP2 差异、UDP/TCP 443、长连接、配置、日志验证和 Public Hostname URI 路径分流。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./pages/cloudflare-tunnel-transport-and-edge-ports.md)：说明 QUIC/HTTP2 差异、UDP/TCP 443、长连接、配置验证、非标准边缘端口及 SEO/WAF 边界。
 - [Cloudflare Zero Trust：Tunnel、Connector、Routes 与 Access 访问控制](./pages/cloudflare-zero-trust-access.md)：说明零信任与 VPN、Tunnel/connector/Public Hostname 无公网 IP 建站、Routes、Access、OTP/OAuth、主备故障接管和国内使用边界。
 - [Cloudflare CDN、Anycast 与“自选/优选 IP”：加速原理和优化优先级](./pages/cloudflare-cdn-ip-selection.md)：说明 DNS/CDN/Anycast、国内访问与回源、缓存/Worker/Argo/Tunnel 优化和自选 IP 边界。
 - [Cloudflare 流量规则：请求处理顺序、缓存规则与重定向](./pages/cloudflare-traffic-rules-and-cache.md)：说明整体流量序列、重定向规则、Cache Rules 的请求匹配/缓存资格/TTL、WordPress 分层策略和缓存验证。
@@ -551,7 +552,7 @@ Web 页面生命周期方向形成内容模型、页面生成权、浏览器生�
 ### 6.3 跨领域关联
 
 - **WordPress 运维自动化与 Web 应用静态交付。** [WP-CLI：WordPress 命令行管理与自动化](./pages/wp-cli-wordpress-command-line.md)记录通过 WP-CLI 调用 Simply Static Pro 导出静态站，并在任务完成后继续 Git 同步或部署的思路；[WordPress 性能优化：缓存复用与内容交付](./pages/wordpress-performance-optimization.md)把全站静态导出放在动态生成、缓存复用和静态交付的取舍中，并说明其依赖插件和站点条件。两者的实际联系是：WP-CLI 提供触发与编排长任务的运维入口，静态导出把内容转换为可直接交付的文件；该实践目前仍是作者研究中的自动化路径，不能据此认定所有 WordPress 站点都适合全站静态化。
-- **WordPress 多节点架构与 AI 知识索引。** [WordPress 性能优化：缓存复用与内容交付](./pages/wordpress-performance-optimization.md)记录作者博客采用一写两读的多节点部署以及数据库、上传文件和缓存的同步问题；[博客知识库实践：AI Search 接入、索引维护与个人知识库决策](./pages/blog-ai-knowledge-base-practice.md)说明若自建向量索引会增加跨节点同步负担，托管式共享 AI Search 因此成为备选，而后续索引仍受 WordPress 站点地图、反向代理协议和安全规则影响。两者的联系是同一博客架构同时影响性能设计与知识库选型；它是架构层面的实际关联，不代表 AI Search 是 WordPress 性能优化手段。
+- **WordPress 多节点架构与 AI 知识索引。** [WordPress 多节点架构与演进](./pages/wordpress-multinode-architecture-evolution.md)记录作者博客采用一写两读的多节点部署，以及数据库导出、rsync、评论 Worker 双写和节点间一致性问题；[博客知识库实践：AI Search 接入、索引维护与个人知识库决策](./pages/blog-ai-knowledge-base-practice.md)说明若自建向量索引会增加跨节点同步负担，托管式共享 AI Search 因此成为备选，而后续索引仍受 WordPress 站点地图、反向代理协议和安全规则影响。两者的联系是同一博客架构同时影响多节点运维设计与知识库选型；它是架构层面的实际关联，不代表 AI Search 属于该多节点架构本身。
 - **边缘图片 API 与 AI 知识库的公开接口治理。** [边缘图片 API 的访问控制与缓存策略](./pages/edge-image-api-access-control-and-caching.md)记录随机图片 API 面对爬虫、滥用、KV 限流、WAF 和 DDoS 的措施；[AI 知识库的对外供给：接口、Agent 接入与访问治理](./pages/ai-knowledge-access-mcp-public-endpoints.md)记录 Public Endpoint、CORS 授权主机、MCP、文本块暴露和查询成本。两者都是公开 API 的访问治理案例，可对照保护对象与消耗资源：前者保护图片服务和配额，后者保护检索内容、生成资源和知识库额度；技术手段相似，但风险与成本边界不同。
 
 - **Web 服务端请求链路与浏览器页面生命周期。** [WordPress 页面请求处理与性能开销](./pages/wordpress-request-processing-and-performance.md)说明服务器接收请求、执行 PHP、加载 WordPress、生成 HTML 并交付；[Web 页面生命周期：从完整加载到持续运行的应用](./pages/web-page-lifecycle-from-full-reload-to-spa.md)说明 HTML 到达浏览器后，完整加载、AJAX/PJAX 局部更新和 SPA 如何管理运行环境与资源。两者的实际联系是同一 Web 访问在服务端交付与客户端运行两个阶段的衔接；它们处理不同生命周期，不能互相替代。

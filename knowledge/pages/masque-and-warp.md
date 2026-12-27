@@ -79,5 +79,5 @@ WARP 的连接与使用方式：
 ## 相关知识
 
 - [跨境访问治理与“白名单”趋势：从协议、路径到主体](./cross-border-access-whitelist-trends.md)：该页从协议/路径/主体层分析跨境访问稳定性；本页补充 MASQUE/WARP 的协议和端口层案例。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 的 QUIC/HTTP2 选择；本页讨论 WARP 的 MASQUE/QUIC 传输。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 的 QUIC/HTTP2 传输选择与边缘入口端口；本页讨论 WARP 的 MASQUE/QUIC 传输。
 - [家庭软路由硬件与固件实践：NanoPi R2S Plus、FriendlyWrt 与 X-WRT 小主机](./home-soft-router-hardware-and-firmware.md)：该页记录家庭网络设备和路由实践；本页补充终端/客户端协议层的网络可达性边界。

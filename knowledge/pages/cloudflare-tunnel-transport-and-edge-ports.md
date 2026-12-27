@@ -1,12 +1,12 @@
 ---
-title: "Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性"
+title: "Cloudflare Tunnel：传输协议与边缘入口端口"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
 
-文章比较 Cloudflare Tunnel 的两种传输协议：默认的 QUIC 和可选的 HTTP/2。QUIC 基于 UDP，具备更快握手、TLS 1.3、流级多路复用、丢包恢复和连接迁移，适合正常网络和高性能场景；HTTP/2 基于 TCP/443，流量形态更接近普通 HTTPS，在 UDP 受限或长连接易受干扰的网络中可能更稳定，但仍有 TCP 队头阻塞、握手较慢和连接迁移性差等限制。文章说明可通过 `cloudflared` 的 `--protocol http2`/`auto`、Docker 参数或配置文件启用 HTTP/2，并查看日志确认连接协议。本页是作者在特定网络环境下的传输选择分析，不把所有网络都归结为 HTTP/2 更优。
+本页讨论 Cloudflare Tunnel 的连接与入口边界，分为两个相邻但不同层次的主题：一是 cloudflared 与 Cloudflare 边缘之间的传输协议选择，包括默认 QUIC、可选 HTTP/2、UDP/TCP 443、长连接稳定性及配置验证；二是客户端访问 Cloudflare 边缘时的非标准入口端口，以及 Tunnel 将这些端口转发到本地服务后带来的多端口 URL、SEO、爬虫访问和 WAF 端口限制问题。传输协议关注隧道连接本身，边缘入口端口关注站点在 Cloudflare 边缘的入口暴露，两者共同构成 Tunnel 的连接与入口边界，但不是同一个网络层次的技术机制。本页不负责 Public Hostname 的 URI 路径分流；相关路径分流与 admin-ajax 限流案例由 [WordPress admin-ajax.php 遭受大规模 DDoS：Cloudflare、内网 WAF 与源站分层](./cloudflare-ddos-incident-admin-ajax.md) 承载。
 
 ## 详细内容
 
@@ -54,10 +54,6 @@ HTTP/2 基于 TCP，支持多请求/响应共享一个连接、头部压缩和�
 
 该行为可能随 Cloudflare 产品变化；文章中“访问 8443/2053/2083/2087/2096 可判断 Tunnel 或传统回源”的方法只是作者的初步观察，不是可靠的安全检测或长期保证。具体 WAF 规则、端口列表和产品行为需以当前官方文档为准。
 
-### 按 URI 路径拆分 Public Hostname
-
-Post ID 12771 补充了 Tunnel 的一个路径分流用法：在同一个子域名下，带具体 URI 路径的 Public Hostname 可以与不带路径的默认规则共存，序列号更小的规则优先。作者据此把正常博客页面、`/wp-admin/admin-ajax.php` 和 TranslatePress 的 AJAX 路径分别路由到内网的不同站点，再按站点设置不同的频率限制。这个用法依赖 Cloudflare Tunnel 的 Public Hostname 路径匹配和规则顺序，文章中的端口、阈值和“攻击已被限制”的描述都属于作者当时的配置与观察，不能当作通用保证；如果不使用长亭雷池，Nginx 等支持站点级限速的反向代理也可承担分流后的限流职责。
-
 ## 关键认识
 
 - QUIC 基于 UDP，优势是快握手、TLS 1.3、流级多路复用、抗丢包和连接迁移；HTTP/2 基于 TCP/443，流量更接近普通 HTTPS，兼容性更好。
@@ -67,17 +63,18 @@ Post ID 12771 补充了 Tunnel 的一个路径分流用法：在同一个子域�
 - 网络传输选择不改变 Cloudflare Tunnel 的服务条款和合规边界，不能把技术配置当作绕过限制的保证。
 - Cloudflare Tunnel 可能把边缘 8443/2053/2083/2087/2096 等端口的请求也转发到本地服务，造成多端口重复 URL、SEO 和额外流量问题；传统公网回源通常因源站未监听而超时。
 - 可用 WAF 的 `cf.edge.server_port` 等字段限制非 80/443 端口，并注意规则顺序；该行为和其他 cf.* 参数可能随产品变化，需以当前文档验证。
-- Public Hostname 可以用 URI 路径把同一域名下的不同请求分流到内网不同服务；具体路径、序列号和限速阈值需要结合实际环境验证。
 
 ## 来源与依据
 
 - 个人原始文章：**《从 QUIC 到 HTTP2：打造更隐秘与稳定的Cloudflare Tunnel方案》**，WordPress Post ID `12925`，原文 URL：`/technology/homedatacenter12925/`。本页依据原文对 QUIC/HTTP2 特性、默认协议、非正常网络、长连接、配置方式和日志验证的说明整理。
 - 个人原始文章：**《Cloudflare Tunnel建站的潜在隐患:非标准端口及对SEO的影响》**，WordPress Post ID `12829`，原文 URL：`/technology/homedatacenter12829/`。本页依据原文对 Tunnel/公网回源比较、边缘非标准端口、SEO 影响、WAF 端口规则和其他 cf.* 参数的说明整理。
-- 个人原始文章：**《破解WordPress AJAX的防护难题：利用Cloudflare Tunnel实现网站正常访问与攻击流量的”分流”防护》**，WordPress Post ID `12771`，原文 URL：`/technology/homedatacenter12771/`。本页依据原文对 Public Hostname URI 路径、规则优先级和按路径分流到内网限速站点的说明整理。
-- 性质与范围：文章是作者在特定网络环境和 Cloudflare Tunnel 版本下的实践与判断，不是 Cloudflare 官方协议文档；当前输入未保留完整配置和截图，本页未补写或开展外部核实。
+- 性质与范围：文章是作者在特定网络环境和 Cloudflare Tunnel 版本下的实践与判断，不是 Cloudflare 官方协议文档；当前输入未保留完整配置和截图，本页未补写或开展外部核实。本页负责 Cloudflare Tunnel 的传输协议、长连接和边缘入口端口机制，不负责 Public Hostname 的 URI 路径分流；相关路径分流与 admin-ajax 限流案例由 `cloudflare-ddos-incident-admin-ajax.md` 承载。
 
 ## 相关知识
 
-- [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录作者多活架构和 Cloudflare Tunnel 回源背景；本页说明 Tunnel 的 QUIC/HTTP2 传输选择。
-- [跨境访问治理与“白名单”趋势：从协议、路径到主体](./cross-border-access-whitelist-trends.md)：该页讨论跨境网络协议和路径层限制；本页从 Tunnel 传输协议角度补充 UDP/TCP 与长连接稳定性边界。
-- [WordPress admin-ajax.php 遭受大规模 DDoS：Cloudflare、内网 WAF 与源站分层](./cloudflare-ddos-incident-admin-ajax.md)：该页记录 admin-ajax 攻击和分层防护；本页补充 Tunnel 按 URI 路径分流的具体用法。
+- [Cloudflare Zero Trust：Tunnel、Connector、Routes 与 Access 访问控制](./cloudflare-zero-trust-access.md)：该页说明 Tunnel、Connector、Public Hostname、Routes 与 Access 的整体架构；本页只补充传输协议与边缘入口端口边界。
+- [Cloudflare 平台与接入路径：边缘网络、橙云、回源方式与 SSL 模式](./cloudflare-platform-and-access-paths.md)：该页说明 Tunnel 作为回源方式之一，以及 Origin Rules 的源站端口；本页补充客户端到 Cloudflare 边缘的非标准入口端口，两者层次不同。
+- [WordPress admin-ajax.php 遭受大规模 DDoS：Cloudflare、内网 WAF 与源站分层](./cloudflare-ddos-incident-admin-ajax.md)：该页承载 Public Hostname URI 路径分流、admin-ajax/TranslatePress 限流案例；本页不再重复路径分流内容。
+- [跨境访问治理与“白名单”趋势：从协议、路径到主体](./cross-border-access-whitelist-trends.md)：该页讨论跨境访问的协议与路径层限制；本页从 Tunnel 传输协议角度补充 UDP/TCP 与长连接稳定性边界。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页记录 Tunnel 在 WordPress 多节点架构中的入口与故障切换背景；本页补充 Tunnel 自身的传输协议与边缘入口端口。
+- [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录作者多活架构和 Cloudflare Tunnel 回源背景；本页说明 Tunnel 的传输协议与边缘入口端口选择。

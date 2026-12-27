@@ -62,5 +62,5 @@ Linux 下使用 Docker Compose 的 `docker-compose` 命令；macOS Docker Deskto
 ## 相关知识
 
 - [Telegram Passkey 登录：从短信验证码到设备信任根](./telegram-passkey-login.md)：该页讨论 Telegram 账号登录的 Passkey 与短信依赖；本页讨论群验证机器人和 Bot API 部署。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页说明 Tunnel 的传输和 Public Hostname 配置；本页补充 Tunnel/反向代理承载 Telegram Webhook 的边界。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页说明 Tunnel 的传输协议与边缘入口端口；本页补充 Tunnel/反向代理承载 Telegram Webhook 的边界。
 - [自部署与托管服务的取舍：以 Umami 迁移为例](./self-hosted-vs-managed-service-tradeoffs.md)：该页讨论自建与托管服务的控制、维护和成本取舍；本页是自建群验证机器人的具体案例。

@@ -93,6 +93,6 @@ Origin Rules 的常见配置是：匹配传入请求的 HTTPS/主机名等条件
 ## 相关知识
 
 - [Cloudflare CDN、Anycast 与“自选/优选 IP”：加速原理和优化优先级](./cloudflare-cdn-ip-selection.md)：该页深入解释 Anycast、国内回源和优化优先级；本页补充边缘接入和回源方式的选择。
-- [Cloudflare Tunnel 传输协议：QUIC、HTTP/2 与长连接稳定性](./cloudflare-tunnel-transport-quic-http2.md)：该页讨论 Tunnel 的传输协议和端口；本页把 Tunnel 作为回源方式之一。
+- [Cloudflare Tunnel：传输协议与边缘入口端口](./cloudflare-tunnel-transport-and-edge-ports.md)：该页讨论 Tunnel 的传输协议与边缘入口端口；本页把 Tunnel 作为回源方式之一，并区分公网 IP/Origin Rules 的源站端口与 Cloudflare 边缘入口端口。
 - [Cloudflare Zero Trust：Tunnel、Connector、Routes 与 Access 访问控制](./cloudflare-zero-trust-access.md)：该页讨论 Tunnel/connector 和 Access；本页补充公网 IP 回源与 SSL 模式。
 - [acme.sh 与 ACME 协议：SSL 证书自动申请、验证、部署和续期](./acme-sh-certificate-automation.md)：该页讨论源站证书自动续期；本页讨论 Cloudflare 边缘证书和源站 SSL 模式。

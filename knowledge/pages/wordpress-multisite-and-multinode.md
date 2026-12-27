@@ -1,12 +1,12 @@
 ---
 title: "WordPress 多站点与多节点：网络迁移、程序/数据库同步和边界"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 ## 核心说明
 
-本页整理 WordPress 从单站点扩展到多站点/多节点的两种不同路线。Post ID 12211 记录作者尝试给运行已久的 WordPress 开启多站点网络，发现子目录模式不可用、子域名模式和旧站点配置/插件兼容会带来问题，最终改为新建多站点站点再迁移程序文件和 XML 内容；后续 Post ID 12174 将补充多节点 Syncthing + MariaDB 导出/导入的同步方案。两者都涉及 WordPress 的扩展，但多站点是同一安装承载多个站点，多节点是多个安装之间同步内容和数据库，不能混为一谈。
+本页整理 WordPress 从单站点扩展到多站点/多节点的两种不同路线。Post ID 12211 记录作者尝试给运行已久的 WordPress 开启多站点网络，发现子目录模式不可用、子域名模式和旧站点配置/插件兼容会带来问题，最终改为新建多站点站点再迁移程序文件和 XML 内容；后续 Post ID 12174 将补充多节点 Syncthing + MariaDB 导出/导入的同步方案。两者都涉及 WordPress 的扩展，但多站点是同一安装承载多个站点，多节点是多个安装之间同步内容和数据库，不能混为一谈。本页保留 Multisite 迁移和早期备份/同步的技术细节；多节点架构的阶段演进和决策逻辑见 [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)。
 
 ## 详细内容
 
@@ -104,6 +104,7 @@ Post ID 8423 记录作者因数据库误操作导致博客中断后，决定搭�
 
 ## 相关知识
 
-- [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页讨论 WordPress 多节点架构；本页区分多站点与多节点。
+- [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页讨论缓存、CDN、APO 和静态交付等性能优化；本页保留多站点迁移与早期多节点同步的技术细节。
+- [WordPress 多节点架构与演进](./wordpress-multinode-architecture-evolution.md)：该页串联从单节点灾备到控制面/读节点分离的架构演进；本页保留 Multisite 迁移和早期同步实现。
 - [WordPress 多活评论同步：Cloudflare Worker 中转与双写边界](./wordpress-multinode-comment-sync-worker.md)：该页讨论多节点评论同步；本页讨论多站点网络与迁移。
 - [个人博客搭建：路线选择、WordPress 基础与 Argon 主题](./personal-blog-setup-and-argon-theme.md)：该页讨论 WordPress 基础；本页补充多站点扩展。
