@@ -55,7 +55,7 @@ LLM Wiki 是一个以个人已有知识为锚点、持续积累和扩展的知�
 - [Cloudflare AI Search 与托管式 RAG：能力与边界](./pages/cloudflare-ai-search-managed-rag.md)：托管式 RAG 的摄取、分块、索引、混合检索与生成，AI Search 与 Vectorize 的层次差异，以及 Search/Chat 测试结果和来源边界。
 - [博客知识库实践：AI Search 接入、索引维护与个人知识库决策](./pages/blog-ai-knowledge-base-practice.md)：多节点博客的索引需求、Sitemap/Discover 接入问题、同步状态、摄入成本，以及保留为个人知识库的决策和 R2 备选方向。
 - [AI 知识库的对外供给：接口、Agent 接入与访问治理](./pages/ai-knowledge-access-mcp-public-endpoints.md)：Search、Chat、MCP、Search for Agents 的接入方式，以及公开端点的内容暴露、访问控制和成本治理。
-- [TrinityCore 私服：版本选择与长期维护](./pages/trinitycore-server-version-and-maintenance.md)：3.3.5a 与 master 的选型条件、WLK 的长期游玩特点，以及搭建之后数据库、脚本、寻路和更新维护的主要范围。
+- [TrinityCore 私服：搭建、扩展与长期维护](./pages/trinitycore-server-version-and-maintenance.md)：从 3.3.5a 与 master 的选型、Debian 12/PVE 服务端搭建和 WoWSimpleRegistration 注册入口，到 NPCBot 补丁安装、命令管理、中文名定制及长期维护边界。
 - [Komga 漫画库：需求、选型与部署边界](./pages/komga-comic-library-selection-and-deployment.md)：格式兼容、阅读端、进度同步和文件夹组织需求，Kavita 比较，以及 Docker 与 NAS/SMB 存储条件。
 - [群晖 NAS 数据盘自动休眠：RAID 隔离与定时维护](./pages/synology-hdd-spin-down-and-raid-maintenance.md)：默认 RAID1 唤醒问题、SSD/HDD 分离、mdadm 故障标记、hdparm 休眠、重启差异和每日回同步。
 - [家庭 NAS 存储扩展：QNAP 多盘位方案、硬盘柜与硬盘采购边界](./pages/qnap-nas-storage-expansion.md)：比较直接购买 NAS 与威联通扩展柜方案，说明硬盘采购、USB 扩展、TR-004/TL-D800C 初始化及兼容性边界。
