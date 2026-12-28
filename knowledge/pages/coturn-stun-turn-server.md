@@ -50,7 +50,7 @@ Coturn 支持 IPv4/IPv6，自动检测可获取公网地址；IPv6 场景下，`
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于coturn搭建自己的stun/turn服务器》**，WordPress Post ID `11822`，原文 URL：`/technology/docker11822/`。本页依据原文对 STUN/TURN 原理、Docker 部署、IPv4/IPv6、端口范围、测试、Lucky 客户端和动态 IP/端口边界的说明整理。
+- 个人原始文章：**《使用docker基于coturn搭建自己的stun/turn服务器》**，WordPress Post ID `11822`，原文 URL：`https://blog.tangwudi.com/technology/docker11822/`。本页依据原文对 STUN/TURN 原理、Docker 部署、IPv4/IPv6、端口范围、测试、Lucky 客户端和动态 IP/端口边界的说明整理。
 - 性质与范围：文章是作者在特定腾讯云/家庭宽带、Docker/Coturn 和实验测试环境下的记录；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

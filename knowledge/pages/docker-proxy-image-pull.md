@@ -29,7 +29,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《配置代理解决docker pull命令无法拉取镜像的问题》**，WordPress Post ID `12219`，原文 URL：`/technology/skill12219/`。本页依据原文对 `proxy.conf`、重启 systemd/Docker、环境检查和 proxychains 异常的说明整理。
+- 个人原始文章：**《配置代理解决docker pull命令无法拉取镜像的问题》**，WordPress Post ID `12219`，原文 URL：`https://blog.tangwudi.com/technology/skill12219/`。本页依据原文对 `proxy.conf`、重启 systemd/Docker、环境检查和 proxychains 异常的说明整理。
 - 性质与范围：文章是很短的个人排错记录；当前输入未保留配置原文、命令和输出，本页未补写或外部核实代理工具兼容性。
 
 ## 相关知识

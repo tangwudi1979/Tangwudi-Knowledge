@@ -59,7 +59,7 @@ Kali 默认登录用户名和密码均为 `kali`，`sudo` 也使用同一初始�
 
 ## 来源与依据
 
-- 个人原始文章：**《我的博客安全性评估(上)：测试工具准备篇之Kali Linux安装及初始化》**，WordPress Post ID `13334`，原文 URL：`/technology/homedatacenter13334/`。本页依据原文对 Kali 背景、安装方式比较、PVE 预装 VM 部署、默认登录、SSH/VNC 配置和工具类别的说明整理。
+- 个人原始文章：**《我的博客安全性评估(上)：测试工具准备篇之Kali Linux安装及初始化》**，WordPress Post ID `13334`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13334/`。本页依据原文对 Kali 背景、安装方式比较、PVE 预装 VM 部署、默认登录、SSH/VNC 配置和工具类别的说明整理。
 - 性质与范围：文章是作者在 PVE 和特定 Kali 版本下的实验环境准备记录，不是渗透测试教程或安全评估报告；当前输入未保留完整命令、截图和后续测试结果，本页未开展外部核实，也不提供对第三方系统的测试方法。
 
 ## 相关知识

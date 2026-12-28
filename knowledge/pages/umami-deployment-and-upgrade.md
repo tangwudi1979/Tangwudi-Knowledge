@@ -57,8 +57,8 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于umami的网站流量监测系统》**，WordPress Post ID `1071`，原文 URL：`/technology/docker1071/`。本页依据原文对早期 Docker Compose、SQL 初始化、默认账号、反向代理、网站添加、追踪代码和地区未知优化项的说明整理；文章自身已注明部署部分过时。
-- 个人原始文章：**《umami(2.11.3)详细搭建教程》**，WordPress Post ID `12230`，原文 URL：`/technology/homedatacenter12230/`。本页依据原文对源码/Docker 部署、数据库、配置优化、升级和备份的说明整理。
+- 个人原始文章：**《搭建基于umami的网站流量监测系统》**，WordPress Post ID `1071`，原文 URL：`https://blog.tangwudi.com/technology/docker1071/`。本页依据原文对早期 Docker Compose、SQL 初始化、默认账号、反向代理、网站添加、追踪代码和地区未知优化项的说明整理；文章自身已注明部署部分过时。
+- 个人原始文章：**《umami(2.11.3)详细搭建教程》**，WordPress Post ID `12230`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12230/`。本页依据原文对源码/Docker 部署、数据库、配置优化、升级和备份的说明整理。
 - 性质与范围：文章是作者在特定 Umami 版本、Debian/LXC、MariaDB/PostgreSQL 和 Docker 环境下的实践；当前输入未保留两份文章中的完整配置和命令，本页未补写或外部核实当前版本支持。
 
 ## 相关知识

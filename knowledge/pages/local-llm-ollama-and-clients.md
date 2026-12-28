@@ -111,11 +111,11 @@ Post ID 12586 聚焦 LobeChat 服务端数据库版的部署。作者先区分�
 
 ## 来源与依据
 
-- 个人原始文章：**《在 Mac mini(M4 Pro)上部署 Llama 3.2：通过 Ollama 实现高效运行与跨域访问优化全攻略》**，WordPress Post ID `12726`，原文 URL：`/technology/homedatacenter12726/`。本页依据原文对 M4 Pro/Ollama 部署、Llama 3.2 3B 与 Vision 11B、量化、跨域访问和 macOS 启动方式的说明整理。
-- 个人原始文章：**《打造私有AI：基于Ollama在本地搭建开源大语言模型的详细教程》**，WordPress Post ID `12702`，原文 URL：`/technology/homedatacenter12702/`。本页依据原文对 Ollama 定位、模型、Docker/源码部署、`OLLAMA_HOST`、GGUF/Modelfile、命令行和 LobeChat 接入的说明整理。
-- 个人原始文章：**《解锁Lobechat的全部潜能：从设置到实战的完整攻略》**，WordPress Post ID `12697`，原文 URL：`/technology/homedatacenter12697/`。本页依据原文对 API/第三方 API 供应商、PWA、应用设置、语言模型、系统助手、默认助手、会话、文件和发现/插件功能的说明整理。
-- 个人原始文章：**《开启AI之旅：本地大语言模型UI与大语言模型API供应商的入门详解》**，WordPress Post ID `12677`，原文 URL：`/technology/homedatacenter12677/`。本页依据原文对 LobeChat/ChatGPT Next Web/Chatbot UI、Transformer/GPT/Token、OpenAI/Azure/Gemini/Claude、OhMyGPT 和模型选择的说明整理。
-- 个人原始文章：**《基于开源大语言模型UI框架:Lobechat的详细部署教程》**，WordPress Post ID `12586`，原文 URL：`/technology/docker12586/`。本页依据原文对 LobeChat 本地版/服务端版、PostgreSQL、MinIO、Logto/GitHub、五域名、反向代理、二次部署和基本设置的说明整理。
+- 个人原始文章：**《在 Mac mini(M4 Pro)上部署 Llama 3.2：通过 Ollama 实现高效运行与跨域访问优化全攻略》**，WordPress Post ID `12726`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12726/`。本页依据原文对 M4 Pro/Ollama 部署、Llama 3.2 3B 与 Vision 11B、量化、跨域访问和 macOS 启动方式的说明整理。
+- 个人原始文章：**《打造私有AI：基于Ollama在本地搭建开源大语言模型的详细教程》**，WordPress Post ID `12702`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12702/`。本页依据原文对 Ollama 定位、模型、Docker/源码部署、`OLLAMA_HOST`、GGUF/Modelfile、命令行和 LobeChat 接入的说明整理。
+- 个人原始文章：**《解锁Lobechat的全部潜能：从设置到实战的完整攻略》**，WordPress Post ID `12697`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12697/`。本页依据原文对 API/第三方 API 供应商、PWA、应用设置、语言模型、系统助手、默认助手、会话、文件和发现/插件功能的说明整理。
+- 个人原始文章：**《开启AI之旅：本地大语言模型UI与大语言模型API供应商的入门详解》**，WordPress Post ID `12677`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12677/`。本页依据原文对 LobeChat/ChatGPT Next Web/Chatbot UI、Transformer/GPT/Token、OpenAI/Azure/Gemini/Claude、OhMyGPT 和模型选择的说明整理。
+- 个人原始文章：**《基于开源大语言模型UI框架:Lobechat的详细部署教程》**，WordPress Post ID `12586`，原文 URL：`https://blog.tangwudi.com/technology/docker12586/`。本页依据原文对 LobeChat 本地版/服务端版、PostgreSQL、MinIO、Logto/GitHub、五域名、反向代理、二次部署和基本设置的说明整理。
 - 性质与范围：文章是作者在特定 Mac mini、Ollama 版本、LobeChat 部署和测试任务下的实践；当前输入未保留完整命令和截图，性能数字和 GPU 利用率仅代表作者观察，未开展外部核实。
 
 ## 相关知识

@@ -69,9 +69,9 @@ Post ID 11813 补充了 WordPress 多域名访问的配置方法。默认 WordPr
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 内网 IP 回复评论导致访客无法回复：一场“半成品”的修复折腾记》**，WordPress Post ID `13700`，原文 URL：`/technology/skill13700/`。本页依据原文对多域名/多节点背景、内网评论链接问题、拦截与替换思路、`get_comment_link`/`comment_reply_link`、Argon 主题兼容、部署方式和邮件链接遗留问题的说明整理。
+- 个人原始文章：**《WordPress 内网 IP 回复评论导致访客无法回复：一场“半成品”的修复折腾记》**，WordPress Post ID `13700`，原文 URL：`https://blog.tangwudi.com/technology/skill13700/`。本页依据原文对多域名/多节点背景、内网评论链接问题、拦截与替换思路、`get_comment_link`/`comment_reply_link`、Argon 主题兼容、部署方式和邮件链接遗留问题的说明整理。
 - 性质与范围：文章是作者针对个人多活 WordPress 博客的排障记录，不是通用 WordPress 开发规范；当前摄入输入的代码块未完整保留，且原文对实现位置存在两种表述，本页未补写代码、未核实具体过滤器实现，也未开展外部 WordPress 文档核实。
-- 个人原始文章：**《wordpress支持多域名访问功能简易设置教程》**，WordPress Post ID `11813`，原文 URL：`/technology/skill11813/`。本页依据原文对 wp_options home/siteurl、wp-config/functions.php 常量、Host 白名单、静态资源、Multiple Domain 插件和迁移/多入口边界的说明整理。
+- 个人原始文章：**《wordpress支持多域名访问功能简易设置教程》**，WordPress Post ID `11813`，原文 URL：`https://blog.tangwudi.com/technology/skill11813/`。本页依据原文对 wp_options home/siteurl、wp-config/functions.php 常量、Host 白名单、静态资源、Multiple Domain 插件和迁移/多入口边界的说明整理。
 - 性质与范围：文章是作者在特定 WordPress/反向代理/Tunnel 环境下的配置经验；当前输入未保留完整 PHP 代码/截图，本页未补写或外部核实当前 WordPress 行为。
 
 ## 相关知识

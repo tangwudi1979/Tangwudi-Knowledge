@@ -45,7 +45,7 @@ iOS/iPadOS 客户端可从 App Store 安装，并在系统“密码—密码选�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于bitwarden搭建自己的密码管理系统》**，WordPress Post ID `7812`，原文 URL：`/technology/docker7812/`。本页依据原文对 Vaultwarden 部署、域名发布、账号/主密码、语言、Chrome/macOS 导入、扩展/移动客户端、Send 和高可用边界的说明整理。
+- 个人原始文章：**《使用docker基于bitwarden搭建自己的密码管理系统》**，WordPress Post ID `7812`，原文 URL：`https://blog.tangwudi.com/technology/docker7812/`。本页依据原文对 Vaultwarden 部署、域名发布、账号/主密码、语言、Chrome/macOS 导入、扩展/移动客户端、Send 和高可用边界的说明整理。
 - 性质与范围：文章是作者在特定 Vaultwarden、Docker、浏览器/苹果生态下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

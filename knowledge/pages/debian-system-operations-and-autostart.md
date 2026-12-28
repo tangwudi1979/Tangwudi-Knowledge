@@ -85,11 +85,11 @@ rc.local 是较老的开机加载脚本方式。作者指出 Debian 9 之后默�
 
 ## 来源与依据
 
-- 个人原始文章：**《debian系列 设置命令或脚本开机启动的3种常见方式》**，WordPress Post ID `774`，原文 URL：`/technology/debian774/`。本页依据原文对 systemd service、rc.local、面板守护、DERP/TrinityCore 示例和启动脚本边界的说明整理。
-- 个人原始文章：**《debian系列 配置ssh公钥登录》**，WordPress Post ID `347`，原文 URL：`/technology/debian347/`。本页依据原文对 SSH 认证方式、公私钥生成/上传、权限、`authorized_keys`、sshd 和 `-i` 提醒的说明整理。
-- 个人原始文章：**《debian系列 PVE中的无特权Linux容器挂载SMB共享目录》**，WordPress Post ID `410`，原文 URL：`/technology/debian410/`。本页依据原文对无特权 LXC UID 映射、SMB 挂载报错、PVE 宿主机 cifs 挂载、目录映射和 fstab 边界的说明整理。
-- 个人原始文章：**《debian系列 自动开机挂载SMB》**，WordPress Post ID `359`，原文 URL：`/technology/debian359/`。本页依据原文对 Debian 12 安装 CIFS 组件、验证共享、创建挂载点、mount、无特权 LXC 限制、`/etc/fstab` 和重启检查的说明整理。
-- 个人原始文章：**《debian系列 系统常规初始化步骤整理》**，WordPress Post ID `299`，原文 URL：`/technology/debian299/`。本页依据原文对 vim、SSH、时区、hostname、Debian 11/12 网络、DNS、网络/DNS 工具、apt 源和 Docker 安装的说明整理。
+- 个人原始文章：**《debian系列 设置命令或脚本开机启动的3种常见方式》**，WordPress Post ID `774`，原文 URL：`https://blog.tangwudi.com/technology/debian774/`。本页依据原文对 systemd service、rc.local、面板守护、DERP/TrinityCore 示例和启动脚本边界的说明整理。
+- 个人原始文章：**《debian系列 配置ssh公钥登录》**，WordPress Post ID `347`，原文 URL：`https://blog.tangwudi.com/technology/debian347/`。本页依据原文对 SSH 认证方式、公私钥生成/上传、权限、`authorized_keys`、sshd 和 `-i` 提醒的说明整理。
+- 个人原始文章：**《debian系列 PVE中的无特权Linux容器挂载SMB共享目录》**，WordPress Post ID `410`，原文 URL：`https://blog.tangwudi.com/technology/debian410/`。本页依据原文对无特权 LXC UID 映射、SMB 挂载报错、PVE 宿主机 cifs 挂载、目录映射和 fstab 边界的说明整理。
+- 个人原始文章：**《debian系列 自动开机挂载SMB》**，WordPress Post ID `359`，原文 URL：`https://blog.tangwudi.com/technology/debian359/`。本页依据原文对 Debian 12 安装 CIFS 组件、验证共享、创建挂载点、mount、无特权 LXC 限制、`/etc/fstab` 和重启检查的说明整理。
+- 个人原始文章：**《debian系列 系统常规初始化步骤整理》**，WordPress Post ID `299`，原文 URL：`https://blog.tangwudi.com/technology/debian299/`。本页依据原文对 vim、SSH、时区、hostname、Debian 11/12 网络、DNS、网络/DNS 工具、apt 源和 Docker 安装的说明整理。
 - 性质与范围：文章是作者在 Debian 11、宝塔、DERP、SSH 和家庭 NAS/SMB 环境下的实践；当前输入未保留完整命令和配置文件，本页未补写或外部核实当前系统默认行为。
 
 ## 相关知识

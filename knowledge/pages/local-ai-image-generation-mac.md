@@ -73,8 +73,8 @@ Diffusion Bee 的核心优势是“开箱即用、学习成本低”；功能深
 
 ## 来源与依据
 
-- 个人原始文章：**《Mac上免费的入门级本地AI图像生成工具(下篇)：Draw Things安装及使用教程》**，WordPress Post ID `12805`，原文 URL：`/technology/homedatacenter12805/`。本页依据原文对 Draw Things/Diffusion Bee 对比、模型/界面、脚本、PEFT、gRPC 服务器协助、其他远程算力工具和作者后话的说明整理。
-- 个人原始文章：**《Mac上免费的入门级本地AI图像生成工具(上篇)：Diffusion Bee设置参数详解与实操演示》**，WordPress Post ID `12788`，原文 URL：`/technology/homedatacenter12788/`。本页依据原文对 Diffusion Bee 本地运行、SD/SDXL/ControlNet/LoRA、Text2Image/Image2Image/Inpainting/Upscaler/AI Canvas 和参数边界的说明整理。
+- 个人原始文章：**《Mac上免费的入门级本地AI图像生成工具(下篇)：Draw Things安装及使用教程》**，WordPress Post ID `12805`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12805/`。本页依据原文对 Draw Things/Diffusion Bee 对比、模型/界面、脚本、PEFT、gRPC 服务器协助、其他远程算力工具和作者后话的说明整理。
+- 个人原始文章：**《Mac上免费的入门级本地AI图像生成工具(上篇)：Diffusion Bee设置参数详解与实操演示》**，WordPress Post ID `12788`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12788/`。本页依据原文对 Diffusion Bee 本地运行、SD/SDXL/ControlNet/LoRA、Text2Image/Image2Image/Inpainting/Upscaler/AI Canvas 和参数边界的说明整理。
 - 性质与范围：文章是作者在 Apple M 系列 Mac、Draw Things 和本地模型环境下的入门体验，不是完整图像生成教程、模型评测或性能基准；当前输入未保留完整命令/配置/截图，本页未补写或开展外部核实。
 
 ## 相关知识

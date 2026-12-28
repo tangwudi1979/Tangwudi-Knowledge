@@ -46,7 +46,7 @@ NPM 的 Advanced 可设置传给后端的 Host、端口等头，覆盖 Details �
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于NPM搭建自己的反向代理》**，WordPress Post ID `8875`，原文 URL：`/technology/docker8875/`。本页依据原文对 NPM Docker 部署、初始化、SSL、Forward Hostname/IP 网络模式、Advanced 和 GUI 反代的说明整理。
+- 个人原始文章：**《使用docker基于NPM搭建自己的反向代理》**，WordPress Post ID `8875`，原文 URL：`https://blog.tangwudi.com/technology/docker8875/`。本页依据原文对 NPM Docker 部署、初始化、SSL、Forward Hostname/IP 网络模式、Advanced 和 GUI 反代的说明整理。
 - 性质与范围：文章是作者在特定 Mac mini/Debian、Docker/NPM、域名和证书环境下的实践；当前输入未保留完整命令/截图，本页未补写或外部核实当前项目行为。
 
 ## 相关知识

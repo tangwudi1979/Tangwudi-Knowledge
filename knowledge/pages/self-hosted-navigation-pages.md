@@ -60,9 +60,9 @@ Post ID 6526 介绍用 Docker 部署 Heimdall，作为个人应用导航页，�
 
 ## 来源与依据
 
-- 个人原始文章：**《linux面板系列 使用宝塔linux面板搭建供公众访问的导航页》**，WordPress Post ID `7137`，原文 URL：`/technology/linuxpanel7137/`。本页依据原文对备案巡检、宝塔 Nginx/PHP、站点/SSL、NAS-Nav 模板、图标/链接/切换按钮、页面标题/备案号和 Docker 备选的说明整理。
+- 个人原始文章：**《linux面板系列 使用宝塔linux面板搭建供公众访问的导航页》**，WordPress Post ID `7137`，原文 URL：`https://blog.tangwudi.com/technology/linuxpanel7137/`。本页依据原文对备案巡检、宝塔 Nginx/PHP、站点/SSL、NAS-Nav 模板、图标/链接/切换按钮、页面标题/备案号和 Docker 备选的说明整理。
 - 性质与范围：文章是作者在特定宝塔、Nginx、PHP、模板和备案环境下的实践；当前输入未保留模板源码/截图，本页未补写或外部核实当前备案/模板要求。
-- 个人原始文章：**《使用docker基于Heimdall搭建自己的专属导航页》**，WordPress Post ID `6526`，原文 URL：`/technology/docker6526/`。本页依据原文对 Heimdall Docker 部署、中文/管理员、应用添加/固定/排序和公网访问的说明整理。
+- 个人原始文章：**《使用docker基于Heimdall搭建自己的专属导航页》**，WordPress Post ID `6526`，原文 URL：`https://blog.tangwudi.com/technology/docker6526/`。本页依据原文对 Heimdall Docker 部署、中文/管理员、应用添加/固定/排序和公网访问的说明整理。
 - 性质与范围：文章是作者在特定 Docker/Heimdall 和家庭网络环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

@@ -62,7 +62,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于bind9的DNS服务器》**，WordPress Post ID `1050`，原文 URL：`/technology/docker1050/`。本页依据原文对使用场景、`eafxx/bind`、Webmin 参数、转发器、递归范围、DNSSEC 提示、区域和公网发布路线的说明整理。
+- 个人原始文章：**《搭建基于bind9的DNS服务器》**，WordPress Post ID `1050`，原文 URL：`https://blog.tangwudi.com/technology/docker1050/`。本页依据原文对使用场景、`eafxx/bind`、Webmin 参数、转发器、递归范围、DNSSEC 提示、区域和公网发布路线的说明整理。
 - 性质与范围：文章是作者在特定 Docker 镜像、Webmin、内网 DNS 和反向代理环境下的实践；当前输入未保留 Docker 命令、Webmin 截图、DNSSEC 选项名和区域文件，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

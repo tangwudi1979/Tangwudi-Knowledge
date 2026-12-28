@@ -62,9 +62,9 @@ Post ID 11472 介绍 OHTTPS 作为证书一站式管理工具：它通过域名 
 
 ## 来源与依据
 
-- 个人原始文章：**《告别”SSL证书即将过期”的烦恼：acme.sh原理介绍及详细使用教程》**，WordPress Post ID `12627`，原文 URL：`/technology/homedatacenter12627/`。本页依据原文对 ACME、HTTP-01/DNS-01/TLS-ALPN-01、安装、CA、证书文件、申请/部署、Docker 和运维的说明整理。
+- 个人原始文章：**《告别”SSL证书即将过期”的烦恼：acme.sh原理介绍及详细使用教程》**，WordPress Post ID `12627`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12627/`。本页依据原文对 ACME、HTTP-01/DNS-01/TLS-ALPN-01、安装、CA、证书文件、申请/部署、Docker 和运维的说明整理。
 - 性质与范围：文章是作者在特定 Debian/云主机、`acme.sh` 和 DERP 证书场景下的教程；当前输入未保留完整命令、配置和截图，本页未补写或开展外部核实。
-- 个人原始文章：**《SSL证书一站式管理工具OHTTPS使用教程》**，WordPress Post ID `11472`，原文 URL：`/technology/homedatacenter11472/`。本页依据原文对 OHTTPS 域名验证、宝塔/腾讯云 CDN 节点、自动更新、费用和证书限制的说明整理。
+- 个人原始文章：**《SSL证书一站式管理工具OHTTPS使用教程》**，WordPress Post ID `11472`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11472/`。本页依据原文对 OHTTPS 域名验证、宝塔/腾讯云 CDN 节点、自动更新、费用和证书限制的说明整理。
 - 性质与范围：文章是作者在特定 OHTTPS、宝塔、腾讯云 CDN 和证书额度环境下的实践；当前输入未保留完整 API/截图，本页未补写或外部核实当前价格/政策。
 
 ## 相关知识

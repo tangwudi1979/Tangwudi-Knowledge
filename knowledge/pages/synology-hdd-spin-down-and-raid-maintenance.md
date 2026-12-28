@@ -64,5 +64,5 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《群晖NAS HDD数据硬盘自动休眠》**，WordPress Post ID `139`，原文 URL：`/technology/nas139/`。本页依据作者对 RAID1 唤醒问题、mdadm 分离、hdparm 休眠和定时回同步实践的说明整理。
+- 个人原始文章：**《群晖NAS HDD数据硬盘自动休眠》**，WordPress Post ID `139`，原文 URL：`https://blog.tangwudi.com/technology/nas139/`。本页依据作者对 RAID1 唤醒问题、mdadm 分离、hdparm 休眠和定时回同步实践的说明整理。
 - 资料范围：输入中的命令代码块、截图和三个脚本正文未保留；文章未给出其他 DSM 版本、设备型号或外部验证。本页不补写缺失命令，也不将其表述为群晖官方支持方案。

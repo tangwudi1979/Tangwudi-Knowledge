@@ -94,9 +94,9 @@ Post ID 12297 补充了 Emby 的若干进阶功能和运维经验：
 
 ## 来源与依据
 
-- 个人原始文章：**《emby系列 TinyMediaManager 实战指南：从媒体刮削到多版本检测的完整体验》**，WordPress Post ID `13677`，原文 URL：`/technology/emby13677/`。本页依据原文对 Emby/TMM 分工、刮削与 NFO、免费/Pro 对比、客户端预处理、TMM 设置与主界面、外部文件管理限制、重复统计和最终方法论的说明整理。
+- 个人原始文章：**《emby系列 TinyMediaManager 实战指南：从媒体刮削到多版本检测的完整体验》**，WordPress Post ID `13677`，原文 URL：`https://blog.tangwudi.com/technology/emby13677/`。本页依据原文对 Emby/TMM 分工、刮削与 NFO、免费/Pro 对比、客户端预处理、TMM 设置与主界面、外部文件管理限制、重复统计和最终方法论的说明整理。
 - 性质与范围：文章是作者针对个人大规模电影收藏和特定 Emby/TMM 版本的实践记录，不是官方文档或通用媒体库规范；版本功能、免费/Pro 差异、网络环境、重复率和统计数字均具有时间与个人收藏背景，本页未开展外部核实。
-- 个人原始文章：**《emby系列 emby进阶功能不完全指南》**，WordPress Post ID `12297`，原文 URL：`/movie/emby12297/`。本页依据原文对海报图加载、TMDB DNS、Reports 导出、CoverArt、多版本命名和非正片目录的说明整理。
+- 个人原始文章：**《emby系列 emby进阶功能不完全指南》**，WordPress Post ID `12297`，原文 URL：`https://blog.tangwudi.com/movie/emby12297/`。本页依据原文对海报图加载、TMDB DNS、Reports 导出、CoverArt、多版本命名和非正片目录的说明整理。
 - 性质与范围：文章是作者在特定 Emby Server、Windows 虚拟机、NAS/SMB、TMDB 插件和网络环境下的经验；当前输入未保留完整截图和文件夹名称表，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

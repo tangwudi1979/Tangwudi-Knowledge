@@ -8,6 +8,13 @@ The project uses original blog articles as its primary knowledge sources. With t
 
 Rather than simply archiving articles or building a traditional RAG knowledge base, this project focuses on the knowledge behind the documents. It uses original source materials as evidence and continuously develops them into a personal knowledge system.
 
+**Using this repository for your own blog:**
+
+- This repository was originally built around Tangwudi's personal blog.
+- Before using it as the knowledge base for your own blog, set `BLOG_BASE_URL` in `AGENTS.md` (section 2.5) to the public base URL for your blog articles, without a trailing slash.
+- Subsequent ingestion workflows use `BLOG_BASE_URL` automatically; you do not need to edit `workflows/ingest.md`.
+- Changing `BLOG_BASE_URL` does not automatically rewrite existing knowledge pages or source data. The existing knowledge pages, knowledge map, and source data are the original author's personal knowledge assets and should not be treated as your own knowledge data.
+
 ## 2. Key Characteristics
 
 - **Built on Personal Blog Content**: Knowledge is primarily derived from original blog articles, with source references preserved for traceability.

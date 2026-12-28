@@ -65,7 +65,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《Cloudflare Worker + KV：打造 WordPress 云端文章阅读统计》**，WordPress Post ID `13181`，原文 URL：`/technology/homedatacenter13181/`。本页依据原文对本地统计问题、Worker+KV 流程、PHP slug、首页/详情页展示、主题适配、无刷新加载、缓存清理和总结的说明整理。
+- 个人原始文章：**《Cloudflare Worker + KV：打造 WordPress 云端文章阅读统计》**，WordPress Post ID `13181`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13181/`。本页依据原文对本地统计问题、Worker+KV 流程、PHP slug、首页/详情页展示、主题适配、无刷新加载、缓存清理和总结的说明整理。
 - 性质与范围：文章是作者在 Argon 主题、WordPress、Cloudflare Worker/KV 和 APO 环境下的个人实践，不是分析平台或安全规范；当前输入未保留完整 PHP/JS/Worker 代码、路由和截图，本页未补写或开展外部核实。
 
 ## 相关知识

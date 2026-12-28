@@ -72,7 +72,7 @@ Worker 代码中，作者还做了两个可观测性处理：删除原请求的 
 
 ## 来源与依据
 
-- 个人原始文章：**《用 Cloudflare Worker 解决 WordPress 多活架构中的评论同步难题》**，WordPress Post ID `13434`，原文 URL：`/technology/homedatacenter13434/`。本页依据原文对跨域/反代/Worker 三种方案、单点写入、Worker 双写、评论 ID/审核状态、手动同步、Flask Webhook/Bark 通知和第三方评论比较的说明整理。
+- 个人原始文章：**《用 Cloudflare Worker 解决 WordPress 多活架构中的评论同步难题》**，WordPress Post ID `13434`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13434/`。本页依据原文对跨域/反代/Worker 三种方案、单点写入、Worker 双写、评论 ID/审核状态、手动同步、Flask Webhook/Bark 通知和第三方评论比较的说明整理。
 - 性质与范围：文章是作者在特定 Argon 主题、Cloudflare Worker、主从 WordPress 节点和低评论量场景下的实践，不是通用评论架构规范；当前输入未保留完整 Worker、Flask 和 Bark 代码，页面未补写实现，也未开展外部核实。
 
 ## 相关知识

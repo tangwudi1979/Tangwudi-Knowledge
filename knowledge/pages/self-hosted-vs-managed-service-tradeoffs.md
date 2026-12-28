@@ -54,7 +54,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《为什么我从自建 Umami 迁移到 Umami Cloud？ ——兼谈自部署和托管服务的取舍》**，WordPress Post ID `13746`，原文 URL：`/technology/homedatacenter13746/`。本页依据原文对自建 Umami 的升级与资源问题、自建与 Cloud 的八维比较、Cloud 注册与区域选择、追踪脚本、共享链接、数据导出和作者选择理由的说明整理。
+- 个人原始文章：**《为什么我从自建 Umami 迁移到 Umami Cloud？ ——兼谈自部署和托管服务的取舍》**，WordPress Post ID `13746`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13746/`。本页依据原文对自建 Umami 的升级与资源问题、自建与 Cloud 的八维比较、Cloud 注册与区域选择、追踪脚本、共享链接、数据导出和作者选择理由的说明整理。
 - 性质与范围：原文是作者个人迁移经验和比较，不是对 Umami 所有版本或云服务市场的中立评测；版本、免费额度、数据保留期、区域合规和产品功能具有文章发表时的时间背景，本页未开展外部核实，不把作者对“大多数个人博客”的判断写成普遍事实。
 
 ## 相关知识

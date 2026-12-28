@@ -84,11 +84,11 @@ Post ID 6719 介绍用 Cloudflare Tunnel 为无公网 IP/无 443 端口的家庭
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(九) Zero Trust常用功能介绍及多场景使用教程》**，WordPress Post ID `12507`，原文 URL：`/technology/homedatacenter12507/`。本页依据原文对零信任、Tunnel/connector/Public Hostname、Routes、Access、OTP/OAuth 和国内回源边界的说明整理。
+- 个人原始文章：**《cloudflare教程(九) Zero Trust常用功能介绍及多场景使用教程》**，WordPress Post ID `12507`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12507/`。本页依据原文对零信任、Tunnel/connector/Public Hostname、Routes、Access、OTP/OAuth 和国内回源边界的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare Zero Trust、WARP 和家庭数据中心环境下的教程；当前输入未保留完整命令、配置和截图，本页未补写或外部核实当前产品状态。
-- 个人原始文章：**《活用cloudflare tunnel实现wordpress主站点故障时灾备站点自动接管》**，WordPress Post ID `12188`，原文 URL：`/technology/homedatacenter12188/`。本页依据原文对双 Tunnel、Docker connector、Tailscale 探测、loopback、反向代理、进程数量判断和主备切换逻辑的说明整理。
+- 个人原始文章：**《活用cloudflare tunnel实现wordpress主站点故障时灾备站点自动接管》**，WordPress Post ID `12188`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12188/`。本页依据原文对双 Tunnel、Docker connector、Tailscale 探测、loopback、反向代理、进程数量判断和主备切换逻辑的说明整理。
 - 性质与范围：文章是作者在特定家庭数据中心、腾讯云、Cloudflare Tunnel 和 Tailscale 环境下的实践；当前输入未保留完整命令和脚本，本页未补写或外部核实当前产品状态。
-- 个人原始文章：**《通过tunnel技术，让无公网IP的家庭宽带也能白嫖cloudflare实现快速建站(推荐)》**，WordPress Post ID `6719`，原文 URL：`/technology/skill6719/`。本页依据原文对 Zero Trust Free、Tunnel/connector、Public Hostname、内网 URL/Host 和国内访问边界的说明整理。
+- 个人原始文章：**《通过tunnel技术，让无公网IP的家庭宽带也能白嫖cloudflare实现快速建站(推荐)》**，WordPress Post ID `6719`，原文 URL：`https://blog.tangwudi.com/technology/skill6719/`。本页依据原文对 Zero Trust Free、Tunnel/connector、Public Hostname、内网 URL/Host 和国内访问边界的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare Zero Trust、腾讯云/家庭宽带和 Docker 环境下的实践；当前输入未保留完整命令/截图，本页未补写或外部核实当前产品状态。
 
 ## 相关知识

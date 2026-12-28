@@ -60,8 +60,8 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《浅谈如何选择最适合你的NAS》**，WordPress Post ID `602`，原文 URL：`/technology/nas602/`。本页依据原文对 NAS 价值、用户分类、QNAP/Synology、黑群晖、扩展存储、mini 主机、网口/盘位/硬解/RAID 和 All-in-One 的说明整理。
-- 个人原始文章：**《浅谈三种虚拟技术：Virtual Machine、LXC、docker》**，WordPress Post ID `577`，原文 URL：`/technology/homedatacenter577/`。本页依据原文对 VM/LXC/Docker 的虚拟范围、隔离/资源开销、作者 PVE/Mac mini 环境、LXC 特权限制和选择原则的说明整理。
+- 个人原始文章：**《浅谈如何选择最适合你的NAS》**，WordPress Post ID `602`，原文 URL：`https://blog.tangwudi.com/technology/nas602/`。本页依据原文对 NAS 价值、用户分类、QNAP/Synology、黑群晖、扩展存储、mini 主机、网口/盘位/硬解/RAID 和 All-in-One 的说明整理。
+- 个人原始文章：**《浅谈三种虚拟技术：Virtual Machine、LXC、docker》**，WordPress Post ID `577`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter577/`。本页依据原文对 VM/LXC/Docker 的虚拟范围、隔离/资源开销、作者 PVE/Mac mini 环境、LXC 特权限制和选择原则的说明整理。
 - 性质与范围：文章是作者基于多台 NAS、M1 Mac mini、PVE、LXC 和 Docker 的个人实践；当前输入未保留完整拓扑和配置截图，本页未补写具体虚拟化命令或外部性能测试。
 
 ## 相关知识

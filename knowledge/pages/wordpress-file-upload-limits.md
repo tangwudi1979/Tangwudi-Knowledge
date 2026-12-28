@@ -36,7 +36,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 上传文件大小超过php.ini限制问题的解决方案汇总》**，WordPress Post ID `12466`，原文 URL：`/technology/skill12466/`。本页依据原文对 `php.ini`、`.htaccess`、Nginx、`functions.php`、专用插件和直接上传的说明整理。
+- 个人原始文章：**《WordPress 上传文件大小超过php.ini限制问题的解决方案汇总》**，WordPress Post ID `12466`，原文 URL：`https://blog.tangwudi.com/technology/skill12466/`。本页依据原文对 `php.ini`、`.htaccess`、Nginx、`functions.php`、专用插件和直接上传的说明整理。
 - 性质与范围：文章是作者在 WordPress/Docker/Apache 环境下的经验汇总；当前输入未保留完整配置行和截图，本页未补写或外部核实主机当前配置。
 
 ## 相关知识

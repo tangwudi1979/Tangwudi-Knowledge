@@ -56,7 +56,7 @@ Ollama 是典型的 client-server 架构：`ollama serve` 是长期运行的服�
 
 ## 来源与依据
 
-- 个人原始文章：**《让 Embedding 成为基础设施：在 PVE + LXC 中部署独立嵌入服务》**，WordPress Post ID `14126`，原文 URL：`/technology/homedatacenter14126/`。本页依据原文对 embedding 基础设施定位、LXC/Debian/资源配置、Ollama systemd 部署、监听地址、模型目录、client-server 加载和商业 API 边界的说明整理。
+- 个人原始文章：**《让 Embedding 成为基础设施：在 PVE + LXC 中部署独立嵌入服务》**，WordPress Post ID `14126`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14126/`。本页依据原文对 embedding 基础设施定位、LXC/Debian/资源配置、Ollama systemd 部署、监听地址、模型目录、client-server 加载和商业 API 边界的说明整理。
 - 性质与范围：文章是作者在特定家庭服务器和 PVE/LXC 环境中的部署记录，资源规格、模型选择、Ollama 行为和命令细节具有当时环境背景；本页未开展外部产品文档核实，不将个人配置写成通用生产部署规范。
 
 ## 相关知识

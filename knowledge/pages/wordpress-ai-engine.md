@@ -49,7 +49,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress聊天机器人插件”AI Engine”的功能探索及内置工具的研究》**，WordPress Post ID `12665`，原文 URL：`/technology/homedatacenter12665/`。本页依据原文对 AI Engine 功能、Environments/Default Environments、Chatbots 设置、Site-Wide Chatbot、Content/Images/Playground 和文章标题/摘要工具的说明整理。
+- 个人原始文章：**《WordPress聊天机器人插件”AI Engine”的功能探索及内置工具的研究》**，WordPress Post ID `12665`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12665/`。本页依据原文对 AI Engine 功能、Environments/Default Environments、Chatbots 设置、Site-Wide Chatbot、Content/Images/Playground 和文章标题/摘要工具的说明整理。
 - 性质与范围：文章是作者在特定 WordPress、AI Engine 和 Azure OpenAI 环境下的使用记录；当前输入未保留完整界面截图和配置，本页未补写或开展外部核实。
 
 ## 相关知识

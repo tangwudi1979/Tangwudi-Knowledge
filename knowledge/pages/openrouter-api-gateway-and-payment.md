@@ -103,7 +103,7 @@ Activity 页面记录每次调用的模型、时间、Token 数量、费用和�
 
 ## 来源与依据
 
-- 个人原始文章：**《国际认可度极高的 ChatGPT API 中转方案：OpenRouter 全面解析 + 国内支付指南》**，WordPress Post ID `13555`，原文 URL：`/technology/homedatacenter13555/`。本页依据原文对 OpenRouter 定位、平台比较、账户设置、充值方式、Presets、API Key、Provisioning Key、BYOK、Privacy、Activity 和接入场景的说明整理。
+- 个人原始文章：**《国际认可度极高的 ChatGPT API 中转方案：OpenRouter 全面解析 + 国内支付指南》**，WordPress Post ID `13555`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13555/`。本页依据原文对 OpenRouter 定位、平台比较、账户设置、充值方式、Presets、API Key、Provisioning Key、BYOK、Privacy、Activity 和接入场景的说明整理。
 - 性质与范围：文章是作者在特定时间、地区、账户和产品界面下的使用经验，包含支付、公司背景、平台政策和模型价格等外部事实性陈述；本页未开展外部核实，不构成支付、法律、投资或合规建议，也不保证文中渠道、费率和地区可用性当前有效。
 
 ## 相关知识

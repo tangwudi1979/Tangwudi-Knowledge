@@ -68,8 +68,8 @@ MinIO 最小部署只需要 server 端，使用 `public-net` 网络；文章示�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用”All-in-One Video Gallery”插件搭建基于wordpress+minio的简易视频画廊》**，WordPress Post ID `708`，原文 URL：`/technology/docker708/`。本页依据原文对 MinIO 分享背景、插件选择、分类、URL 上传、短代码页面、免费版体验和边界的说明整理。
-- 个人原始文章：**《搭建基于minio的私人COS平台》**，WordPress Post ID `632`，原文 URL：`/technology/docker632/`。本页依据原文对 MinIO 服务端、`public-net`、桶/路径、分享链接、Host/端口、MinIO Client、匿名策略和持久引用的说明整理。
+- 个人原始文章：**《使用”All-in-One Video Gallery”插件搭建基于wordpress+minio的简易视频画廊》**，WordPress Post ID `708`，原文 URL：`https://blog.tangwudi.com/technology/docker708/`。本页依据原文对 MinIO 分享背景、插件选择、分类、URL 上传、短代码页面、免费版体验和边界的说明整理。
+- 个人原始文章：**《搭建基于minio的私人COS平台》**，WordPress Post ID `632`，原文 URL：`https://blog.tangwudi.com/technology/docker632/`。本页依据原文对 MinIO 服务端、`public-net`、桶/路径、分享链接、Host/端口、MinIO Client、匿名策略和持久引用的说明整理。
 - 性质与范围：文章是作者在特定 WordPress、All-in-One Video Gallery、MinIO、Docker 和家庭网络环境下的实践；当前输入未保留完整命令、密钥、短代码、链接和截图，本页未补写具体配置。
 
 ## 相关知识

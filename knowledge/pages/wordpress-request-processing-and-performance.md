@@ -40,7 +40,7 @@ WordPress 的一次动态页面访问涉及 PHP 代码执行、WordPress 启动�
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 性能优化：从请求处理到内容交付》**，WordPress Post ID `14844`，原文 URL：`/technology/homedatacenter14844/`。本页依据原文对 PHP 执行、WordPress 动态请求过程以及内部、外部优化层次的说明整理。
+- 个人原始文章：**《WordPress 性能优化：从请求处理到内容交付》**，WordPress Post ID `14844`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14844/`。本页依据原文对 PHP 执行、WordPress 动态请求过程以及内部、外部优化层次的说明整理。
 
 ## 相关知识
 

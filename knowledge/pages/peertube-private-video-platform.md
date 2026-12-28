@@ -73,8 +73,8 @@ PostgreSQL 部署中，作者特别记录了 `PGDATA` 的目录边界：数据�
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于peertube的私人视频分享平台(上)》**，WordPress Post ID `1328`，原文 URL：`/technology/docker1328/`。本页依据原文对 PostgreSQL/Redis 依赖、`public-net`、Docker run、`PGDATA`、COS/反向代理、登录与 root 密码恢复的说明整理。
-- 个人原始文章：**《搭建基于peertube的私人视频分享平台(下)》**，WordPress Post ID `1732`，原文 URL：`/technology/docker1732/`。本页依据原文对初始化、WebTorrent/HLS、转码、注册/联邦、插件、发布账号/频道、分享嵌入和 Nginx 提示的说明整理。
+- 个人原始文章：**《搭建基于peertube的私人视频分享平台(上)》**，WordPress Post ID `1328`，原文 URL：`https://blog.tangwudi.com/technology/docker1328/`。本页依据原文对 PostgreSQL/Redis 依赖、`public-net`、Docker run、`PGDATA`、COS/反向代理、登录与 root 密码恢复的说明整理。
+- 个人原始文章：**《搭建基于peertube的私人视频分享平台(下)》**，WordPress Post ID `1732`，原文 URL：`https://blog.tangwudi.com/technology/docker1732/`。本页依据原文对初始化、WebTorrent/HLS、转码、注册/联邦、插件、发布账号/频道、分享嵌入和 Nginx 提示的说明整理。
 - 性质与范围：文章是作者在特定 PeerTube、Docker、M1 Mac mini、Nginx 和家庭网络环境下的实践；当前输入未保留完整 Docker 命令、环境变量、界面截图和反向代理代码，本页未补写未出现的部署细节。
 
 ## 相关知识

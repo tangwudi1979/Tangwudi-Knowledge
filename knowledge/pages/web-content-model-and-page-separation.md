@@ -66,7 +66,7 @@ WordPress 引入“文章”和“页面”等内容类型，使内容第一次�
 
 ## 来源与依据
 
-- 个人原始文章：**《Web的形态演化（一）：从页面到内容——WordPress改变了什么？》**，WordPress Post ID `14164`，原文 URL：`/technology/cognition14164/`。本页依据原文对页面集合模型、内容实体、缓存与评论张力、前后端分离及 WordPress 历史位置的论述整理。
+- 个人原始文章：**《Web的形态演化（一）：从页面到内容——WordPress改变了什么？》**，WordPress Post ID `14164`，原文 URL：`https://blog.tangwudi.com/technology/cognition14164/`。本页依据原文对页面集合模型、内容实体、缓存与评论张力、前后端分离及 WordPress 历史位置的论述整理。
 - 性质与范围：原文是作者基于个人建站经历形成的概念性 Web 演进回顾，不是工具教程或性能测试；本页未引入外部 Web 史或框架文档核实，不将文章中的历史叙述写成唯一技术史结论。
 
 ## 相关知识

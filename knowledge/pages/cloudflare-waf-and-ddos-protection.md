@@ -86,9 +86,9 @@ Free 计划 WAF 包含基础规则集（文章列举 SQL 注入、XSS、LFI/RFI�
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(五) DDoS攻击介绍及CF DDoS防护配置教程》**，WordPress Post ID `12344`，原文 URL：`/technology/homedatacenter12344/`。本页依据原文对 DoS/DDoS 类型、防护层次、Cloudflare 安全级别/HTTP DDoS/Bot/速率限制、攻击记录和残余风险的说明整理。
+- 个人原始文章：**《cloudflare教程(五) DDoS攻击介绍及CF DDoS防护配置教程》**，WordPress Post ID `12344`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12344/`。本页依据原文对 DoS/DDoS 类型、防护层次、Cloudflare 安全级别/HTTP DDoS/Bot/速率限制、攻击记录和残余风险的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐和攻击经历下的教程；当前输入未保留完整配置和截图，本页未补写或外部核实当前产品能力。
-- 个人原始文章：**《cloudflare教程(四) CF WAF功能介绍及详细配置教程》**，WordPress Post ID `12336`，原文 URL：`/technology/homedatacenter12336/`。本页依据原文对传统/Cloudflare WAF、Free 计划基础规则、自定义规则/操作、常见规则场景、IP 访问规则和用户代理阻止的说明整理。
+- 个人原始文章：**《cloudflare教程(四) CF WAF功能介绍及详细配置教程》**，WordPress Post ID `12336`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12336/`。本页依据原文对传统/Cloudflare WAF、Free 计划基础规则、自定义规则/操作、常见规则场景、IP 访问规则和用户代理阻止的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐和配置下的教程；当前输入未保留完整规则表达式和截图，本页未补写或外部核实当前产品能力。
 
 ## 相关知识

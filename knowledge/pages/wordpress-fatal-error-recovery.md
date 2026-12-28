@@ -42,7 +42,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《wordpress遭遇”此站点遇到了致命错误”问题的处理方式》**，WordPress Post ID `12311`，原文 URL：`/technology/skill12311/`。本页依据原文对插件/主题升级失败、目录重命名、服务重启、debug 日志、恢复邮件和多节点自动更新的说明整理。
+- 个人原始文章：**《wordpress遭遇”此站点遇到了致命错误”问题的处理方式》**，WordPress Post ID `12311`，原文 URL：`https://blog.tangwudi.com/technology/skill12311/`。本页依据原文对插件/主题升级失败、目录重命名、服务重启、debug 日志、恢复邮件和多节点自动更新的说明整理。
 - 性质与范围：文章是作者在特定 WordPress/Docker/多节点同步环境下的故障处理记录；当前输入未保留完整命令和截图，本页未补写或外部核实当前 WordPress 版本行为。
 
 ## 相关知识

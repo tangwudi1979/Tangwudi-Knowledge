@@ -39,7 +39,7 @@ NginxWebUI 支持添加多台 Nginx 服务器，在一台机器上管理远程�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于nginxWebUI搭建图形化的nginx》**，WordPress Post ID `11904`，原文 URL：`/technology/docker11904/`。本页依据原文对 Docker 预部署、反向代理、Stream、upstream、静态网页、证书、替换文件、远程服务器和适用边界的说明整理。
+- 个人原始文章：**《使用docker基于nginxWebUI搭建图形化的nginx》**，WordPress Post ID `11904`，原文 URL：`https://blog.tangwudi.com/technology/docker11904/`。本页依据原文对 Docker 预部署、反向代理、Stream、upstream、静态网页、证书、替换文件、远程服务器和适用边界的说明整理。
 - 性质与范围：文章是作者在特定 Docker、NginxWebUI 和负载均衡拓扑下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前项目能力。
 
 ## 相关知识

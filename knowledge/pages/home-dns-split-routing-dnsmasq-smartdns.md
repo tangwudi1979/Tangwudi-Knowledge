@@ -112,10 +112,10 @@ Post ID 9943 介绍用 Docker 部署 AdGuard Home，作为本地 DNS 转发器�
 
 ## 来源与依据
 
-- 个人原始文章：**《从 dnsmasq 到 smartdns：打造一个靠谱的家庭 DNS 国内外查询分流系统》**，WordPress Post ID `13412`，原文 URL：`/technology/homedatacenter13412/`。本页依据原文对 DNS 分流目标、dnsmasq/SmartDNS 优劣、部署配置、规则文件、上游协议、多通路兜底和最终架构的说明整理。
-- 个人原始文章：**《dnscrypt-proxy(v2.1.8) 多场景配置指南：从上游部署到下游集成》**，WordPress Post ID `13376`，原文 URL：`/technology/homedatacenter13376/`。本页依据原文对 dnscrypt-proxy 中继定位、部署场景、2.1.8 配置、stamp、DoH/Cloudflare Tunnel 和 AdGuard Home 下游选择的说明整理。
+- 个人原始文章：**《从 dnsmasq 到 smartdns：打造一个靠谱的家庭 DNS 国内外查询分流系统》**，WordPress Post ID `13412`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13412/`。本页依据原文对 DNS 分流目标、dnsmasq/SmartDNS 优劣、部署配置、规则文件、上游协议、多通路兜底和最终架构的说明整理。
+- 个人原始文章：**《dnscrypt-proxy(v2.1.8) 多场景配置指南：从上游部署到下游集成》**，WordPress Post ID `13376`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13376/`。本页依据原文对 dnscrypt-proxy 中继定位、部署场景、2.1.8 配置、stamp、DoH/Cloudflare Tunnel 和 AdGuard Home 下游选择的说明整理。
 - 性质与范围：文章是作者在家庭数据中心、LXC、爱快/AC86U 和特定网络环境下的 DNS 实践，不是 DNS 标准文档或通用网络合规指南；版本、软件包、规则文件、配置命令和网络环境均具有时间背景，当前输入未保留完整配置，本页未开展外部核实。
-- 个人原始文章：**《docker系列 使用docker基于ADguard home搭建自己的无广告、无污染且支持DOH(DOT)的DNS服务器》**，WordPress Post ID `9943`，原文 URL：`/technology/docker9943/`。本页依据原文对 AdGuard Home 部署、上游/后备 DNS、过滤器、国内外分流、DoH/DoT 发布、WAF/证书和客户端配置的说明整理。
+- 个人原始文章：**《docker系列 使用docker基于ADguard home搭建自己的无广告、无污染且支持DOH(DOT)的DNS服务器》**，WordPress Post ID `9943`，原文 URL：`https://blog.tangwudi.com/technology/docker9943/`。本页依据原文对 AdGuard Home 部署、上游/后备 DNS、过滤器、国内外分流、DoH/DoT 发布、WAF/证书和客户端配置的说明整理。
 - 性质与范围：文章是作者在特定 Docker、AdGuard Home、家庭宽带、Cloudflare/腾讯云 CDN 和客户端环境下的实践；当前输入未保留完整配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

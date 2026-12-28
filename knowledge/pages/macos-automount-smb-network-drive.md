@@ -66,7 +66,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《macos开机自动加载SMB分享的网络磁盘》**，WordPress Post ID `165`，原文 URL：`/technology/skill165/`。本页依据作者对 autofs 配置、数据卷路径、SMB 账户和系统升级注意事项的说明整理。
+- 个人原始文章：**《macos开机自动加载SMB分享的网络磁盘》**，WordPress Post ID `165`，原文 URL：`https://blog.tangwudi.com/technology/skill165/`。本页依据作者对 autofs 配置、数据卷路径、SMB 账户和系统升级注意事项的说明整理。
 - 资料范围：输入中的代码块未保留，文章针对特定 macOS 版本和作者环境；本页未引入外部文档验证，也未记录任何实际账号或密码。
 
 ## 相关知识

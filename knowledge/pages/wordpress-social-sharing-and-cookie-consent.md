@@ -60,7 +60,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《使用Sassy Social Share插件为WordPress添加社交分享按钮》**，WordPress Post ID `13292`，原文 URL：`/technology/homedatacenter13292/`。本页依据原文对分享插件比较、GDPR/CCPA 背景、Cookie 同意插件、Sassy Social Share 设置、分享计数器和总结的说明整理。
+- 个人原始文章：**《使用Sassy Social Share插件为WordPress添加社交分享按钮》**，WordPress Post ID `13292`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13292/`。本页依据原文对分享插件比较、GDPR/CCPA 背景、Cookie 同意插件、Sassy Social Share 设置、分享计数器和总结的说明整理。
 - 性质与范围：文章是作者在特定 WordPress 插件版本、个人博客和隐私合规认知下的配置经验，不是法律合规指南或插件评测；插件功能、隐私行为、GDPR/CCPA 解释和性能影响均需按当前版本和实际法规核实，本页未开展外部核实。
 
 ## 相关知识

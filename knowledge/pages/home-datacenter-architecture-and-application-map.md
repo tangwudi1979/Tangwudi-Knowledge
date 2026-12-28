@@ -115,13 +115,13 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建家庭数据中心所涉及到的关键应用介绍》**，WordPress Post ID `792`，原文 URL：`/technology/homedatacenter792/`。本页依据原文对家庭数据中心应用分类、成本原则、Web/数据层、媒体/文件、网络/运维及各组件边界的说明整理。
-- 个人原始文章：**《我的家庭拓扑结构之变迁》**，WordPress Post ID `571`，原文 URL：`/technology/homedatacenter571/`。本页依据原文对 2015/2023 拓扑变化、家庭影院音响升级和长期演进观察的说明整理；原文拓扑图未保留。
-- 个人原始文章：**《家庭数据中心-内部应用访问流程及知识点梳理》**，WordPress Post ID `499`，原文 URL：`/technology/homedatacenter499/`。本页依据原文对公网 IPv4 访问链、三个域名、动态 DNS、CDN 回源、端口映射、反向代理、WAF、负载均衡和备案边界的说明整理。
-- 个人原始文章：**《家庭数据中心-运维工具篇》**，WordPress Post ID `436`，原文 URL：`/technology/homedatacenter436/`。本页依据原文对 CLI/Web、集中/分散运维、Electerm/Termius、浏览器同步、虚拟组网、DBeaver 和 Win 远程运维机的说明整理。
-- 个人原始文章：**《家庭数据中心-软件环境选择篇》**，WordPress Post ID `429`，原文 URL：`/technology/homedatacenter429/`。本页依据原文对 LNMP/Docker、LXC/VM/PVE、Mac mini/PVE 实际环境和反代/WAF/负载均衡链路的说明整理。
-- 个人原始文章：**《家庭数据中心-硬件选择篇》**，WordPress Post ID `417`，原文 URL：`/technology/homedatacenter417/`。本页依据原文对利旧优先、应用/共享存储/公网 IP/动态域名条件、M1 Mac mini、Intel mini、QNAP TS-251+ 和计算/存储合并边界的说明整理。
-- 个人原始文章：**《为什么需要以及如何搭建家庭数据中心？》**，WordPress Post ID `370`，原文 URL：`/technology/homedatacenter370/`。本页依据原文对建设动因、性能/电费/停电边界、云上容灾、Cloudflare 与国内 CDN、备案/双域名、虚拟组网回源和免费内部组件的说明整理。
+- 个人原始文章：**《搭建家庭数据中心所涉及到的关键应用介绍》**，WordPress Post ID `792`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter792/`。本页依据原文对家庭数据中心应用分类、成本原则、Web/数据层、媒体/文件、网络/运维及各组件边界的说明整理。
+- 个人原始文章：**《我的家庭拓扑结构之变迁》**，WordPress Post ID `571`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter571/`。本页依据原文对 2015/2023 拓扑变化、家庭影院音响升级和长期演进观察的说明整理；原文拓扑图未保留。
+- 个人原始文章：**《家庭数据中心-内部应用访问流程及知识点梳理》**，WordPress Post ID `499`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter499/`。本页依据原文对公网 IPv4 访问链、三个域名、动态 DNS、CDN 回源、端口映射、反向代理、WAF、负载均衡和备案边界的说明整理。
+- 个人原始文章：**《家庭数据中心-运维工具篇》**，WordPress Post ID `436`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter436/`。本页依据原文对 CLI/Web、集中/分散运维、Electerm/Termius、浏览器同步、虚拟组网、DBeaver 和 Win 远程运维机的说明整理。
+- 个人原始文章：**《家庭数据中心-软件环境选择篇》**，WordPress Post ID `429`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter429/`。本页依据原文对 LNMP/Docker、LXC/VM/PVE、Mac mini/PVE 实际环境和反代/WAF/负载均衡链路的说明整理。
+- 个人原始文章：**《家庭数据中心-硬件选择篇》**，WordPress Post ID `417`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter417/`。本页依据原文对利旧优先、应用/共享存储/公网 IP/动态域名条件、M1 Mac mini、Intel mini、QNAP TS-251+ 和计算/存储合并边界的说明整理。
+- 个人原始文章：**《为什么需要以及如何搭建家庭数据中心？》**，WordPress Post ID `370`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter370/`。本页依据原文对建设动因、性能/电费/停电边界、云上容灾、Cloudflare 与国内 CDN、备案/双域名、虚拟组网回源和免费内部组件的说明整理。
 - 性质与范围：文章是作者在特定设备、带宽、免费版偏好和长期实践下的应用地图；当前输入未保留完整拓扑和部分应用截图，本页未补写具体部署命令或外部产品比较。
 
 ## 相关知识

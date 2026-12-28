@@ -66,8 +66,8 @@ HTTP/2 基于 TCP，支持多请求/响应共享一个连接、头部压缩和�
 
 ## 来源与依据
 
-- 个人原始文章：**《从 QUIC 到 HTTP2：打造更隐秘与稳定的Cloudflare Tunnel方案》**，WordPress Post ID `12925`，原文 URL：`/technology/homedatacenter12925/`。本页依据原文对 QUIC/HTTP2 特性、默认协议、非正常网络、长连接、配置方式和日志验证的说明整理。
-- 个人原始文章：**《Cloudflare Tunnel建站的潜在隐患:非标准端口及对SEO的影响》**，WordPress Post ID `12829`，原文 URL：`/technology/homedatacenter12829/`。本页依据原文对 Tunnel/公网回源比较、边缘非标准端口、SEO 影响、WAF 端口规则和其他 cf.* 参数的说明整理。
+- 个人原始文章：**《从 QUIC 到 HTTP2：打造更隐秘与稳定的Cloudflare Tunnel方案》**，WordPress Post ID `12925`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12925/`。本页依据原文对 QUIC/HTTP2 特性、默认协议、非正常网络、长连接、配置方式和日志验证的说明整理。
+- 个人原始文章：**《Cloudflare Tunnel建站的潜在隐患:非标准端口及对SEO的影响》**，WordPress Post ID `12829`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12829/`。本页依据原文对 Tunnel/公网回源比较、边缘非标准端口、SEO 影响、WAF 端口规则和其他 cf.* 参数的说明整理。
 - 性质与范围：文章是作者在特定网络环境和 Cloudflare Tunnel 版本下的实践与判断，不是 Cloudflare 官方协议文档；当前输入未保留完整配置和截图，本页未补写或开展外部核实。本页负责 Cloudflare Tunnel 的传输协议、长连接和边缘入口端口机制，不负责 Public Hostname 的 URI 路径分流；相关路径分流与 admin-ajax 限流案例由 `cloudflare-ddos-incident-admin-ajax.md` 承载。
 
 ## 相关知识

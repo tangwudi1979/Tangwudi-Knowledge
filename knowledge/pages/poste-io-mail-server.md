@@ -74,7 +74,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于poste.io的邮件服务器》**，WordPress Post ID `970`，原文 URL：`/technology/docker970/`。本页依据原文对软件选择、端口、SMTP 流程、DNS 认证、邮件评分、Docker、初始化、DKIM/TLS、反向代理和后续建议的说明整理。
+- 个人原始文章：**《搭建基于poste.io的邮件服务器》**，WordPress Post ID `970`，原文 URL：`https://blog.tangwudi.com/technology/docker970/`。本页依据原文对软件选择、端口、SMTP 流程、DNS 认证、邮件评分、Docker、初始化、DKIM/TLS、反向代理和后续建议的说明整理。
 - 性质与范围：文章是作者在家庭宽带、动态公网 IPv4、poste.io Docker 和反向代理环境下的实践；当前输入未保留完整命令、端口表、界面截图和证书参数，本页未补写或保证当前版本行为。
 
 ## 相关知识

@@ -45,7 +45,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《linux面板系列 宝塔面板介绍》**，WordPress Post ID `445`，原文 URL：`/technology/linuxpanel445/`。本页依据原文对 LNMP/LAMP、软件市场、宝塔与 1Panel 比较、堡垒云控、虚拟组网固定 IP、面板菜单和反向代理定位的说明整理。
+- 个人原始文章：**《linux面板系列 宝塔面板介绍》**，WordPress Post ID `445`，原文 URL：`https://blog.tangwudi.com/technology/linuxpanel445/`。本页依据原文对 LNMP/LAMP、软件市场、宝塔与 1Panel 比较、堡垒云控、虚拟组网固定 IP、面板菜单和反向代理定位的说明整理。
 - 性质与范围：文章是作者在特定宝塔/1Panel 版本、家庭数据中心和面板运维习惯下的实践；当前输入未保留完整界面截图和软件版本，本页未补写具体安全加固配置。
 
 ## 相关知识

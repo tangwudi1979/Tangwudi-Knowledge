@@ -67,9 +67,9 @@ Post ID 11910 记录 WGCloud 的部署流程。作者此前使用 Uptime Kuma + 
 
 ## 来源与依据
 
-- 个人原始文章：**《通过wgcloud部署自己的运维监控系统(下)：功能篇》**，WordPress Post ID `11952`，原文 URL：`/technology/homedatacenter11952/`。本页依据原文对主机/进程/端口/日志/文件/Docker/数据/接口/看板/PING/SNMP/FTP/中间件、巡检、指令、告警和资产管理的说明整理。
+- 个人原始文章：**《通过wgcloud部署自己的运维监控系统(下)：功能篇》**，WordPress Post ID `11952`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11952/`。本页依据原文对主机/进程/端口/日志/文件/Docker/数据/接口/看板/PING/SNMP/FTP/中间件、巡检、指令、告警和资产管理的说明整理。
 - 性质与范围：文章是作者在特定 WGCloud 版本和家庭数据中心环境下的使用总结；当前输入未保留完整截图和配置，本页未补写或外部核实当前版本能力。
-- 个人原始文章：**《通过wgcloud部署自己的运维监控系统(上)：搭建篇》**，WordPress Post ID `11910`，原文 URL：`/technology/homedatacenter11910/`。本页依据原文对 Java/数据库、server/agent、application.yml、SQL 初始化、端口、wgToken、守护进程、时间同步和 jar 防篡改的说明整理。
+- 个人原始文章：**《通过wgcloud部署自己的运维监控系统(上)：搭建篇》**，WordPress Post ID `11910`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11910/`。本页依据原文对 Java/数据库、server/agent、application.yml、SQL 初始化、端口、wgToken、守护进程、时间同步和 jar 防篡改的说明整理。
 - 性质与范围：文章是作者在特定 WGCloud 版本、Debian 12、MariaDB 和家庭数据中心环境下的部署记录；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本能力。
 
 ## 相关知识

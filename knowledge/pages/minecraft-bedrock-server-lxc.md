@@ -33,7 +33,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《使用LXC基于Turnkey-gameserver架设我的世界(Minecraft)基岩版服务器》**，WordPress Post ID `2133`，原文 URL：`/technology/docker2133/`。本页依据原文对 TurnKey GameServer CT 模板、LXC 初始化、GUI/命令行安装、`mcb`、gameuser、start/monitor 和 UDP 19132 的说明整理。
+- 个人原始文章：**《使用LXC基于Turnkey-gameserver架设我的世界(Minecraft)基岩版服务器》**，WordPress Post ID `2133`，原文 URL：`https://blog.tangwudi.com/technology/docker2133/`。本页依据原文对 TurnKey GameServer CT 模板、LXC 初始化、GUI/命令行安装、`mcb`、gameuser、start/monitor 和 UDP 19132 的说明整理。
 - 性质与范围：文章是作者在特定 PVE、TurnKey 模板和 Minecraft Bedrock 版本下的实践；当前输入未保留完整命令/路径/截图，本页未补写或外部核实当前模板/游戏行为。
 
 ## 相关知识

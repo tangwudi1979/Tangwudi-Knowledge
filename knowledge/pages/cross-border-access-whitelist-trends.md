@@ -70,9 +70,9 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《当白名单成为常态：个人跨境访问的趋势与可持续性分析》**，WordPress Post ID `14083`，原文 URL：`/technology/homedatacenter14083/`。本页依据原文对稳定错觉、三层博弈、协议/路径/主体层、白名单含义和个人空间边界的论述整理。
+- 个人原始文章：**《当白名单成为常态：个人跨境访问的趋势与可持续性分析》**，WordPress Post ID `14083`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14083/`。本页依据原文对稳定错觉、三层博弈、协议/路径/主体层、白名单含义和个人空间边界的论述整理。
 - 性质与范围：原文是作者基于长期使用体验和观察形成的趋势分析，没有提供网络测量、政策文本、统计数据或外部核实；相关网络治理机制具有时间背景，本页不将作者的三层模型和白名单判断写成官方规则或法律结论。
-- 个人原始文章：**《自建”非直连”科学节点的架构与原理：sing-box 与 Cloudflare 的组合实践》**，WordPress Post ID `13384`，原文 URL：`/technology/homedatacenter13384/`。本页依据原文对直连/非直连、DPI 与协议识别、Cloudflare 反向代理/Tunnel、链路速度、协议兼容和合规边界的说明整理；未转载配置步骤。
+- 个人原始文章：**《自建”非直连”科学节点的架构与原理：sing-box 与 Cloudflare 的组合实践》**，WordPress Post ID `13384`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13384/`。本页依据原文对直连/非直连、DPI 与协议识别、Cloudflare 反向代理/Tunnel、链路速度、协议兼容和合规边界的说明整理；未转载配置步骤。
 
 ## 相关知识
 

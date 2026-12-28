@@ -65,8 +65,8 @@ Post ID 12771 进一步记录了一个围绕同一类 admin-ajax 入口的持续
 
 ## 来源与依据
 
-- 个人原始文章：**《2024.12.25攻击简报：目前最大规模DDoS攻击记录》**，WordPress Post ID `12840`，原文 URL：`/technology/homedatacenter12840/`。本页依据原文对攻击时间、admin-ajax 目标、Cloudflare/内网 WAF/源站分层、统计差异和事件反思的说明整理。
-- 个人原始文章：**《破解WordPress AJAX的防护难题：利用Cloudflare Tunnel实现网站正常访问与攻击流量的”分流”防护》**，WordPress Post ID `12771`，原文 URL：`/technology/homedatacenter12771/`。本页依据原文对低频多 IP 攻击、admin-ajax/TranslatePress 间接攻击、Tunnel URI 路径分流、内网 WAF 阈值和 Nginx 替代方案的说明整理。
+- 个人原始文章：**《2024.12.25攻击简报：目前最大规模DDoS攻击记录》**，WordPress Post ID `12840`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12840/`。本页依据原文对攻击时间、admin-ajax 目标、Cloudflare/内网 WAF/源站分层、统计差异和事件反思的说明整理。
+- 个人原始文章：**《破解WordPress AJAX的防护难题：利用Cloudflare Tunnel实现网站正常访问与攻击流量的”分流”防护》**，WordPress Post ID `12771`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12771/`。本页依据原文对低频多 IP 攻击、admin-ajax/TranslatePress 间接攻击、Tunnel URI 路径分流、内网 WAF 阈值和 Nginx 替代方案的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare Free、内网 WAF、WordPress 和家庭网络环境下的攻击简报，不是完整 DDoS 分析报告或防护规范；当前输入未保留攻击图表和具体统计值，本页未补写或开展外部核实。文章中的端口、阈值、攻击效果和穿透观察均带有当时环境与未验证边界。
 
 ## 相关知识

@@ -42,7 +42,7 @@ DBeaver 方式的基本顺序是：
 
 ## 来源与依据
 
-- 个人原始文章：**《手动初始化数据库：新建空库以及给对应用户赋予权限》**，WordPress Post ID `315`，原文 URL：`/technology/skill315/`。本页依据原文对复用数据库、DBeaver 新建库/用户/赋权、主机范围、命令行/Docker 内执行和工具选择的说明整理。
+- 个人原始文章：**《手动初始化数据库：新建空库以及给对应用户赋予权限》**，WordPress Post ID `315`，原文 URL：`https://blog.tangwudi.com/technology/skill315/`。本页依据原文对复用数据库、DBeaver 新建库/用户/赋权、主机范围、命令行/Docker 内执行和工具选择的说明整理。
 - 性质与范围：文章是作者在 MariaDB、DBeaver、Docker 和家庭数据中心环境下的实践；当前输入未保留完整 SQL、命令、容器名和截图，本页未补写具体凭据或命令。
 
 ## 相关知识

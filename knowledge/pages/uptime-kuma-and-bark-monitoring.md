@@ -64,8 +64,8 @@ Bark 在 App Store 提供 Apple 客户端。作者提醒，Bark 默认提供的�
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于uptime和bark的应用实时健康监测及报警系统》**，WordPress Post ID `452`，原文 URL：`/technology/docker452/`。本页依据原文对 Uptime Kuma Docker、数据目录、初始化、监控类型、状态码、通知、代理、HTTP 选项、验证和 Bark 引入的说明整理。
-- 个人原始文章：**《搭建基于bark server的消息推送服务器》**，WordPress Post ID `169`，原文 URL：`/technology/docker169/`。本页依据原文对 Bark Server Docker/8080、数据目录、公共服务器与自建、iOS 注册、token、Uptime Kuma 通知和 Webhook/APNs 流程的说明整理。
+- 个人原始文章：**《搭建基于uptime和bark的应用实时健康监测及报警系统》**，WordPress Post ID `452`，原文 URL：`https://blog.tangwudi.com/technology/docker452/`。本页依据原文对 Uptime Kuma Docker、数据目录、初始化、监控类型、状态码、通知、代理、HTTP 选项、验证和 Bark 引入的说明整理。
+- 个人原始文章：**《搭建基于bark server的消息推送服务器》**，WordPress Post ID `169`，原文 URL：`https://blog.tangwudi.com/technology/docker169/`。本页依据原文对 Bark Server Docker/8080、数据目录、公共服务器与自建、iOS 注册、token、Uptime Kuma 通知和 Webhook/APNs 流程的说明整理。
 - 性质与范围：文章是作者在特定 Uptime Kuma、Docker、Portainer、Bark Server、iOS 客户端和家庭网络环境下的实践；当前输入未保留完整 Docker 命令、监控截图和配置参数，本页未补写具体值。
 
 ## 相关知识

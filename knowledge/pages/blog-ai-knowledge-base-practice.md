@@ -61,7 +61,7 @@ Cloudflare AI Search 吸引作者的地方，是用托管服务统一提供云�
 
 ## 来源与依据
 
-- 个人原始文章：**《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》**，WordPress Post ID `14860`，原文 URL：`/technology/homedatacenter14860/`。本页依据原文的需求背景、Sitemap/Discover 接入、同步状态、成本观察、安全评估和最终决策整理。
+- 个人原始文章：**《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》**，WordPress Post ID `14860`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14860/`。本页依据原文的需求背景、Sitemap/Discover 接入、同步状态、成本观察、安全评估和最终决策整理。
 - 性质与时效：本文是作者对一次博客知识库实验的记录。产品额度、价格、同步间隔、账单数据和账单差异均为 2026 年 12 月文章当时观察，本次未查官方文档核实现行状态；R2 数据源和 rclone 同步未在该实验中实施。输入缺少部分界面截图和代码，本页没有重建具体配置代码。
 
 ## 相关知识

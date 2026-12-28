@@ -74,7 +74,7 @@ Demo 将流程拆成三个脚本：
 
 ## 来源与依据
 
-- 个人原始文章：**《从零理解 RAG(二)：在 Mac mini 上跑本地 RAG demo——最小架构实战指南》**，WordPress Post ID `14111`，原文 URL：`/technology/homedatacenter14111/`。本页依据原文对目标边界、硬件软件、模型选择、五步三角色、三个脚本、Prompt、测试结果和工程问题的说明整理。
+- 个人原始文章：**《从零理解 RAG(二)：在 Mac mini 上跑本地 RAG demo——最小架构实战指南》**，WordPress Post ID `14111`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14111/`。本页依据原文对目标边界、硬件软件、模型选择、五步三角色、三个脚本、Prompt、测试结果和工程问题的说明整理。
 - 性质与范围：文章是作者在特定 Mac mini 和 Python/Hugging Face 环境中的最小 Demo 实践，不是生产架构、性能基准或模型评测；测试问题和模型版本具有时间背景，本页未开展外部库文档核实，不将个人 Demo 写成通用生产方案。
 
 ## 相关知识

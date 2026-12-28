@@ -76,6 +76,6 @@ HAProxy 实战教程进一步从负载均衡器本身出发，补充 Roxy-WI 管
 
 ## 来源与依据
 
-- 个人原始文章：**《Roxy-WI部署与 HAProxy 实战：图形化管理的全新体验》**，WordPress Post ID `13054`，原文 URL：`/technology/homedatacenter13054/`。本页依据原文对 Roxy-WI 功能、Docker/APT 部署、初始化、HAProxy 服务管理、Stats/Logs/Add Proxy 和作者反思的说明整理。
-- 个人原始文章：**《HAProxy 实战教程：多场景部署与常用功能配置解析》**，WordPress Post ID `12964`，原文 URL：`/technology/homedatacenter12964/`。本页依据原文对 HAProxy 定位、APT/Docker 部署、VIP/backend/健康检查/会话保持/SNAT/SSL offload、配置结构和常用工具的说明整理。
+- 个人原始文章：**《Roxy-WI部署与 HAProxy 实战：图形化管理的全新体验》**，WordPress Post ID `13054`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13054/`。本页依据原文对 Roxy-WI 功能、Docker/APT 部署、初始化、HAProxy 服务管理、Stats/Logs/Add Proxy 和作者反思的说明整理。
+- 个人原始文章：**《HAProxy 实战教程：多场景部署与常用功能配置解析》**，WordPress Post ID `12964`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12964/`。本页依据原文对 HAProxy 定位、APT/Docker 部署、VIP/backend/健康检查/会话保持/SNAT/SSL offload、配置结构和常用工具的说明整理。
 - 性质与范围：文章是作者在特定 Roxy-WI 版本、HAProxy 和服务器环境下的个人部署记录，不是 Roxy-WI/HAProxy 官方文档；当前输入未保留完整命令、配置和截图，本页未补写或开展外部核实。

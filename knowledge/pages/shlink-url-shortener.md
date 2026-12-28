@@ -59,7 +59,7 @@ Shlink 的访问来源定位需要 MaxMind GeoLite2 数据库和账号 key。作
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于shlink的长链转短链工具》**，WordPress Post ID `222`，原文 URL：`/technology/docker222/`。本页依据原文对 Myurls/YOURLS/Shlink 比较、GeoLite2、后端/前端分离、端口/域名/HTTPS、数据库驱动、API key、连接方式和重定向性能的说明整理。
+- 个人原始文章：**《搭建基于shlink的长链转短链工具》**，WordPress Post ID `222`，原文 URL：`https://blog.tangwudi.com/technology/docker222/`。本页依据原文对 Myurls/YOURLS/Shlink 比较、GeoLite2、后端/前端分离、端口/域名/HTTPS、数据库驱动、API key、连接方式和重定向性能的说明整理。
 - 性质与范围：文章是作者在特定 Shlink、Docker、腾讯云、家庭环境和数据库配置下的实践；当前输入未保留完整命令、环境变量、域名、API key 和截图，本页未补写具体配置。
 
 ## 相关知识

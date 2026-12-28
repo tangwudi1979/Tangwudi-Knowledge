@@ -58,7 +58,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于portainer的图形化docker管理界面》**，WordPress Post ID `1282`，原文 URL：`/technology/docker1282/`。本页依据原文对 Portainer 功能、9000 端口、`docker.sock`、本地环境、容器 Duplicate/Edit 和公网发布路线的说明整理。
+- 个人原始文章：**《搭建基于portainer的图形化docker管理界面》**，WordPress Post ID `1282`，原文 URL：`https://blog.tangwudi.com/technology/docker1282/`。本页依据原文对 Portainer 功能、9000 端口、`docker.sock`、本地环境、容器 Duplicate/Edit 和公网发布路线的说明整理。
 - 性质与范围：文章是作者在特定 Portainer 版本、本地 Docker 和家庭网络中的实践；当前输入未保留完整 Docker 命令、界面截图和参数解释，本页未补写未出现的配置。
 
 ## 相关知识

@@ -88,8 +88,8 @@ Simply Static 支持本地目录、ZIP 打包和远程部署（FTP、S3、GitHub
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress网站通过Simply Static插件实现站点静态化》**，WordPress Post ID `13421`，原文 URL：`/technology/homedatacenter13421/`。本页依据原文对 Simply Static 原理、导出模式、URL 替换、部署路径、Docker 挂载、兼容性诊断、主题还原、Font Awesome 问题和自动化设想的说明整理。
-- 个人原始文章：**《WordPress 图标字体优化：本地托管 FontAwesome，告别 API 限制》**，WordPress Post ID `13204`，原文 URL：`/technology/homedatacenter13204/`。本页依据原文对 FontAwesome CDN 请求限制、本地 CSS/webfonts 托管、Code Snippets/wp_head、清除缓存和静态化字体风险说明整理。
+- 个人原始文章：**《WordPress网站通过Simply Static插件实现站点静态化》**，WordPress Post ID `13421`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13421/`。本页依据原文对 Simply Static 原理、导出模式、URL 替换、部署路径、Docker 挂载、兼容性诊断、主题还原、Font Awesome 问题和自动化设想的说明整理。
+- 个人原始文章：**《WordPress 图标字体优化：本地托管 FontAwesome，告别 API 限制》**，WordPress Post ID `13204`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13204/`。本页依据原文对 FontAwesome CDN 请求限制、本地 CSS/webfonts 托管、Code Snippets/wp_head、清除缓存和静态化字体风险说明整理。
 - 性质与范围：文章是作者在特定 WordPress、Argon 主题、Docker/OpenResty 和 Cloudflare Tunnel 环境下的实践，不是 Simply Static 官方文档或通用静态化规范；插件功能、主题依赖、配置路径和截图在当前输入中未完整保留，本页未补写实现或开展外部核实。
 
 ## 相关知识

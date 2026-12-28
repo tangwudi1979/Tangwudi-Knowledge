@@ -72,11 +72,11 @@ Post ID 12054 记录作者把静态导航页从家庭数据中心迁到 GitHub +
 
 ## 来源与依据
 
-- 个人原始文章：**《使用hexo搭建静态博客并部署到到cloudflare pages》**，WordPress Post ID `12145`，原文 URL：`/technology/homedatacenter12145/`。本页依据原文对动态/静态博客取舍、Node/Hexo/GitHub、Cloudflare Pages 构建、Argon 主题、搜索和首页全屏的说明整理。
+- 个人原始文章：**《使用hexo搭建静态博客并部署到到cloudflare pages》**，WordPress Post ID `12145`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12145/`。本页依据原文对动态/静态博客取舍、Node/Hexo/GitHub、Cloudflare Pages 构建、Argon 主题、搜索和首页全屏的说明整理。
 - 性质与范围：文章是作者在特定 Mac mini、Hexo/Argon 主题和 Cloudflare Pages 环境下的实践；当前输入未保留完整命令、主题代码和构建配置，本页未补写或外部核实当前平台行为。
-- 个人原始文章：**《采用腾讯云COS+CDN实现高性价比的静态页面托管(需备案域名)》**，WordPress Post ID `12100`，原文 URL：`/technology/homedatacenter12100/`。本页依据原文对备案前提、COS 存储桶/上传/静态网站、CDN/CNAME、成本和文件管理边界的说明整理。
+- 个人原始文章：**《采用腾讯云COS+CDN实现高性价比的静态页面托管(需备案域名)》**，WordPress Post ID `12100`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12100/`。本页依据原文对备案前提、COS 存储桶/上传/静态网站、CDN/CNAME、成本和文件管理边界的说明整理。
 - 性质与范围：文章是作者在特定腾讯云 COS/CDN、备案域名和价格环境下的实践；当前输入未保留完整控制台截图和配置，本页未补写或外部核实当前价格/产品能力。
-- 个人原始文章：**《使用github+cloudflare pages为www导航页搭建新家》**，WordPress Post ID `12054`，原文 URL：`/technology/homedatacenter12054/`。本页依据原文对 GitHub 私有仓库、Cloudflare Pages 关联构建、自定义域、构建次数和静态页面迁移的说明整理。
+- 个人原始文章：**《使用github+cloudflare pages为www导航页搭建新家》**，WordPress Post ID `12054`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12054/`。本页依据原文对 GitHub 私有仓库、Cloudflare Pages 关联构建、自定义域、构建次数和静态页面迁移的说明整理。
 - 性质与范围：文章是作者在特定 GitHub/Cloudflare Pages 和导航页环境下的实践；当前输入未保留完整界面和构建参数，本页未补写或外部核实当前额度/产品能力。
 
 ## 相关知识

@@ -55,7 +55,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《爱快软路由系列 实现电信IPTV全媒体播放》**，WordPress Post ID `1288`，原文 URL：`/technology/ikuai1288/`。本页依据原文对组播/鉴权原理、多 WAN、PPPoE/DHCP option、udpxy、M3U、APTV/Emby 和地区边界的说明整理。
+- 个人原始文章：**《爱快软路由系列 实现电信IPTV全媒体播放》**，WordPress Post ID `1288`，原文 URL：`https://blog.tangwudi.com/technology/ikuai1288/`。本页依据原文对组播/鉴权原理、多 WAN、PPPoE/DHCP option、udpxy、M3U、APTV/Emby 和地区边界的说明整理。
 - 性质与范围：文章是作者在成都电信 IPTV、爱快、光猫 IPTV 口和家庭网络中的实践；当前输入未保留抓包截图、M3U 和完整配置，本页未补写具体运营商参数。
 
 ## 相关知识

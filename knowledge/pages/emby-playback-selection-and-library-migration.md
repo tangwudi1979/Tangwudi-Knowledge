@@ -69,9 +69,9 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《emby系列 搭建高清播放机+emby的完美播放解决方案》**，WordPress Post ID `546`，原文 URL：`/movie/emby546/`。本页依据原文对观影层次、AV 功放/回音壁/电视链路、NAS、高清播放机、Apple TV/Infuse、Emby 外部播放器和源码输出的说明整理。
-- 个人原始文章：**《emby系列 为什么我最终选择了emby，而非plex》**，WordPress Post ID `325`，原文 URL：`/movie/emby325/`。本页依据原文对五套 NAS 环境、Emby/Plex 转码、GUI/元数据、用户管理和作者最终选择的说明整理。
-- 个人原始文章：**《emby系列 高端：快速迁移新旧emby服务器的媒体库数据》**，WordPress Post ID `310`，原文 URL：`/movie/emby310/`。本页依据原文对 `programdata`、不同环境路径、媒体库路径失效、网络盘符、重新添加和 MovieDB 刮削边界的说明整理。
+- 个人原始文章：**《emby系列 搭建高清播放机+emby的完美播放解决方案》**，WordPress Post ID `546`，原文 URL：`https://blog.tangwudi.com/movie/emby546/`。本页依据原文对观影层次、AV 功放/回音壁/电视链路、NAS、高清播放机、Apple TV/Infuse、Emby 外部播放器和源码输出的说明整理。
+- 个人原始文章：**《emby系列 为什么我最终选择了emby，而非plex》**，WordPress Post ID `325`，原文 URL：`https://blog.tangwudi.com/movie/emby325/`。本页依据原文对五套 NAS 环境、Emby/Plex 转码、GUI/元数据、用户管理和作者最终选择的说明整理。
+- 个人原始文章：**《emby系列 高端：快速迁移新旧emby服务器的媒体库数据》**，WordPress Post ID `310`，原文 URL：`https://blog.tangwudi.com/movie/emby310/`。本页依据原文对 `programdata`、不同环境路径、媒体库路径失效、网络盘符、重新添加和 MovieDB 刮削边界的说明整理。
 - 性质与范围：文章是作者在特定 Dune 播放机、Apple TV、AV 功放、电视、NAS、Plex/Emby 版本和付费会员下的个人比较；当前输入未保留完整设备截图和性能数据，本页未补写其他播放机或平台的兼容结论。
 
 ## 相关知识

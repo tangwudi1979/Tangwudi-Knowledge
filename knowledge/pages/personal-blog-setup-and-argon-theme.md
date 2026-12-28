@@ -128,12 +128,12 @@ Post ID 12252 是作者面向新手的“从无到有”建站原则梳理，强
 
 ## 来源与依据
 
-- 个人原始文章：**《从零开始搭建个人博客之完整攻略(最低成本)》**，WordPress Post ID `12540`，原文 URL：`/technology/homedatacenter12540/`。本页依据原文对自建博客判断、国内/国外路线、静态/动态、图床、反向代理、CDN、文件分享、监控统计和长期维护的说明整理。
+- 个人原始文章：**《从零开始搭建个人博客之完整攻略(最低成本)》**，WordPress Post ID `12540`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12540/`。本页依据原文对自建博客判断、国内/国外路线、静态/动态、图床、反向代理、CDN、文件分享、监控统计和长期维护的说明整理。
 - 性质与范围：文章是作者对个人博客搭建路线的经验总结，不是服务商报价、备案或法律指南；文中产品、免费额度、网络和平台情况具有时间背景，本页未外部核实。
-- 个人原始文章：**《WordPress极速搭建个人博客之零基础新人直升大礼包》**，WordPress Post ID `12490`，原文 URL：`/technology/homedatacenter12490/`。本页依据原文对主题、Argon 功能、菜单/分类/文章/页面/左侧栏/小工具、图标字体、基础框架和常用插件的说明整理。
-- 个人原始文章：**《从这次家里被断网谈当下个人博客建站的可选方式》**，WordPress Post ID `12198`，原文 URL：`/technology/homedatacenter12198/`。本页依据原文对断网/备案、国内/全球路线、静态/动态、Cloudflare 家庭数据中心和个人博客意义的说明整理。
-- 个人原始文章：**《从我的博客诞生始末观当下个人博客存在的意义》**，WordPress Post ID `12030`，原文 URL：`/technology/homedatacenter12030/`。本页依据原文对自建/托管比较、家庭数据中心演进、记录/学习/逻辑/表达/分享价值和持续写作的说明整理。
-- 个人原始文章：**《独立个人博客搭建及避坑指南》**，WordPress Post ID `12252`，原文 URL：`/technology/homedatacenter12252/`。本页依据原文对建站方向、国内/国外、动态/静态、写作前准备、访问加速、DDoS 防护、成本/收益和托管替代方案的说明整理。
+- 个人原始文章：**《WordPress极速搭建个人博客之零基础新人直升大礼包》**，WordPress Post ID `12490`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12490/`。本页依据原文对主题、Argon 功能、菜单/分类/文章/页面/左侧栏/小工具、图标字体、基础框架和常用插件的说明整理。
+- 个人原始文章：**《从这次家里被断网谈当下个人博客建站的可选方式》**，WordPress Post ID `12198`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12198/`。本页依据原文对断网/备案、国内/全球路线、静态/动态、Cloudflare 家庭数据中心和个人博客意义的说明整理。
+- 个人原始文章：**《从我的博客诞生始末观当下个人博客存在的意义》**，WordPress Post ID `12030`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12030/`。本页依据原文对自建/托管比较、家庭数据中心演进、记录/学习/逻辑/表达/分享价值和持续写作的说明整理。
+- 个人原始文章：**《独立个人博客搭建及避坑指南》**，WordPress Post ID `12252`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12252/`。本页依据原文对建站方向、国内/国外、动态/静态、写作前准备、访问加速、DDoS 防护、成本/收益和托管替代方案的说明整理。
 - 性质与范围：文章是作者以 Argon 为例的 WordPress 新手教程，不是所有主题的通用规范；主题、插件和界面会随版本变化，当前输入未保留完整截图，本页未补写或外部核实。
 
 ## 相关知识

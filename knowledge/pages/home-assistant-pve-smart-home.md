@@ -47,7 +47,7 @@ Home Assistant 的“自动化与场景”可用图形界面创建规则，作�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用PVE基于Home Assistant OS打造自己的智能设备管理平台》**，WordPress Post ID `11900`，原文 URL：`/technology/skill11900/`。本页依据原文对 HA 安装形式、PVE/HA OS 部署、Xiaomi Miot Auto、Samba share、HomeKit Bridge 和自动化的说明整理。
+- 个人原始文章：**《使用PVE基于Home Assistant OS打造自己的智能设备管理平台》**，WordPress Post ID `11900`，原文 URL：`https://blog.tangwudi.com/technology/skill11900/`。本页依据原文对 HA 安装形式、PVE/HA OS 部署、Xiaomi Miot Auto、Samba share、HomeKit Bridge 和自动化的说明整理。
 - 性质与范围：文章是作者在特定 PVE、HA OS 12.2.rc1、小米设备和苹果生态下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本/设备兼容性。
 
 ## 相关知识

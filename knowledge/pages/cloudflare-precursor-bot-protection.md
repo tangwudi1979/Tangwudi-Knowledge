@@ -75,7 +75,7 @@ Precursor 提供两种策略模式：
 
 ## 来源与依据
 
-- 个人原始文章：**《AI Agent 时代，Cloudflare Precursor 正在重新定义 Bot 防护》**，WordPress Post ID `14651`，原文 URL：`/technology/homedatacenter14651/`。本页依据原文对 JavaScript Detection、AI Agent、Precursor 机制、配置策略和安全理念变化的说明整理。
+- 个人原始文章：**《AI Agent 时代，Cloudflare Precursor 正在重新定义 Bot 防护》**，WordPress Post ID `14651`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14651/`。本页依据原文对 JavaScript Detection、AI Agent、Precursor 机制、配置策略和安全理念变化的说明整理。
 - 性质与范围：文章包含作者当时的 Cloudflare 配置和实际使用观察，未提供独立测试或官方文档核验；本页不将作者经验外推为所有站点的最佳配置，也不把产品功能写成长期不变的标准。
 
 ## 相关知识

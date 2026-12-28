@@ -33,7 +33,7 @@ IT-Tools 通过 Docker 运行；作者用 `docker run` 启动容器后，通过�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于IT-Tools搭建自己的在线工具箱》**，WordPress Post ID `10142`，原文 URL：`/technology/docker10142/`。本页依据原文对 IT-Tools Docker 部署、分类/搜索和公网发布方式的说明整理。
+- 个人原始文章：**《使用docker基于IT-Tools搭建自己的在线工具箱》**，WordPress Post ID `10142`，原文 URL：`https://blog.tangwudi.com/technology/docker10142/`。本页依据原文对 IT-Tools Docker 部署、分类/搜索和公网发布方式的说明整理。
 - 性质与范围：文章是作者在特定 Docker 和网络环境下的简短实践；当前输入未保留完整命令/截图，本页未补写或外部核实当前项目功能。
 
 ## 相关知识

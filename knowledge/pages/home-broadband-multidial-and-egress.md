@@ -46,9 +46,9 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《多拨到底能做什么以及如何最大化多拨的收益》**，WordPress Post ID `400`，原文 URL：`/technology/homedatacenter400/`。本页依据原文对多出口/多拨、公网地址、下行/上行、PT/端口映射、分流策略、建站收益和 80/443 边界的说明整理。
-- 个人原始文章：**《爱快软路由系列 最强多拨软路由：爱快》**，WordPress Post ID `388`，原文 URL：`/technology/ikuai388/`。本页依据原文对 WAN1 单线双拨、WAN2/WAN3、多线多拨、LAN/链路聚合、端口映射、流量分流、智能流控和插件/VM 边界的说明整理。
-- 个人原始文章：**《家庭数据中心-出口设备如何选择？》**，WordPress Post ID `378`，原文 URL：`/technology/homedatacenter378/`。本页依据原文对多拨/流控/DDNS/虚拟化/udpxy/option/IPv6/稳定需求、爱快优缺点、AC86U 上级路由和 OpenWrt 备份的说明整理。
+- 个人原始文章：**《多拨到底能做什么以及如何最大化多拨的收益》**，WordPress Post ID `400`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter400/`。本页依据原文对多出口/多拨、公网地址、下行/上行、PT/端口映射、分流策略、建站收益和 80/443 边界的说明整理。
+- 个人原始文章：**《爱快软路由系列 最强多拨软路由：爱快》**，WordPress Post ID `388`，原文 URL：`https://blog.tangwudi.com/technology/ikuai388/`。本页依据原文对 WAN1 单线双拨、WAN2/WAN3、多线多拨、LAN/链路聚合、端口映射、流量分流、智能流控和插件/VM 边界的说明整理。
+- 个人原始文章：**《家庭数据中心-出口设备如何选择？》**，WordPress Post ID `378`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter378/`。本页依据原文对多拨/流控/DDNS/虚拟化/udpxy/option/IPv6/稳定需求、爱快优缺点、AC86U 上级路由和 OpenWrt 备份的说明整理。
 - 性质与范围：文章是作者在成都电信、爱快、多拨和家庭数据中心环境下的实践；当前输入未保留完整界面截图和运营商政策原文，本页未补写具体套餐或配置参数。
 
 ## 相关知识

@@ -49,7 +49,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《Rank Math SEO 设置与优化：从安装到常用功能模块介绍》**，WordPress Post ID `12865`，原文 URL：`/technology/homedatacenter12865/`。本页依据原文对 SEO 插件比较、Rank Math 安装/初始化、各功能模块、Sitemap/Instant Indexing/Titles & Meta、SEO Analyzer、Status & Tools 和作者使用效果的说明整理。
+- 个人原始文章：**《Rank Math SEO 设置与优化：从安装到常用功能模块介绍》**，WordPress Post ID `12865`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12865/`。本页依据原文对 SEO 插件比较、Rank Math 安装/初始化、各功能模块、Sitemap/Instant Indexing/Titles & Meta、SEO Analyzer、Status & Tools 和作者使用效果的说明整理。
 - 性质与范围：文章是作者在特定 WordPress 站点、Rank Math 版本和搜索环境下对 SEO 插件的使用记录，不是搜索引擎官方文档或 SEO 实验；当前输入未保留完整截图/配置，本页未补写或开展外部核实。
 
 ## 相关知识
