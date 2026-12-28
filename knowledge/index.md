@@ -65,8 +65,8 @@ LLM Wiki 是一个以个人已有知识为锚点、持续积累和扩展的知�
 - [Chevereto 图片水印配置](./pages/chevereto-watermark-configuration.md)：后台启用水印、适用用户选择，以及位置、面积占比、边距和透明度四项参数的实践取值。
 - [个人移动通信方案：实体 SIM、eSIM 与号码分流](./pages/personal-mobile-communication-resource-plan.md)：多号码分配、iPhone 实体卡/eSIM 组合限制、Pixel VoLTE/IMS 调整、短信盒子与 Bark 转发及其边界。
 - [HIV 与艾滋病：感染机制、联合治疗与预防边界](./pages/hiv-aids-infection-treatment-prevention.md)：HIV 入侵与整合、CD4⁺ T 细胞损耗、cART 与病毒储存库、U=U、机会性感染、PEP/PrEP 及医疗边界。
-- [Web 页面生命周期：从完整加载到持续运行的应用](./pages/web-page-lifecycle-from-full-reload-to-spa.md)- [Ajax、同源策略与跨域：非程序员视角的 Web 基础概念](./pages/ajax-cross-origin-web-basics.md)：梳理 Ajax 历史、前后端分工、同源策略、JSONP/CORS/反向代理和现代 SPA/SSR 数据请求。
-：MPA、AJAX、PJAX、SPA 的生命周期演化，初始化责任、导航状态、组件创建更新销毁和资源清理。
+- [Web 页面生命周期：从完整加载到持续运行的应用](./pages/web-page-lifecycle-from-full-reload-to-spa.md)：MPA、AJAX、PJAX、SPA 的生命周期演化，初始化责任、导航状态、组件创建更新销毁和资源清理。
+- [Ajax、同源策略与跨域：非程序员视角的 Web 基础概念](./pages/ajax-cross-origin-web-basics.md)：梳理 Ajax 历史、前后端分工、同源策略、JSONP/CORS/反向代理和现代 SPA/SSR 数据请求。
 - [WordPress 可用性监控与前端故障排查：服务正常不等于页面可用](./pages/wordpress-availability-monitoring-and-frontend-incident.md)：204探活、Cloudflare多区域健康检查、Bark/邮件告警，以及插件内网资源导致外部访客加载失败的排查。
 - [WGCloud 运维监控：主机、进程、端口、Docker、数据源和告警功能](./pages/wgcloud-ops-monitoring.md)：梳理主机/进程/端口/日志/文件/Docker/数据/接口/PING/SNMP/FTP、巡检、指令下发、告警和免费额度边界。
 - [从经验到模型：人类与机器如何推断未知](./pages/from-experience-to-models-human-machine-inference.md)：传统象征体系、经验偏差、统计与科学验证、概率模型、机器学习、深度学习、通用模型及未来推演边界。
