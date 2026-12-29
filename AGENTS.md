@@ -369,6 +369,10 @@ LLM Wiki 的整体目录结构如下：
 ```text
 LLM-wiki/
 ├── AGENTS.md
+├── README.md
+├── README.zh-CN.md
+├── CLAUDE.md
+├── GEMINI.md
 ├── workflows/
 │   ├── ingest.md
 │   ├── query.md
@@ -376,11 +380,15 @@ LLM-wiki/
 ├── templates/
 │   └── knowledge-page.md
 ├── knowledge/
+│   ├── audits/
 │   ├── index.md
 │   ├── knowledge-map.md
 │   └── pages/
 ├── scripts/
-│   └── sync-blog-data.sh
+│   └── wordpress/
+│       ├── README.md
+│       ├── build_summary_index.py
+│       └── build_summary_source.py
 ├── sources/
 │   ├── blog/
 │   │   ├── json/
@@ -390,11 +398,12 @@ LLM-wiki/
 │   └── external/
 └── runtime/
     ├── state/
+    │   └── sync-blog-data/
     ├── logs/
     └── tasks/
 ```
 
-上述结构定义了 Wiki 的整体组织框架。部分目录和文件属于未来扩展预留，不代表当前 MVP 阶段必须全部创建或投入使用。
+上述结构定义了 Wiki 的整体组织框架。部分目录和文件属于未来扩展预留，不代表当前 MVP 阶段必须全部创建或投入使用；其中 `sources/blog/md/`、`sources/external/` 和 `runtime/logs/` 当前为预留目录。
 
 ## 6.2 目录与文件职责
 
@@ -402,20 +411,25 @@ LLM-wiki/
 
 - **`AGENTS.md`：** Wiki 的全局规范文件，定义 Wiki 的使命、总体原则、数据来源与可信度、知识组织原则、文件安全要求、运行数据管理规则及当前环境配置，是 Agent 执行 Wiki 任务时必须遵循的核心规范。
 
+- **`README.md`、`README.zh-CN.md`：** 面向使用者的英文和中文项目说明，介绍项目目标、结构及使用方式，不定义 Agent 执行规范。
+
+- **`CLAUDE.md`、`GEMINI.md`：** 工具特定的 Agent 入口文件，引用并遵循 `AGENTS.md`，不独立定义知识管理规则。
+
 - **`workflows/`：** 工作流程规范目录，存放不同类型任务的具体执行流程：
   - `ingest.md`：定义新资料的知识摄入流程。
   - `query.md`：定义知识查询与综合分析流程。
   - `maintenance.md`：定义已有知识及整体知识组织的维护流程。
 
-- **`scripts/`：** 程序化辅助工具目录，存放用于数据同步、格式转换、数据校验及其他确定性辅助任务的执行脚本。脚本应服务于相应工作流，不得替代需要 LLM 理解和判断的知识处理工作，也不得超出工作流授权范围执行文件操作。
-  - `sync-blog-data.sh`：从指定的 Debian 虚拟机读取最新的博客文章 JSON 数据和 AI 摘要索引，并同步到 sources/blog/json/。
+- **`scripts/`：** 程序化辅助工具目录，存放用于数据同步、格式转换、数据校验及其他确定性辅助任务的执行脚本。脚本应服务于相应工作流，不得替代需要 LLM 理解和判断的知识处理工作，也不得超出工作流授权范围执行文件操作。部分数据同步辅助脚本仅存在于本地运行环境，不属于 Git 仓库管理的文件。
+  - `wordpress/`：可选的 WordPress 数据源适配工具，包含数据生成脚本及其说明，用于准备 `sources/blog/json/` 所需数据，不属于核心知识管理机制。
 
 - **`templates/`：** 模板目录，存放正式知识页面的结构模板。`knowledge-page.md` 定义知识页面的基本结构、内容组织和来源记录方式。
 
-- **`knowledge/`：** 正式知识内容及知识导航目录：
+- **`knowledge/`：** 知识导航、正式知识页面及审计材料目录；不应将整个目录都视为正式知识页面集合：
   - `index.md`：Wiki 的总入口和目录导航。
   - `knowledge-map.md`：描述 Wiki 的整体知识分布、主要知识领域、知识脉络、跨领域关联及值得继续探索的方向。
   - `pages/`：存放正式知识页面，是 Wiki 知识内容的主要存储位置。
+  - `audits/`：存放知识结构审计与评估报告，属于维护和审查材料，不属于正式知识页面。
 
 - **`sources/`：** 原始资料和外部参考资料目录，用于保存知识摄入及后续维护过程中使用的资料：
   - `blog/json/`：存放博客文章 JSON 数据。当前 MVP 使用其中的 summary-source.json 作为正式的博客文章摄入输入，使用 summary-index.json 存放对应文章的 AI 摘要索引。两者通过 Post ID 关联，其中 AI 摘要仅作为辅助理解材料，不能替代原文作为知识摄入的主要依据。
@@ -432,9 +446,12 @@ LLM-wiki/
 - 正式知识内容统一存放在 `knowledge/` 目录中，不得将运行日志、任务记录、临时文件或其他运行辅助数据混入正式知识目录。
 - 全局规范、工作流程规范和页面模板分别存放在各自指定目录中，不得将不同性质的规范文件随意混放。
 - 原始资料与正式知识应保持分离。原始资料用于提供知识依据，正式知识页面用于整理和组织具有独立价值的知识内容。
-- 当前 MVP 的正式博客文章输入包括 `sources/blog/json/summary-source.json` 和 `sources/blog/json/summary-index.json`。其中，`summary-source.json` 是正式知识摄入的原始文章依据，`summary-index.json` 是辅助理解材料。两个文件均由外部数据生成流程维护，摄入流程应按照相应工作流读取，不得直接修改其内容。`scripts/sync-blog-data.sh` 是更新本地数据副本的指定工具，可以在完成必要检查后更新这两个文件；同步过程不得修改或删除 Debian 上的远程原始文件。
+- 当前 MVP 的正式博客文章输入包括 `sources/blog/json/summary-source.json` 和 `sources/blog/json/summary-index.json`。其中，`summary-source.json` 是正式知识摄入的原始文章依据，`summary-index.json` 是辅助理解材料。两个文件均由外部数据生成流程维护，摄入流程应按照相应工作流读取，不得直接修改其内容。本地工作目录中的 `scripts/sync-blog-data.sh` 是更新本地数据副本的指定工具，可以在完成必要检查后更新这两个文件；同步过程不得修改或删除 Debian 上的远程原始文件。
 - `sources/blog/md/` 和 `sources/external/` 等目录可以根据实际需要逐步启用，不得将预留目录视为当前必须完成的处理任务。
 - `runtime/` 中的数据仅用于支持工作流执行，不属于正式知识内容，不得将其作为知识页面的来源或替代品。
 - 新增目录、调整现有目录用途或改变正式文件的存放位置，应具有明确的实际需求，并遵守文件安全和版本保护要求。
 - 目录结构应随着 Wiki 的实际发展逐步演化，不得为了预先设想的功能引入不必要的目录层级或管理机制。
+- 第 6 章描述仓库实际结构及重要文件职责，不要求穷举所有动态运行时文件。
+- 新增具有长期职责的目录或重要文件时，应评估是否需要同步更新第 6 章。
+- 未来扩展预留目录必须明确标记，不得与当前实际存在的目录混淆。
 
