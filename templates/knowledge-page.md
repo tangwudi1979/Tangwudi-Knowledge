@@ -110,6 +110,11 @@ updated: YYYY-MM-DD
 
 如果某项内容仅来自 LLM 的推断，且尚未找到可靠资料验证，不应将其伪装成已有来源支持的事实。
 
+来源记录中的博客原文 URL 和外部资料 URL 应使用标准 Markdown 超链接，不得使用反引号包裹 URL。已有明确文章标题或资料标题时，以标题作为链接文本；没有明确标题时，可使用 URL 本身作为链接文本。例如：
+
+- 个人原始文章：[《文章标题》](https://your-blog.example.com/technology/example/)，WordPress Post ID `1234`。
+- 外部资料：[资料标题](https://example.com/reference)。
+
 ## 6. 相关知识
 
 本章节用于记录 Wiki 内部与当前知识页面存在实质性关联的其他知识页面。

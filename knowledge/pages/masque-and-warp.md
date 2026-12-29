@@ -69,11 +69,11 @@ WARP 的连接与使用方式：
 
 ## 来源与依据
 
-- 个人原始文章：**《新协议”MASQUE”震撼来袭，WARP”暂时”满血复活！》**，WordPress Post ID `12613`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12613/`。本页依据原文对 WireGuard/MASQUE、QUIC/HTTP3、Zero Trust 和非 Zero Trust 平台配置、UDP 443 风险的说明整理。
+- 个人原始文章：[《新协议”MASQUE”震撼来袭，WARP”暂时”满血复活！》](https://blog.tangwudi.com/technology/homedatacenter12613/)，WordPress Post ID `12613`。本页依据原文对 WireGuard/MASQUE、QUIC/HTTP3、Zero Trust 和非 Zero Trust 平台配置、UDP 443 风险的说明整理。
 - 性质与范围：文章是作者在特定时间、WARP 客户端版本和网络环境下的测试记录；当前输入未保留完整配置、命令和截图，本页未补写，也未外部核实 Cloudflare 当前产品状态。
-- 个人原始文章：**《云主机上部署cloudflare warp来提高网络访问速度(Linux cli版)》**，WordPress Post ID `11916`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11916/`。本页依据原文对 WARP Linux 安装、warp/proxy 模式、IPv6、SOCKS5/HTTP 代理和 Zero Trust 注册/profile 的说明整理。
+- 个人原始文章：[《云主机上部署cloudflare warp来提高网络访问速度(Linux cli版)》](https://blog.tangwudi.com/technology/homedatacenter11916/)，WordPress Post ID `11916`。本页依据原文对 WARP Linux 安装、warp/proxy 模式、IPv6、SOCKS5/HTTP 代理和 Zero Trust 注册/profile 的说明整理。
 - 性质与范围：文章是作者在特定腾讯云 Linux、WARP 客户端和 Zero Trust 环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前产品状态。
-- 个人原始文章：**《合理利用cloudflare WARP来提高自己访问网站的速度(桌面版)》**，WordPress Post ID `11617`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11617/`。本页依据原文对 Cloudflare 私有骨干网、WARP 接入、Zero Trust Teams、流量范围、蜂窝/IPv6 现象和优选 IP 的说明整理。
+- 个人原始文章：[《合理利用cloudflare WARP来提高自己访问网站的速度(桌面版)》](https://blog.tangwudi.com/technology/homedatacenter11617/)，WordPress Post ID `11617`。本页依据原文对 Cloudflare 私有骨干网、WARP 接入、Zero Trust Teams、流量范围、蜂窝/IPv6 现象和优选 IP 的说明整理。
 - 性质与范围：文章是作者在特定桌面 WARP、Zero Trust 和运营商环境下的体验；当前输入未保留完整界面/配置，本页未补写或外部核实当前产品状态。
 
 ## 相关知识

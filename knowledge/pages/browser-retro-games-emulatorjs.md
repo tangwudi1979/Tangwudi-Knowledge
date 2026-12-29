@@ -60,11 +60,11 @@ Post ID 2650 记录用 `linuxserver/emulatorjs` Docker 部署 Web 怀旧模拟�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker搭建基于浏览器的DOS怀旧游戏库》**，WordPress Post ID `3408`，原文 URL：`https://blog.tangwudi.com/technology/docker3408/`。本页依据原文对 DOS 游戏镜像、内置游戏复制/挂载、访问操作和公网发布的说明整理。
+- 个人原始文章：[《使用docker搭建基于浏览器的DOS怀旧游戏库》](https://blog.tangwudi.com/technology/docker3408/)，WordPress Post ID `3408`。本页依据原文对 DOS 游戏镜像、内置游戏复制/挂载、访问操作和公网发布的说明整理。
 - 性质与范围：文章是作者在特定 Docker 镜像、DOS 游戏库和家庭网络环境下的实践；当前输入未保留完整命令/截图，本页未补写或外部核实当前镜像/游戏授权。
-- 个人原始文章：**《emulatorjs模拟器实现按键配置同步》**，WordPress Post ID `2775`，原文 URL：`https://blog.tangwudi.com/technology/entertainment2775/`。本页依据原文对默认按键问题、RetroArch profile/retroarch.cfg、账号 Push/Pull、default 备份/上传/Pull Default Config 的说明整理。
+- 个人原始文章：[《emulatorjs模拟器实现按键配置同步》](https://blog.tangwudi.com/technology/entertainment2775/)，WordPress Post ID `2775`。本页依据原文对默认按键问题、RetroArch profile/retroarch.cfg、账号 Push/Pull、default 备份/上传/Pull Default Config 的说明整理。
 - 性质与范围：文章是作者在特定 EmulatorJS/RetroArch 版本和浏览器环境下的实践；当前输入未保留完整界面/配置/截图，本页未补写或外部核实当前版本行为。
-- 个人原始文章：**《使用docker基于emulatorjs部署web端怀旧游戏模拟器》**，WordPress Post ID `2650`，原文 URL：`https://blog.tangwudi.com/technology/docker2650/`。本页依据原文对 EmulatorJS 系统/ROM、管理控制台、初始化/扫描、Profile、前端按键和公网发布的说明整理。
+- 个人原始文章：[《使用docker基于emulatorjs部署web端怀旧游戏模拟器》](https://blog.tangwudi.com/technology/docker2650/)，WordPress Post ID `2650`。本页依据原文对 EmulatorJS 系统/ROM、管理控制台、初始化/扫描、Profile、前端按键和公网发布的说明整理。
 - 性质与范围：文章是作者在特定 linuxserver/emulatorjs、RetroArch、Docker 和浏览器环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

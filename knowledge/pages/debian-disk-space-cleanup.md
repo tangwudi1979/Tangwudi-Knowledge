@@ -51,7 +51,7 @@ Debian/Ubuntu 的 APT 会把下载的 `.deb` 包保存在 `/var/cache/apt/archiv
 
 ## 来源与依据
 
-- 个人原始文章：**《debian系列 释放你的磁盘空间：Linux存储空间清理与优化指南》**，WordPress Post ID `12690`，原文 URL：`https://blog.tangwudi.com/technology/debian12690/`。本页依据原文对 `df`/`du` 排查、系统/应用日志、Docker 镜像与 overlay2、APT 缓存/自动清理和临时文件的说明整理。
+- 个人原始文章：[《debian系列 释放你的磁盘空间：Linux存储空间清理与优化指南》](https://blog.tangwudi.com/technology/debian12690/)，WordPress Post ID `12690`。本页依据原文对 `df`/`du` 排查、系统/应用日志、Docker 镜像与 overlay2、APT 缓存/自动清理和临时文件的说明整理。
 - 性质与范围：文章是作者在 Debian 云主机和 Docker 环境下的清理经验；当前输入未保留完整命令、配置和截图，本页未补写具体删除命令或外部核实系统当前状态。
 
 ## 相关知识

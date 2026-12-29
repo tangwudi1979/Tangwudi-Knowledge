@@ -59,7 +59,7 @@ Traefik 的设计初衷是微服务和容器化环境，文件动态配置用于
 
 ## 来源与依据
 
-- 个人原始文章：**《Traefik文件动态配置实战：本地网络负载均衡的高效实现》**，WordPress Post ID `12880`，原文 URL：`https://blog.tangwudi.com/technology/docker12880/`。本页依据原文对 Traefik 定位、Nginx/HAProxy 比较、文件动态配置、静态/动态配置、Docker 部署、优先级热备、serversTransports、Dashboard 和作者反思的说明整理。
+- 个人原始文章：[《Traefik文件动态配置实战：本地网络负载均衡的高效实现》](https://blog.tangwudi.com/technology/docker12880/)，WordPress Post ID `12880`。本页依据原文对 Traefik 定位、Nginx/HAProxy 比较、文件动态配置、静态/动态配置、Docker 部署、优先级热备、serversTransports、Dashboard 和作者反思的说明整理。
 - 性质与范围：文章是作者在特定家庭网络、Traefik 版本和文件动态配置方式下的实践，不是 Traefik 官方文档或负载均衡评测；当前输入未保留完整配置和命令，本页未补写或开展外部核实。
 
 ## 相关知识

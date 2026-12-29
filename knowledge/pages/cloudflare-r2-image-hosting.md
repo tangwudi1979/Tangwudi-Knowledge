@@ -68,9 +68,9 @@ Post ID 12163 记录作者把自建 Chevereto 图床的图片目录同步到 Clo
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(八) CF R2功能介绍及基于R2搭建图床的详细教程》**，WordPress Post ID `12452`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12452/`。本页依据原文对图床/对象存储、R2 特点与免费额度、手动/PicGo/Rclone 方案和使用注意事项的说明整理。
+- 个人原始文章：[《cloudflare教程(八) CF R2功能介绍及基于R2搭建图床的详细教程》](https://blog.tangwudi.com/technology/homedatacenter12452/)，WordPress Post ID `12452`。本页依据原文对图床/对象存储、R2 特点与免费额度、手动/PicGo/Rclone 方案和使用注意事项的说明整理。
 - 性质与范围：文章是作者在特定 R2 额度、PicGo/Chevereto 和 Cloudflare 环境下的教程；当前输入未保留完整 API 配置、截图和迁移命令，本页未补写或外部核实当前额度/价格。
-- 个人原始文章：**《使用rclone和cloudflare R2打造chevereto的异地容灾图床》**，WordPress Post ID `12163`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12163/`。本页依据原文对 R2 桶/凭证、Rclone 初始化、Chevereto images 路径、同步、自定义域和自动化边界的说明整理。
+- 个人原始文章：[《使用rclone和cloudflare R2打造chevereto的异地容灾图床》](https://blog.tangwudi.com/technology/homedatacenter12163/)，WordPress Post ID `12163`。本页依据原文对 R2 桶/凭证、Rclone 初始化、Chevereto images 路径、同步、自定义域和自动化边界的说明整理。
 - 性质与范围：文章是作者在特定 Chevereto、R2、Rclone 和域名环境下的实践；当前输入未保留完整配置/命令，本页未补写或外部核实当前产品行为。
 
 ## 相关知识

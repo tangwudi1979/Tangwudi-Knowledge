@@ -121,9 +121,9 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《AI 语义空间探索（三）：AI 如何判断两个向量是否相似？》**，WordPress Post ID `14601`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14601/`。本页依据原文对向量位置/长度/方向、语义相似、归一化、余弦相似度和向量投影边界的说明整理。
-- 个人原始文章：**《AI 语义空间探索（二）：从一个词到一篇文章——语义向量是如何生成的》**，WordPress Post ID `14554`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14554/`。本页依据原文对词语关系学习、Token 上下文表示、文章向量池化、主题中心向量及语义应用共同基础的说明整理。
-- 个人原始文章：**《AI 语义空间探索（一）：向量——AI 世界里的通用语言》**，WordPress Post ID `13630`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13630/`。本页依据原文对高维向量、语义搜索、推荐、多模态、向量算术和 RAG 知识库的说明整理。
+- 个人原始文章：[《AI 语义空间探索（三）：AI 如何判断两个向量是否相似？》](https://blog.tangwudi.com/technology/homedatacenter14601/)，WordPress Post ID `14601`。本页依据原文对向量位置/长度/方向、语义相似、归一化、余弦相似度和向量投影边界的说明整理。
+- 个人原始文章：[《AI 语义空间探索（二）：从一个词到一篇文章——语义向量是如何生成的》](https://blog.tangwudi.com/technology/homedatacenter14554/)，WordPress Post ID `14554`。本页依据原文对词语关系学习、Token 上下文表示、文章向量池化、主题中心向量及语义应用共同基础的说明整理。
+- 个人原始文章：[《AI 语义空间探索（一）：向量——AI 世界里的通用语言》](https://blog.tangwudi.com/technology/homedatacenter13630/)，WordPress Post ID `13630`。本页依据原文对高维向量、语义搜索、推荐、多模态、向量算术和 RAG 知识库的说明整理。
 - 性质与范围：三篇文章都是面向普通读者的概念性解释；原文以“假设某个 Embedding 模型输出 1536 维向量”作为说明示例，但没有给出具体模型的固定维度、具体池化算法或实验数据。本页未引入外部数学或机器学习教材，不将简化说明当作完整技术规范。
 
 ## 相关知识

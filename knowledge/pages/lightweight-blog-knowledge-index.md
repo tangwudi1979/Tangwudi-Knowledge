@@ -257,16 +257,16 @@ WordPress 前台只做一件事：根据当前文章 ID 从 `summary-index.json`
 
 ## 来源与依据
 
-- 个人原始文章：**《为博客构建“轻量级知识索引”（十）：从知识地图到首次访问提示卡》**，WordPress Post ID `14773`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14773/`。本页依据原文对首次访问问题、提示卡设计、PHP/JavaScript/CSS 分工和系列整体回顾的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（九）：基于系列数据的全站内容导航》**，WordPress Post ID `14616`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14616/`。本页依据原文对系列卡片与首页系列菜单的区别、双 JSON 数据、构建脚本、PHP/JavaScript/CSS 分工和 PJAX 生命周期的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（八）：右侧菜单——语义空间与分类体系的统一组织机制》**，WordPress Post ID `14464`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14464/`。本页依据原文对底部推荐曝光问题、右侧菜单设计、三类 JSON、离线构建、PHP/JavaScript/CSS 分工、PJAX 生命周期和系列演进方向的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（七）：AI摘要与可编辑语义层设计》**，WordPress Post ID `14445`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14445/`。本页依据原文对摘要需求、现有方案、`summary-source.json`/`summary-index.json`、离线生成、WordPress 展示和语义复用价值的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（六）：猜你所想——embedding的真正引入》**，WordPress Post ID `14419`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14419/`。本页依据原文对“猜你所想”动机、不复用 `article-index.json` 的原因、`semantic-source.json`/`semantic-vector.json`/`semantic-path.json`、构建阶段计算、前端集成和功能移除的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（五）：系列文章导航与阅读路径设计》**，WordPress Post ID `14334`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14334/`。本页依据原文对系列关系与语义关系的区别、`article-index.json` 复用、标题规则、WordPress 运行时渲染和系列卡片阅读顺序的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（四）：基于预计算语义索引的 WordPress 轻量推荐系统设计与实现》**，WordPress Post ID `14257`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14257/`。本页依据原文对 `semantic-index.json` 到 `article-index.json` 的数据流、运行时关系展开、推荐列表位置、预计算模型与插件差异的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（三）：JSON 结构与生成脚本的实现》**，WordPress Post ID `14244`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14244/`。本页依据原文对抓取、结构整理、语义信息生成、关系计算、JSON 输出、运行规模和更新维护的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（二）：结构设计与构建流程》**，WordPress Post ID `14228`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14228/`。本页依据原文对标签/手工结构、向量方案的取舍、JSON 数据形态、稳定 ID、摘要、关键词、`related` 关系和四阶段流程的说明整理。
-- 个人原始文章：**《为博客构建“轻量级知识索引”（一）：从内容到结构——低成本的博客脉络演化思路》**，WordPress Post ID `14191`，原文 URL：`https://blog.tangwudi.com/technology/cognition14191/`。本页依据原文对博客结构定义、入口收拢、标签到专题地图的映射、文章层提示、WordPress 实现取舍及主动表达与自动发现的区别的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（十）：从知识地图到首次访问提示卡》](https://blog.tangwudi.com/technology/homedatacenter14773/)，WordPress Post ID `14773`。本页依据原文对首次访问问题、提示卡设计、PHP/JavaScript/CSS 分工和系列整体回顾的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（九）：基于系列数据的全站内容导航》](https://blog.tangwudi.com/technology/homedatacenter14616/)，WordPress Post ID `14616`。本页依据原文对系列卡片与首页系列菜单的区别、双 JSON 数据、构建脚本、PHP/JavaScript/CSS 分工和 PJAX 生命周期的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（八）：右侧菜单——语义空间与分类体系的统一组织机制》](https://blog.tangwudi.com/technology/homedatacenter14464/)，WordPress Post ID `14464`。本页依据原文对底部推荐曝光问题、右侧菜单设计、三类 JSON、离线构建、PHP/JavaScript/CSS 分工、PJAX 生命周期和系列演进方向的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（七）：AI摘要与可编辑语义层设计》](https://blog.tangwudi.com/technology/homedatacenter14445/)，WordPress Post ID `14445`。本页依据原文对摘要需求、现有方案、`summary-source.json`/`summary-index.json`、离线生成、WordPress 展示和语义复用价值的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（六）：猜你所想——embedding的真正引入》](https://blog.tangwudi.com/technology/homedatacenter14419/)，WordPress Post ID `14419`。本页依据原文对“猜你所想”动机、不复用 `article-index.json` 的原因、`semantic-source.json`/`semantic-vector.json`/`semantic-path.json`、构建阶段计算、前端集成和功能移除的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（五）：系列文章导航与阅读路径设计》](https://blog.tangwudi.com/technology/homedatacenter14334/)，WordPress Post ID `14334`。本页依据原文对系列关系与语义关系的区别、`article-index.json` 复用、标题规则、WordPress 运行时渲染和系列卡片阅读顺序的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（四）：基于预计算语义索引的 WordPress 轻量推荐系统设计与实现》](https://blog.tangwudi.com/technology/homedatacenter14257/)，WordPress Post ID `14257`。本页依据原文对 `semantic-index.json` 到 `article-index.json` 的数据流、运行时关系展开、推荐列表位置、预计算模型与插件差异的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（三）：JSON 结构与生成脚本的实现》](https://blog.tangwudi.com/technology/homedatacenter14244/)，WordPress Post ID `14244`。本页依据原文对抓取、结构整理、语义信息生成、关系计算、JSON 输出、运行规模和更新维护的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（二）：结构设计与构建流程》](https://blog.tangwudi.com/technology/homedatacenter14228/)，WordPress Post ID `14228`。本页依据原文对标签/手工结构、向量方案的取舍、JSON 数据形态、稳定 ID、摘要、关键词、`related` 关系和四阶段流程的说明整理。
+- 个人原始文章：[《为博客构建“轻量级知识索引”（一）：从内容到结构——低成本的博客脉络演化思路》](https://blog.tangwudi.com/technology/cognition14191/)，WordPress Post ID `14191`。本页依据原文对博客结构定义、入口收拢、标签到专题地图的映射、文章层提示、WordPress 实现取舍及主动表达与自动发现的区别的说明整理。
 - 性质与范围：文章是作者对个人博客实验的记录，包含具体模型、向量维度和后续移除决定；相关原文包含“代码如下”“完整实现代码”等引导语，但当前摄入输入未完整保留相应代码块，也未完整展开清洗规则和参数，因此无法依据现有输入核实具体实现；本页不补写生产代码，也不将实验性方案写成成熟推荐系统或当前在线功能。
 - 跨文章说明：本页关于“语义相似不能说明关系含义”的进一步归纳与 Post ID `14627` 的讨论相近，正文已将其标为跨文章来源和页面分析，不作为 Post ID `14419` 的原文结论。
 

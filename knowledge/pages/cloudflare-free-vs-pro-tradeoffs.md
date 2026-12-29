@@ -59,7 +59,7 @@ Pro 的运维可见性优于 Free：HTTP 流量、Web Analytics 提供更多指�
 
 ## 来源与依据
 
-- 个人原始文章：**《Cloudflare Pro 深度体验：从 Free 到 Pro，到底值不值得升级？》**，WordPress Post ID `13116`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13116/`。本页依据原文对 Anycast/TTFB 测速、规则配额、Polish/Mirage、Rocket Loader、APO、SXG、WAF、Bot 防护、可观测性和站点类型建议的说明整理。
+- 个人原始文章：[《Cloudflare Pro 深度体验：从 Free 到 Pro，到底值不值得升级？》](https://blog.tangwudi.com/technology/homedatacenter13116/)，WordPress Post ID `13116`。本页依据原文对 Anycast/TTFB 测速、规则配额、Polish/Mirage、Rocket Loader、APO、SXG、WAF、Bot 防护、可观测性和站点类型建议的说明整理。
 - 性质与范围：文章是作者在特定时间、Cloudflare 套餐、站点和测速条件下的个人体验，不是官方规格或受控性能评测；价格、套餐、规则数量、功能名称、Cloudflare 网络和国内 CDN 情况均可能变化，本页未开展外部核实。
 
 ## 相关知识

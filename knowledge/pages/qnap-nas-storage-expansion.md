@@ -43,7 +43,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《适用于家庭环境的威联通(QNAP)可扩展且兼顾高性价比存储方案》**，WordPress Post ID `12289`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12289/`。本页依据原文对 NAS 购买方案、硬盘采购、群晖/威联通扩展柜、TS-564 组合、个人实际案例和 TR-004 初始化的说明整理。
+- 个人原始文章：[《适用于家庭环境的威联通(QNAP)可扩展且兼顾高性价比存储方案》](https://blog.tangwudi.com/technology/homedatacenter12289/)，WordPress Post ID `12289`。本页依据原文对 NAS 购买方案、硬盘采购、群晖/威联通扩展柜、TS-564 组合、个人实际案例和 TR-004 初始化的说明整理。
 - 性质与范围：文章是作者在特定 NAS 型号、硬盘价格、USB 接口和扩展柜组合下的经验；当前输入未保留完整截图和兼容表，本页未补写或外部核实当前价格/型号。
 
 ## 相关知识

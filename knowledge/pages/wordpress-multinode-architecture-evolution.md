@@ -105,13 +105,13 @@ intermini 在较早阶段只是 Simply Static 等辅助任务节点，第三次�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份》**，WordPress Post ID `8423`，原文 URL：`https://blog.tangwudi.com/technology/docker8423/`。本页依据原文对单节点数据库故障、WPvivid/FTP 备份、从站点、Syncthing 替代和早期灾备目标的说明整理。
-- 个人原始文章：**《wordpress多节点”半自动”、”近乎”实时同步方案》**，WordPress Post ID `12174`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12174/`。本页依据原文对共用数据库/主从复制/本地数据库比较、Syncthing、MariaDB 导出/导入、inotify、程序目录同步风险和“半自动”边界的说明整理。
-- 个人原始文章：**《博客架构的第二次重构：VPS搬家引发的服务迁移与双活容灾实践》**，WordPress Post ID `13360`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13360/`。本页依据原文对腾讯云到 Racknerd 的迁移、A/B/C 应用分类、Cloudflare Tunnel 多 connector 双活、可用性估算和“全封闭”安全策略的说明整理。
-- 个人原始文章：**《WordPress多活架构(简版)在个人博客中的落地方案》**，WordPress Post ID `13504`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13504/`。本页依据原文对多活难题、Cloudflare Tunnel、rsync、主写节点、Worker 评论、APO、监控、减重云化和静态兜底的说明整理。
-- 个人原始文章：**《数据变更感知到自动导出：构建 WordPress 双活同步自动化运维的最后一跳(已废弃)》**，WordPress Post ID `13400`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13400/`。本页依据原文对 binlog/触发器/inotify/checksum、`wp_posts`/`wp_comments` 时间戳、自动导出、cron/systemd/launchd 和已废弃边界的说明整理。
-- 个人原始文章：**《博客架构的第三次优化：WordPress双活节点调整与数据库导入注意事项》**，WordPress Post ID `13789`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13789/`。本页依据原文对 Mac mini Docker Desktop/Keychain 问题、控制面/读服务节点重划、rsync 分发、读服务节点校验导入、Worker 三节点双写、MariaDB 版本兼容和首页静态化的说明整理。
-- 外部官方资料：**Cloudflare One Docs — Tunnel availability and failover**，https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-availability/；**Deploy cloudflared replicas**，https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-availability/deploy-replicas/。本页依据官方文档核对同一 Tunnel 最多 25 个 cloudflared replicas、每个 Replica 建立 4 条连接、最多对应 100 条连接，以及 replicas 不支持 round-robin/hash-based traffic steering、请求转发到最近 Replica 的说明；访问日期 2026-12-27。
+- 个人原始文章：[《使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份》](https://blog.tangwudi.com/technology/docker8423/)，WordPress Post ID `8423`。本页依据原文对单节点数据库故障、WPvivid/FTP 备份、从站点、Syncthing 替代和早期灾备目标的说明整理。
+- 个人原始文章：[《wordpress多节点”半自动”、”近乎”实时同步方案》](https://blog.tangwudi.com/technology/homedatacenter12174/)，WordPress Post ID `12174`。本页依据原文对共用数据库/主从复制/本地数据库比较、Syncthing、MariaDB 导出/导入、inotify、程序目录同步风险和“半自动”边界的说明整理。
+- 个人原始文章：[《博客架构的第二次重构：VPS搬家引发的服务迁移与双活容灾实践》](https://blog.tangwudi.com/technology/homedatacenter13360/)，WordPress Post ID `13360`。本页依据原文对腾讯云到 Racknerd 的迁移、A/B/C 应用分类、Cloudflare Tunnel 多 connector 双活、可用性估算和“全封闭”安全策略的说明整理。
+- 个人原始文章：[《WordPress多活架构(简版)在个人博客中的落地方案》](https://blog.tangwudi.com/technology/homedatacenter13504/)，WordPress Post ID `13504`。本页依据原文对多活难题、Cloudflare Tunnel、rsync、主写节点、Worker 评论、APO、监控、减重云化和静态兜底的说明整理。
+- 个人原始文章：[《数据变更感知到自动导出：构建 WordPress 双活同步自动化运维的最后一跳(已废弃)》](https://blog.tangwudi.com/technology/homedatacenter13400/)，WordPress Post ID `13400`。本页依据原文对 binlog/触发器/inotify/checksum、`wp_posts`/`wp_comments` 时间戳、自动导出、cron/systemd/launchd 和已废弃边界的说明整理。
+- 个人原始文章：[《博客架构的第三次优化：WordPress双活节点调整与数据库导入注意事项》](https://blog.tangwudi.com/technology/homedatacenter13789/)，WordPress Post ID `13789`。本页依据原文对 Mac mini Docker Desktop/Keychain 问题、控制面/读服务节点重划、rsync 分发、读服务节点校验导入、Worker 三节点双写、MariaDB 版本兼容和首页静态化的说明整理。
+- 外部官方资料：[Cloudflare One Docs — Tunnel availability and failover](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-availability/)；[Deploy cloudflared replicas](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-availability/deploy-replicas/)。本页依据官方文档核对同一 Tunnel 最多 25 个 cloudflared replicas、每个 Replica 建立 4 条连接、最多对应 100 条连接，以及 replicas 不支持 round-robin/hash-based traffic steering、请求转发到最近 Replica 的说明；访问日期 2026-12-27。
 - 性质与范围：上述个人文章均来自作者在特定家庭数据中心、Cloudflare、WordPress、MariaDB、Docker 和跨境 VPS 环境下的实践；Cloudflare Tunnel Replica 规格已核对官方文档，其他 Cloudflare 产品能力、套餐、可用性估算、MariaDB 版本和脚本细节仍具有时间背景，未逐项外部核实。本页不将个人博客的最终一致性方案泛化为企业级高可用标准。
 
 ## 相关知识

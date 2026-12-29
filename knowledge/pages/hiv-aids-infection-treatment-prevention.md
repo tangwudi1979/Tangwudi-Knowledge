@@ -91,7 +91,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《生命与医学（二）：HIV 与艾滋病——从感染机制到现代医学的攻防战》**，WordPress Post ID `14837`，原文 URL：`https://blog.tangwudi.com/technology/cognition14837/`。本页依据原文对免疫防御、HIV 生命周期、CD4⁺ T 细胞损耗、cART、U=U、机会性感染、PEP/PrEP 和预防态度的说明整理。
+- 个人原始文章：[《生命与医学（二）：HIV 与艾滋病——从感染机制到现代医学的攻防战》](https://blog.tangwudi.com/technology/cognition14837/)，WordPress Post ID `14837`。本页依据原文对免疫防御、HIV 生命周期、CD4⁺ T 细胞损耗、cART、U=U、机会性感染、PEP/PrEP 和预防态度的说明整理。
 - 性质与范围：本文是作者的个人医学科普整理，原文没有附可直接核验的医学文献，也未针对个人病情；本页未引入外部资料核实或补充，不替代医生诊断、处方、暴露风险评估或现行公共卫生指南。
 
 ## 相关知识

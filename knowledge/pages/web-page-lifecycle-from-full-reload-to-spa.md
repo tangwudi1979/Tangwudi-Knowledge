@@ -68,7 +68,7 @@ React、Vue 等现代框架通过组件化、响应式和状态管理协助管�
 
 ## 来源与依据
 
-- 个人原始文章：**《Web的形态演化（三）： 页面生命周期的重新定义》**，WordPress Post ID `14831`，原文 URL：`https://blog.tangwudi.com/technology/cognition14831/`。本页依据原文对 MPA、AJAX、PJAX、SPA、框架组件生命周期及作者博客菜单现象的解释整理。
+- 个人原始文章：[《Web的形态演化（三）： 页面生命周期的重新定义》](https://blog.tangwudi.com/technology/cognition14831/)，WordPress Post ID `14831`。本页依据原文对 MPA、AJAX、PJAX、SPA、框架组件生命周期及作者博客菜单现象的解释整理。
 - 性质与范围：文章是概念性技术解释，输入未包含完整代码、框架版本或浏览器测试；本页不补写具体实现，也不把作者的菜单处理取舍推广为所有项目的建议。
 
 ## 相关知识

@@ -64,7 +64,7 @@ Ajax 通过 JavaScript 在后台向服务器发起异步请求，拿到数据后
 
 ## 来源与依据
 
-- 个人原始文章：**《由Ajax跨域问题开始的对当下Web开发核心基础概念的梳理(非程序员视角)》**，WordPress Post ID `12280`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12280/`。本页依据原文对 Ajax 历史、前后端、同源策略、跨域案例、JSONP/CORS/反向代理、普通用户表现和现代 Web 技术的说明整理。
+- 个人原始文章：[《由Ajax跨域问题开始的对当下Web开发核心基础概念的梳理(非程序员视角)》](https://blog.tangwudi.com/technology/homedatacenter12280/)，WordPress Post ID `12280`。本页依据原文对 Ajax 历史、前后端、同源策略、跨域案例、JSONP/CORS/反向代理、普通用户表现和现代 Web 技术的说明整理。
 - 性质与范围：文章是作者面向非程序员的 Web 基础概念梳理，不是浏览器安全规范或前端开发手册；具体浏览器行为、CORS 头和框架实现应以当前标准/文档为准。
 
 ## 相关知识

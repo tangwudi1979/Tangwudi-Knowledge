@@ -46,7 +46,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《谈谈Safari浏览器中的”欺骗性网站警告”功能》**，WordPress Post ID `12266`，原文 URL：`https://blog.tangwudi.com/technology/skill12266/`。本页依据原文对 Safari 警告、地区安全浏览提供商、Lookup/Update API、隐私和开关取舍的说明整理。
+- 个人原始文章：[《谈谈Safari浏览器中的”欺骗性网站警告”功能》](https://blog.tangwudi.com/technology/skill12266/)，WordPress Post ID `12266`。本页依据原文对 Safari 警告、地区安全浏览提供商、Lookup/Update API、隐私和开关取舍的说明整理。
 - 性质与范围：文章是作者对浏览器功能和网络讨论的个人整理；当前输入未保留苹果/Google/腾讯官方文档原文，本页未补写或外部核实当前地区政策和服务商实现。
 
 ## 相关知识

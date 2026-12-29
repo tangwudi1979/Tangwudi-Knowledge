@@ -95,11 +95,11 @@ Post ID 8423 记录作者因数据库误操作导致博客中断后，决定搭�
 
 ## 来源与依据
 
-- 个人原始文章：**《wordpress启用多站点模式并进行老站点到新站点的数据迁移》**，WordPress Post ID `12211`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12211/`。本页依据原文对旧站点开启多站点的限制、新建网络、程序目录迁移、XML 导入、上传限制、插件兼容和适用边界的说明整理。
+- 个人原始文章：[《wordpress启用多站点模式并进行老站点到新站点的数据迁移》](https://blog.tangwudi.com/technology/homedatacenter12211/)，WordPress Post ID `12211`。本页依据原文对旧站点开启多站点的限制、新建网络、程序目录迁移、XML 导入、上传限制、插件兼容和适用边界的说明整理。
 - 性质与范围：文章是作者在特定 WordPress/Docker、旧站点和多站点实验环境下的迁移记录；当前输入未保留完整配置、命令和截图，本页未补写或外部核实当前 WordPress 行为。
-- 个人原始文章：**《wordpress多节点”半自动”、”近乎”实时同步方案》**，WordPress Post ID `12174`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12174/`。本页依据原文对共用数据库/主从复制/本地数据库比较、Syncthing、MariaDB 导出/导入、inotify、实测和程序目录同步风险的说明整理。
+- 个人原始文章：[《wordpress多节点”半自动”、”近乎”实时同步方案》](https://blog.tangwudi.com/technology/homedatacenter12174/)，WordPress Post ID `12174`。本页依据原文对共用数据库/主从复制/本地数据库比较、Syncthing、MariaDB 导出/导入、inotify、实测和程序目录同步风险的说明整理。
 - 性质与范围：文章是作者在特定家庭数据中心、云主机、Syncthing 和 MariaDB 环境下的实践；当前输入未保留完整脚本和命令，本页未补写或外部核实当前版本行为。
-- 个人原始文章：**《使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份》**，WordPress Post ID `8423`，原文 URL：`https://blog.tangwudi.com/technology/docker8423/`。本页依据原文对 MariaDB/WordPress Docker、从站点、WPvivid/FTP、被动模式、Syncthing 替代和灾备边界的说明整理。
+- 个人原始文章：[《使用docker基于wordpress架设博客从站点并实现主从站点配置定期备份》](https://blog.tangwudi.com/technology/docker8423/)，WordPress Post ID `8423`。本页依据原文对 MariaDB/WordPress Docker、从站点、WPvivid/FTP、被动模式、Syncthing 替代和灾备边界的说明整理。
 - 性质与范围：文章是作者在特定 Docker、WPvivid、FTP、Syncthing 和家庭/云主机环境下的实践；当前输入未保留完整配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

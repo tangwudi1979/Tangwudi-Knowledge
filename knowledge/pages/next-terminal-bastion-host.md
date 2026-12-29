@@ -43,7 +43,7 @@ Next-terminal 的环境变量需要指定数据库类型、数据库主机/容�
 
 ## 来源与依据
 
-- 个人原始文章：**《搭建基于next-terminal的开源堡垒机》**，WordPress Post ID `841`，原文 URL：`https://blog.tangwudi.com/technology/docker841/`。本页依据原文对数据库利旧、MariaDB 初始化、`public-net`、guacd、Next-terminal 环境变量、默认账号和资产接入的说明整理。
+- 个人原始文章：[《搭建基于next-terminal的开源堡垒机》](https://blog.tangwudi.com/technology/docker841/)，WordPress Post ID `841`。本页依据原文对数据库利旧、MariaDB 初始化、`public-net`、guacd、Next-terminal 环境变量、默认账号和资产接入的说明整理。
 - 性质与范围：文章是作者在特定 Next-terminal、Guacamole、MariaDB、Docker 和家庭数据中心环境下的实践；当前输入未保留完整命令、变量名和截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

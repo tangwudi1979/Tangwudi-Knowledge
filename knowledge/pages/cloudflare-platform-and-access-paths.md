@@ -83,11 +83,11 @@ Origin Rules 的常见配置是：匹配传入请求的 HTTPS/主机名等条件
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(三) 如何进入CF的边缘网络及如何选择适合的回源方式》**，WordPress Post ID `12329`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12329/`。本页依据原文对边缘网络、橙云、自选 IP/Workers/WARP、公网 IP/Tunnel 回源、端口和 SSL 模式的说明整理。
+- 个人原始文章：[《cloudflare教程(三) 如何进入CF的边缘网络及如何选择适合的回源方式》](https://blog.tangwudi.com/technology/homedatacenter12329/)，WordPress Post ID `12329`。本页依据原文对边缘网络、橙云、自选 IP/Workers/WARP、公网 IP/Tunnel 回源、端口和 SSL 模式的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐、国内网络和家庭数据中心环境下的教程；当前输入未保留完整配置和截图，本页未补写或外部核实当前产品状态。
-- 个人原始文章：**《通过cloudflare的Origin Rules解决建站有公网IP却没有合法的80、443端口的问题》**，WordPress Post ID `7416`，原文 URL：`https://blog.tangwudi.com/technology/skill7416/`。本页依据原文对家庭宽带/未备案云主机端口问题、CDN 源站、Origin Rules 目标端口/Host/SNI、Tunnel 对比和国内速度边界的说明整理。
+- 个人原始文章：[《通过cloudflare的Origin Rules解决建站有公网IP却没有合法的80、443端口的问题》](https://blog.tangwudi.com/technology/skill7416/)，WordPress Post ID `7416`。本页依据原文对家庭宽带/未备案云主机端口问题、CDN 源站、Origin Rules 目标端口/Host/SNI、Tunnel 对比和国内速度边界的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare、家庭宽带/云主机和国内网络环境下的实践；当前输入未保留完整规则/截图，本页未补写或外部核实当前产品行为。
-- 个人原始文章：**《cloudflare教程(一) CF相关介绍及其对个人站长的助益》**，WordPress Post ID `12303`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12303/`。本页依据原文对 Cloudflare 公司/网络、CDN/DDoS/DNS/WAF/SSL/边缘计算/零信任、平台优势和个人站长使用场景的说明整理。
+- 个人原始文章：[《cloudflare教程(一) CF相关介绍及其对个人站长的助益》](https://blog.tangwudi.com/technology/homedatacenter12303/)，WordPress Post ID `12303`。本页依据原文对 Cloudflare 公司/网络、CDN/DDoS/DNS/WAF/SSL/边缘计算/零信任、平台优势和个人站长使用场景的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐、国内网络和家庭数据中心环境下的教程；当前输入未保留完整配置和截图，本页未补写或外部核实当前产品状态。
 
 ## 相关知识

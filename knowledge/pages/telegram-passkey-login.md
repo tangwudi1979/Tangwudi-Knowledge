@@ -74,7 +74,7 @@ Passkey 降低了对运营商短信的依赖，在苹果生态内更换设备时
 
 ## 来源与依据
 
-- 个人原始文章：**《Telegram 新设备登录提示 SMS fee？一次不依赖短信验证码的 Passkey 登录实践》**，WordPress Post ID `14070`，原文 URL：`https://blog.tangwudi.com/technology/skill14070/`。本页依据原文对 SMS Fee 现象、Passkey 私钥/公钥、iCloud 同步、第三方密码库、Telegram 绑定步骤、网络链路和备用通道边界的说明整理。
+- 个人原始文章：[《Telegram 新设备登录提示 SMS fee？一次不依赖短信验证码的 Passkey 登录实践》](https://blog.tangwudi.com/technology/skill14070/)，WordPress Post ID `14070`。本页依据原文对 SMS Fee 现象、Passkey 私钥/公钥、iCloud 同步、第三方密码库、Telegram 绑定步骤、网络链路和备用通道边界的说明整理。
 - 性质与范围：文章是作者在特定 Apple 设备、系统版本、Telegram 客户端和网络环境中的个人实践，不是 Passkey 标准或账号安全审计；产品界面、生态兼容性和网络条件具有时效性，本页未开展外部官方文档核实。
 
 ## 相关知识

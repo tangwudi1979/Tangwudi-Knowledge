@@ -47,7 +47,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《linux面板系列 使用宝塔面板(nginx)配置peertube(HLS)反向代理》**，WordPress Post ID `1972`，原文 URL：`https://blog.tangwudi.com/technology/linuxpanel1972/`。本页依据原文对播放现象、`proxy_buffering`/`proxy_cache` 说明和验证顺序整理。
+- 个人原始文章：[《linux面板系列 使用宝塔面板(nginx)配置peertube(HLS)反向代理》](https://blog.tangwudi.com/technology/linuxpanel1972/)，WordPress Post ID `1972`。本页依据原文对播放现象、`proxy_buffering`/`proxy_cache` 说明和验证顺序整理。
 - 性质与范围：文章是作者在宝塔 Nginx、PeerTube HLS 和特定客户端环境下的排障记录；当前输入未保留完整配置代码块，本页未补写具体指令或宣称其适用于全部 HLS 服务。
 
 ## 相关知识

@@ -78,7 +78,7 @@ MCP 不仅规定如何建立连接，也规定外部能力如何向 AI 应用描
 
 ## 来源与依据
 
-- 个人原始文章：**《从知识获取到能力调用：MCP 如何改变 AI 应用架构》**，WordPress Post ID `14729`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14729/`。本页依据原文对 RAG、Agent、MCP、Tool/Resource/Prompt、Chatbox 示例和 GitHub 仓库分析测试的说明整理。
+- 个人原始文章：[《从知识获取到能力调用：MCP 如何改变 AI 应用架构》](https://blog.tangwudi.com/technology/homedatacenter14729/)，WordPress Post ID `14729`。本页依据原文对 RAG、Agent、MCP、Tool/Resource/Prompt、Chatbox 示例和 GitHub 仓库分析测试的说明整理。
 - 性质与范围：文章描述的是作者当时的 MCP 产品、客户端和测试经验；输入中的界面截图和部分链接内容缺失，本页未补写具体配置或接口地址，也未查阅官方规范核实现行状态。
 
 ## 相关知识

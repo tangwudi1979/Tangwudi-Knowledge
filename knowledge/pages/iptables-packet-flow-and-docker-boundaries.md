@@ -100,8 +100,8 @@ Docker 发布端口时会自动添加 DNAT、FORWARD 转发和 MASQUERADE/SNAT �
 
 ## 来源与依据
 
-- 个人原始文章：**《理解 iptables：你真正需要掌握的不是规则，而是数据包的流向》**，WordPress Post ID `14037`，原文 URL：`https://blog.tangwudi.com/technology/skill14037/`。本页依据原文对 netfilter 路径、表链关系、Docker/NAT、VPS 场景、DOCKER-USER、排错命令和性能原理的说明整理。
-- 个人原始文章：**《基于 HTTP 代理的轻量旁路网关搭建：redsocks2 + iptables 实战指南》**，WordPress Post ID `13305`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13305/`。本页依据原文对网关定义、单臂旁路由/旁路网关区别、iptables/nftables、redsocks2/tun2socks、IP 转发、DNS/UDP 边界和协议兼容性的说明整理；未转载配置命令。
+- 个人原始文章：[《理解 iptables：你真正需要掌握的不是规则，而是数据包的流向》](https://blog.tangwudi.com/technology/skill14037/)，WordPress Post ID `14037`。本页依据原文对 netfilter 路径、表链关系、Docker/NAT、VPS 场景、DOCKER-USER、排错命令和性能原理的说明整理。
+- 个人原始文章：[《基于 HTTP 代理的轻量旁路网关搭建：redsocks2 + iptables 实战指南》](https://blog.tangwudi.com/technology/homedatacenter13305/)，WordPress Post ID `13305`。本页依据原文对网关定义、单臂旁路由/旁路网关区别、iptables/nftables、redsocks2/tun2socks、IP 转发、DNS/UDP 边界和协议兼容性的说明整理；未转载配置命令。
 - 性质与范围：原文是作者面向普通工程师的技术解释和实践记录，具体命令、Docker 规则和系统行为具有环境与版本背景；本页未开展外部官方文档核实，不将示例配置写成通用生产安全规范。
 
 ## 相关知识

@@ -62,7 +62,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《AI时代观察（一）：通才，不再只是天才的特权》**，WordPress Post ID `14722`，原文 URL：`https://blog.tangwudi.com/technology/cognition14722/`。本页依据原文对通才定义、三个障碍、认知负荷和 AI 认知协作的分析整理。
+- 个人原始文章：[《AI时代观察（一）：通才，不再只是天才的特权》](https://blog.tangwudi.com/technology/cognition14722/)，WordPress Post ID `14722`。本页依据原文对通才定义、三个障碍、认知负荷和 AI 认知协作的分析整理。
 - 性质与范围：原文是作者的概念性观察，没有实验数据、认知科学文献或对 AI 效果的量化验证；本页未引入外部资料核实，不将“认知外骨骼”写成已经证实的普遍结论。
 ## 相关知识
 

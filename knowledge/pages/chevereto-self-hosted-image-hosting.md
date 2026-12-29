@@ -53,8 +53,8 @@ Chevereto 可用 Docker Compose（内含数据库初始化）或 Docker run + �
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于chevereto搭建属于自己的图床》**，WordPress Post ID `7628`，原文 URL：`https://blog.tangwudi.com/technology/docker7628/`。本页依据原文对 MariaDB 初始化、Docker/目录、Web 安装、HTTPS/反向代理、相册/上传、公网发布和 API 后续的说明整理。
-- 个人原始文章：**《解决chevereto部署在反向代理后工作异常的问题》**，WordPress Post ID `282`，原文 URL：`https://blog.tangwudi.com/technology/docker282/`。本页依据原文对 HTTP/HTTPS 混合、`X-Forwarded-Proto`、`proxy_redirect`、多级 CDN/反向代理/WAF 和 WordPress 对比的说明整理。
+- 个人原始文章：[《使用docker基于chevereto搭建属于自己的图床》](https://blog.tangwudi.com/technology/docker7628/)，WordPress Post ID `7628`。本页依据原文对 MariaDB 初始化、Docker/目录、Web 安装、HTTPS/反向代理、相册/上传、公网发布和 API 后续的说明整理。
+- 个人原始文章：[《解决chevereto部署在反向代理后工作异常的问题》](https://blog.tangwudi.com/technology/docker282/)，WordPress Post ID `282`。本页依据原文对 HTTP/HTTPS 混合、`X-Forwarded-Proto`、`proxy_redirect`、多级 CDN/反向代理/WAF 和 WordPress 对比的说明整理。
 - 性质与范围：文章是作者在特定 Chevereto、Docker、反向代理/WAF 和网络环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

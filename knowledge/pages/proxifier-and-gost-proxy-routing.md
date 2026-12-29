@@ -53,9 +53,9 @@ gost 的主要模式：
 
 ## 来源与依据
 
-- 个人原始文章：**《使用proxifier让不支持而又需要使用代理的应用走代理(桌面版)》**，WordPress Post ID `11807`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11807/`。本页依据原文对 Proxifier 定位、Proxies/Rules、DNS、HTTP 代理技巧和代理链的说明整理。
+- 个人原始文章：[《使用proxifier让不支持而又需要使用代理的应用走代理(桌面版)》](https://blog.tangwudi.com/technology/homedatacenter11807/)，WordPress Post ID `11807`。本页依据原文对 Proxifier 定位、Proxies/Rules、DNS、HTTP 代理技巧和代理链的说明整理。
 - 性质与范围：文章是作者在特定 Windows/macOS、代理工具和应用环境下的经验；当前输入未保留完整界面/配置，本页未补写或外部核实当前软件版本行为。
-- 个人原始文章：**《使用gost搭建自己的代理服务器及转发代理链》**，WordPress Post ID `11796`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11796/`。本页依据原文对 gost 部署、`-L`/`-F`、协议、TLS/证书、代理链原理/方式和 Tailscale 配合的说明整理。
+- 个人原始文章：[《使用gost搭建自己的代理服务器及转发代理链》](https://blog.tangwudi.com/technology/homedatacenter11796/)，WordPress Post ID `11796`。本页依据原文对 gost 部署、`-L`/`-F`、协议、TLS/证书、代理链原理/方式和 Tailscale 配合的说明整理。
 - 性质与范围：文章是作者在特定 Linux/Windows/macOS 和代理环境下的教程；当前输入未保留完整命令/配置，本页未补写或外部核实当前 gost 版本行为。
 
 ## 相关知识

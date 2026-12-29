@@ -71,7 +71,7 @@ Cloudflare 提供的几种控制手段有不同边界：
 
 ## 来源与依据
 
-- 个人原始文章：**《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》**，WordPress Post ID `14860`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14860/`。本页依据原文对 Public Endpoint、UI Snippets、MCP、Search for Agents、安全风险和查询成本的说明及实际测试整理。
+- 个人原始文章：[《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》](https://blog.tangwudi.com/technology/homedatacenter14860/)，WordPress Post ID `14860`。本页依据原文对 Public Endpoint、UI Snippets、MCP、Search for Agents、安全风险和查询成本的说明及实际测试整理。
 - 性质与时效：产品接口、授权主机、CORS、Access、速率限制、Search for Agents 机制及成本均由作者在文章当时描述和测试，本次未查阅官方文档核实现行状态。输入中的部分代码、URL 和界面截图缺失，本页没有补写具体接口地址或代码。
 
 ## 相关知识

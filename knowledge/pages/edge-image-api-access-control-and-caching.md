@@ -60,7 +60,7 @@ v1.0 没有显式设置 `ETag` 和 `Cache-Control`，行为依赖默认缓存。
 
 ## 来源与依据
 
-- 个人原始文章：**《构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南》**，WordPress Post ID `13070`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13070/`。本页依据原文关于爬虫过滤、KV 限流、路径路由、失败降级、缓存控制、DDoS 边界和作者建议的论述整理。
+- 个人原始文章：[《构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南》](https://blog.tangwudi.com/technology/homedatacenter13070/)，WordPress Post ID `13070`。本页依据原文关于爬虫过滤、KV 限流、路径路由、失败降级、缓存控制、DDoS 边界和作者建议的论述整理。
 - 资料范围：输入中的代码块、实际路由地址和部分截图内容缺失；本页没有补写代码或 URL。Worker 免费额度、图像优化订阅条件、规则优先级和缓存时长均是作者当时的实践背景，本次未用外部资料核实现行产品状态。
 
 ## 相关知识

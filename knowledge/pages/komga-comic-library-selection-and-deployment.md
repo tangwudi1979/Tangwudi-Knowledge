@@ -50,7 +50,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《为什么我选择komga来搭建我的漫画库？》**，WordPress Post ID `124`，原文 URL：`https://blog.tangwudi.com/technology/skill124/`。本页依据作者对需求、Kavita 比较、Komga 功能及 Docker/NAS 部署条件的说明整理。
+- 个人原始文章：[《为什么我选择komga来搭建我的漫画库？》](https://blog.tangwudi.com/technology/skill124/)，WordPress Post ID `124`。本页依据作者对需求、Kavita 比较、Komga 功能及 Docker/NAS 部署条件的说明整理。
 - 资料范围：文章未提供完整部署配置和测试数据；文中体验账号信息未纳入知识页，避免记录不必要的登录凭据。
 
 ## 相关知识

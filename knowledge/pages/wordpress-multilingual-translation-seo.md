@@ -42,7 +42,7 @@ TranslatePress 免费版提供前端可视化翻译界面，可直接在页面�
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress站点实现多语言自动翻译及多语言SEO最佳实践(GTranslate及TranslatePress)》**，WordPress Post ID `12413`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12413/`。本页依据原文对静态/动态翻译、GTranslate、TranslatePress、CSR/SSR、多语言 SEO 和 Umami 短期观察的说明整理。
+- 个人原始文章：[《WordPress站点实现多语言自动翻译及多语言SEO最佳实践(GTranslate及TranslatePress)》](https://blog.tangwudi.com/technology/homedatacenter12413/)，WordPress Post ID `12413`。本页依据原文对静态/动态翻译、GTranslate、TranslatePress、CSR/SSR、多语言 SEO 和 Umami 短期观察的说明整理。
 - 性质与范围：文章是作者在特定 WordPress、插件版本、翻译 API 和统计周期下的实践；当前输入未保留完整插件配置、截图和统计明细，本页未补写或外部核实 SEO 效果。
 
 ## 相关知识

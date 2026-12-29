@@ -51,7 +51,7 @@ V免签分为：
 
 ## 来源与依据
 
-- 个人原始文章：**《linux面板系列 基于宝塔面板以源码方式部署V免签》**，WordPress Post ID `5518`，原文 URL：`https://blog.tangwudi.com/technology/linuxpanel5518/`。本页依据原文对 V免签原理、宝塔 MySQL/PHP/phpMyAdmin、源码/数据库、系统/监控端、通信密钥、Android/PC 监控和测试的说明整理。
+- 个人原始文章：[《linux面板系列 基于宝塔面板以源码方式部署V免签》](https://blog.tangwudi.com/technology/linuxpanel5518/)，WordPress Post ID `5518`。本页依据原文对 V免签原理、宝塔 MySQL/PHP/phpMyAdmin、源码/数据库、系统/监控端、通信密钥、Android/PC 监控和测试的说明整理。
 - 性质与范围：文章是作者在特定宝塔、MySQL/PHP、V免签源码和支付监控环境下的实践；当前输入未保留完整源码/配置/截图，本页未补写或外部核实当前支付平台/监控软件状态，也不构成支付合规建议。
 
 ## 相关知识

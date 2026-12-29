@@ -57,5 +57,5 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《六张 SIM 卡、两台手机：一次个人通信方案的重新整理》**，WordPress Post ID `14853`，原文 URL：`https://blog.tangwudi.com/technology/lifeway14853/`。本页依据作者对号码分配、iPhone 组合限制、Pixel VoLTE 调整、短信盒子和物尽其用原则的实践记录整理。
+- 个人原始文章：[《六张 SIM 卡、两台手机：一次个人通信方案的重新整理》](https://blog.tangwudi.com/technology/lifeway14853/)，WordPress Post ID `14853`。本页依据作者对号码分配、iPhone 组合限制、Pixel VoLTE 调整、短信盒子和物尽其用原则的实践记录整理。
 - 性质与范围：手机组合、运营商兼容性、工具配置和短信盒子效果均来自作者当时环境与自述，文章未开展外部验证，也未提供完整配置代码；本页不补写缺失命令，不构成通用通信或安全操作指南。

@@ -68,7 +68,7 @@ Cloudflare Tunnel 的核心变化是访问模型：家庭服务器主动向外�
 
 ## 来源与依据
 
-- 个人原始文章：**《基于 Cloudflare 的 Emby 影视展示站改造：从公网发布到访问体验优化》**，WordPress Post ID `14310`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14310/`。本页依据原文对 Cloudflare Tunnel、展示实例、Guest 账号、Cache Rules、Worker 启动页和静态化设想的说明整理。
+- 个人原始文章：[《基于 Cloudflare 的 Emby 影视展示站改造：从公网发布到访问体验优化》](https://blog.tangwudi.com/technology/homedatacenter14310/)，WordPress Post ID `14310`。本页依据原文对 Cloudflare Tunnel、展示实例、Guest 账号、Cache Rules、Worker 启动页和静态化设想的说明整理。
 - 性质与范围：文章是作者对个人 Emby 展示站的实践记录，缓存路径、Worker 代码和实际运行效果在当前摄入输入中未完整保留；本页未开展外部产品文档或性能测试核实，不将个人配置外推为通用方案。
 
 ## 相关知识

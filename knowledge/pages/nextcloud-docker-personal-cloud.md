@@ -55,8 +55,8 @@ OnlyOffice 的 `data` 挂载目录可用于放置公网域名证书：在 `data/
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于nextcloud搭建自己的个人网盘》**，WordPress Post ID `11827`，原文 URL：`https://blog.tangwudi.com/technology/docker11827/`。本页依据原文对 MariaDB/public-net、预部署/目录挂载、初始化、可信域名、反向代理/HSTS、Redis、升级、客户端和 Obsidian 同步的说明整理。
-- 个人原始文章：**《为nextcloud部署onlyoffice容器》**，WordPress Post ID `289`，原文 URL：`https://blog.tangwudi.com/technology/docker289/`。本页依据原文对 Redis/public-net、OnlyOffice 端口、固定 JWT secret、挂载目录、example、Nextcloud 插件、内网/公网 HTTPS、证书和反向代理的说明整理。
+- 个人原始文章：[《使用docker基于nextcloud搭建自己的个人网盘》](https://blog.tangwudi.com/technology/docker11827/)，WordPress Post ID `11827`。本页依据原文对 MariaDB/public-net、预部署/目录挂载、初始化、可信域名、反向代理/HSTS、Redis、升级、客户端和 Obsidian 同步的说明整理。
+- 个人原始文章：[《为nextcloud部署onlyoffice容器》](https://blog.tangwudi.com/technology/docker289/)，WordPress Post ID `289`。本页依据原文对 Redis/public-net、OnlyOffice 端口、固定 JWT secret、挂载目录、example、Nextcloud 插件、内网/公网 HTTPS、证书和反向代理的说明整理。
 - 性质与范围：文章是作者在特定 Docker、MariaDB、Redis、Nextcloud、OnlyOffice 和反向代理环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前镜像/版本行为。
 
 ## 相关知识

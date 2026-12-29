@@ -35,7 +35,7 @@ IPTVnator 由前端和后端两个 Docker 容器组成：
 
 ## 来源与依据
 
-- 个人原始文章：**《使用IPTVnator搭建基于web的IPTV在线播放平台》**，WordPress Post ID `6071`，原文 URL：`https://blog.tangwudi.com/technology/docker6071/`。本页依据原文对 IPTVnator 前后端 Docker、M3U/EPG 功能、播放列表添加、播放器兼容和 udpxy 测试的说明整理。
+- 个人原始文章：[《使用IPTVnator搭建基于web的IPTV在线播放平台》](https://blog.tangwudi.com/technology/docker6071/)，WordPress Post ID `6071`。本页依据原文对 IPTVnator 前后端 Docker、M3U/EPG 功能、播放列表添加、播放器兼容和 udpxy 测试的说明整理。
 - 性质与范围：文章是作者在特定 IPTVnator 版本、Docker、网络直播源和电信 IPTV/udpxy 环境下的试验；当前输入未保留完整命令/截图，本页未补写或外部核实当前播放器能力。
 
 ## 相关知识

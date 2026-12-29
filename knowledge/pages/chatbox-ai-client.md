@@ -82,7 +82,7 @@ Chatbox 本身没有官方跨设备自动同步，作者用云盘加符号链接
 
 ## 来源与依据
 
-- 个人原始文章：**《最便捷的 AI App 前端：Chatbox 全面介绍 + 使用指南》**，WordPress Post ID `13567`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13567/`。本页依据原文对 AI 前端比较、Chatbox 安装与模型提供方、默认模型、联网搜索、MCP、知识库、助手、订阅服务、跨设备同步和后话的说明整理。
+- 个人原始文章：[《最便捷的 AI App 前端：Chatbox 全面介绍 + 使用指南》](https://blog.tangwudi.com/technology/homedatacenter13567/)，WordPress Post ID `13567`。本页依据原文对 AI 前端比较、Chatbox 安装与模型提供方、默认模型、联网搜索、MCP、知识库、助手、订阅服务、跨设备同步和后话的说明整理。
 - 性质与范围：文章是作者在特定 Chatbox 版本、OpenRouter/OpenAI 配置、操作系统和订阅信息下的使用指南，不是完整产品评测或官方文档；价格、模型、套餐、MCP 服务和同步方式均可能变化，当前输入未保留具体 API 地址、路径、命令和截图，本页未补写实现或开展外部核实。
 
 ## 相关知识

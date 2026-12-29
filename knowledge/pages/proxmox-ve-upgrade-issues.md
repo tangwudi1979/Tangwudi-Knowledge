@@ -45,7 +45,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《PVE 7.4升级8.1的时候”pve-apt-hook”报错导致升级失败问题的解决》**，WordPress Post ID `11955`，原文 URL：`https://blog.tangwudi.com/technology/skill11955/`。本页依据原文对 pve-apt-hook 报错、Ceph 依赖、librados2/librbd1、重装 proxmox-ve、备份和全新安装替代方案的说明整理。
+- 个人原始文章：[《PVE 7.4升级8.1的时候”pve-apt-hook”报错导致升级失败问题的解决》](https://blog.tangwudi.com/technology/skill11955/)，WordPress Post ID `11955`。本页依据原文对 pve-apt-hook 报错、Ceph 依赖、librados2/librbd1、重装 proxmox-ve、备份和全新安装替代方案的说明整理。
 - 性质与范围：文章是作者在特定 PVE 7.4/8.1、Ceph 依赖和闲置服务器环境下的排错记录；当前输入未保留完整命令/配置/日志，本页未补写或外部核实当前升级流程。
 
 ## 相关知识

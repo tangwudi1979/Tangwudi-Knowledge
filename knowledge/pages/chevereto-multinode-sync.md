@@ -50,7 +50,7 @@ Chevereto 的图片存放在程序目录下的 `images` 等目录，但相册、
 
 ## 来源与依据
 
-- 个人原始文章：**《chevereto图床多节点定时自动同步教程》**，WordPress Post ID `12153`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12153/`。本页依据原文对 Chevereto 图片/数据库同步、Syncthing、`mysqldump`、备用/镜像节点导入、计划任务和数据新鲜度的说明整理。
+- 个人原始文章：[《chevereto图床多节点定时自动同步教程》](https://blog.tangwudi.com/technology/homedatacenter12153/)，WordPress Post ID `12153`。本页依据原文对 Chevereto 图片/数据库同步、Syncthing、`mysqldump`、备用/镜像节点导入、计划任务和数据新鲜度的说明整理。
 - 性质与范围：文章是作者在特定家庭数据中心、腾讯云、Docker、Syncthing 和 MariaDB 环境下的实践；当前输入未保留完整脚本、路径和截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

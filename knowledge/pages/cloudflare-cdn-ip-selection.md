@@ -56,7 +56,7 @@ Anycast IP 把同一 IP 地址分配给多个位置的节点，网络根据路�
 
 ## 来源与依据
 
-- 个人原始文章：**《从Cloudflare CDN实现网站加速访问的”核心理念与实践”谈大家耳熟能详的”自选IP”、”优选IP”、”优选域名”》**，WordPress Post ID `12554`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12554/`。本页依据原文对 DNS、CDN、Anycast、Cloudflare 国内现状、回源、缓存/Worker/分层缓存/Argo/Tunnel 和自选 IP 的说明整理。
+- 个人原始文章：[《从Cloudflare CDN实现网站加速访问的”核心理念与实践”谈大家耳熟能详的”自选IP”、”优选IP”、”优选域名”》](https://blog.tangwudi.com/technology/homedatacenter12554/)，WordPress Post ID `12554`。本页依据原文对 DNS、CDN、Anycast、Cloudflare 国内现状、回源、缓存/Worker/分层缓存/Argo/Tunnel 和自选 IP 的说明整理。
 - 性质与范围：文章是作者对 Cloudflare 加速原理的个人解释和测试记录，不是 Cloudflare 官方文档；TTFB 数字、国内节点和企业服务情况具有时间背景，本页未开展外部核实。
 
 ## 相关知识

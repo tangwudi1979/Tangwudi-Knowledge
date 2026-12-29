@@ -63,7 +63,7 @@ VPS + 云存储方案通常在服务器保存一个文本清单，每行一个�
 
 ## 来源与依据
 
-- 个人原始文章：**《构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南》**，WordPress Post ID `13070`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13070/`。本页依据原文的方案比较、组件职责、资源组织、版本演进、部署状态和作者判断整理。
+- 个人原始文章：[《构建高效且安全的随机图片API：Cloudflare Worker + R2 + KV 实战指南》](https://blog.tangwudi.com/technology/homedatacenter13070/)，WordPress Post ID `13070`。本页依据原文的方案比较、组件职责、资源组织、版本演进、部署状态和作者判断整理。
 - 资料范围：输入中的代码块、实际路由地址和部分截图内容在清洗后缺失；本页保留原文文字能够确认的架构和条件，不复原缺失代码。文章涉及的免费额度、计费、产品功能和规则优先级按其写作时背景记录，未引入外部资料核实现行状态。
 
 ## 相关知识

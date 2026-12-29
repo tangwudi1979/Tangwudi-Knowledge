@@ -51,7 +51,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《AI多模态的模型梳理：从文字生成图像、视频等到chatgpt-web-midjourney-proxy实操》**，WordPress Post ID `12718`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12718/`。本页依据原文对 AI 需求分层、图像/视频/TTS/音乐模型、chatgpt-web-midjourney-proxy 部署方式和作者实测的说明整理。
+- 个人原始文章：[《AI多模态的模型梳理：从文字生成图像、视频等到chatgpt-web-midjourney-proxy实操》](https://blog.tangwudi.com/technology/homedatacenter12718/)，WordPress Post ID `12718`。本页依据原文对 AI 需求分层、图像/视频/TTS/音乐模型、chatgpt-web-midjourney-proxy 部署方式和作者实测的说明整理。
 - 性质与范围：文章是作者对多模态模型和第三方聚合工具的概览与体验记录，不是模型技术规格或产品官方文档；当前输入未保留完整配置和截图，本页未补写或开展外部核实。
 
 ## 相关知识

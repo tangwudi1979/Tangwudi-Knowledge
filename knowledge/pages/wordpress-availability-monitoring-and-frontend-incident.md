@@ -113,10 +113,10 @@ Cloudflare Notifications 支持将运行状况检查、Tunnel 状态、安全事
 
 ## 来源与依据
 
-- 个人原始文章：**《服务正常，页面却未必正常：一次 WordPress 前端故障排查》**，WordPress Post ID `14823`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14823/`。本页依据作者对监控体系演进、蜂窝网络故障、WP Editor.md 内网资源、CDN 恢复验证及真实用户体验边界的记录整理。
-- 个人原始文章：**《WordPress 健康检查接口优化：使用 204 响应打造探活插件》**，WordPress Post ID `13534`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13534/`。本页依据原文对自定义健康页面的问题、REST API 插件方式、204 响应、`permission_callback`、验证和适用边界说明整理。
-- 个人原始文章：**《Cloudflare 监控告警组合实战：运行状况检查 + 事件警报带来的轻量化运维体验》**，WordPress Post ID `13256`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13256/`。本页依据原文对自建 Uptime 的局限、Cloudflare 运行状况检查、Notifications、邮件/139/Webhook/Bark 通知和套餐边界的说明整理。
-- 个人原始文章：**《一个”馒头”引发的血案:记因为升级tailscale而引发的这几天博客访问异常的现象》**，WordPress Post ID `12799`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12799/`。本页依据原文对 Tailscale 1.78.1 升级、macOS 固定 IP 变化、灾备探测误判、Tunnel 多 connector 和割接经验说明整理。
+- 个人原始文章：[《服务正常，页面却未必正常：一次 WordPress 前端故障排查》](https://blog.tangwudi.com/technology/homedatacenter14823/)，WordPress Post ID `14823`。本页依据作者对监控体系演进、蜂窝网络故障、WP Editor.md 内网资源、CDN 恢复验证及真实用户体验边界的记录整理。
+- 个人原始文章：[《WordPress 健康检查接口优化：使用 204 响应打造探活插件》](https://blog.tangwudi.com/technology/homedatacenter13534/)，WordPress Post ID `13534`。本页依据原文对自定义健康页面的问题、REST API 插件方式、204 响应、`permission_callback`、验证和适用边界说明整理。
+- 个人原始文章：[《Cloudflare 监控告警组合实战：运行状况检查 + 事件警报带来的轻量化运维体验》](https://blog.tangwudi.com/technology/homedatacenter13256/)，WordPress Post ID `13256`。本页依据原文对自建 Uptime 的局限、Cloudflare 运行状况检查、Notifications、邮件/139/Webhook/Bark 通知和套餐边界的说明整理。
+- 个人原始文章：[《一个”馒头”引发的血案:记因为升级tailscale而引发的这几天博客访问异常的现象》](https://blog.tangwudi.com/technology/homedatacenter12799/)，WordPress Post ID `12799`。本页依据原文对 Tailscale 1.78.1 升级、macOS 固定 IP 变化、灾备探测误判、Tunnel 多 connector 和割接经验说明整理。
 - 性质与范围：故障原因和修复效果来自作者实际排查；文章没有给出 CDN 最初异常的根本原因、插件版本细节或长期稳定性数据。本页未引入外部资料，不将单次故障外推为所有 WordPress 站点必然存在的问题。
 
 ## 相关知识

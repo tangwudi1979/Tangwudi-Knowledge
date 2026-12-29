@@ -40,6 +40,6 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《使用chevereto给图片增加水印》**，WordPress Post ID `167`，原文 URL：`https://blog.tangwudi.com/technology/docker167/`。本页依据作者对 Chevereto 水印开关、用户范围和四项参数的说明整理。
+- 个人原始文章：[《使用chevereto给图片增加水印》](https://blog.tangwudi.com/technology/docker167/)，WordPress Post ID `167`。本页依据作者对 Chevereto 水印开关、用户范围和四项参数的说明整理。
 - 资料范围：文章篇幅较短，输入未保留截图；本页未引入外部文档，也不将作者的参数偏好推广为通用配置。
 - [Obsidian 图片自动上传：PicGo-Core 与 Chevereto 图床链路](./obsidian-picgo-core-chevereto-image-upload.md)：该页记录图片从 Obsidian 通过 PicGo-Core 上传到 Chevereto 的客户端链路；本页记录图片进入 Chevereto 后的水印配置，两者分别覆盖上传写入和内容处理。

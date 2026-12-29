@@ -118,12 +118,12 @@ Post ID 11968 补充了 TrinityCore 3.3.5 NPCBot 的一个具体定制操作：N
 
 ## 来源与依据
 
-- 个人原始文章：**《从 TrinityCore 开始：为什么我会选择搭建一个属于自己的魔兽世界服务器》**，WordPress Post ID `1`，原文 URL：`https://blog.tangwudi.com/game/trinitycore1/`。本页依据作者对 3.3.5a 与 master 的选型比较、WLK 评价及长期维护范围的说明整理。
+- 个人原始文章：[《从 TrinityCore 开始：为什么我会选择搭建一个属于自己的魔兽世界服务器》](https://blog.tangwudi.com/game/trinitycore1/)，WordPress Post ID `1`。本页依据作者对 3.3.5a 与 master 的选型比较、WLK 评价及长期维护范围的说明整理。
 - 性质与范围：本文是作者的选型判断和系列引言，未提供具体编译、数据库或脚本操作，也未进行外部版本现状核实。
-- 个人原始文章：**《Trinitycore系列 修改npcbot机器人的名字为中文名的图文教程》**，WordPress Post ID `11968`，原文 URL：`https://blog.tangwudi.com/technology/entertainment11968/`。本页依据原文对 `.npcbot lookup`、职业/种族编号、`creature_template` 改名、重启和客户端缓存边界的说明整理。
+- 个人原始文章：[《Trinitycore系列 修改npcbot机器人的名字为中文名的图文教程》](https://blog.tangwudi.com/technology/entertainment11968/)，WordPress Post ID `11968`。本页依据原文对 `.npcbot lookup`、职业/种族编号、`creature_template` 改名、重启和客户端缓存边界的说明整理。
 - 性质与范围：文章是作者在特定 TrinityCore 3.3.5/NPCBot 版本下的操作记录；当前输入未保留完整 SQL 和截图，本页未补写或外部核实当前版本编号。
-- 个人原始文章：**《Trinitycore系列 3.3.5版本npcbot常用命令》**，WordPress Post ID `5601`，原文 URL：`https://blog.tangwudi.com/technology/entertainment5601/`。本页依据原文对 NPCBot lookup/spawn/move/delete、set、command、order、distance、vehicle、dump 等常用命令的说明整理。
-- 个人原始文章：**《Trinitycore系列 3.3.5(24011)版本添加npcbots机器人》**，WordPress Post ID `350`，原文 URL：`https://blog.tangwudi.com/game/trinitycore350/`。本页依据原文对 NPCBot/Playbot 取舍、NPCBots commit 兼容、NPCBots.patch、CMake/make、worldserver.conf、world/characters/auth SQL 和重启的说明整理。
-- 个人原始文章：**《Trinitycore系列 部署魔兽世界Trinitycore 3.3.5注册网站》**，WordPress Post ID `225`，原文 URL：`https://blog.tangwudi.com/game/trinitycore225/`。本页依据原文对 WoWSimpleRegistration、PHP 7.4/扩展、gmp、config.php、数据库远程权限、宝塔/Docker Web 和数据库常开边界的说明整理。
-- 个人原始文章：**《Trinitycore系列 魔兽世界Trinitycore 3.3.5(24011)版本搭建傻瓜书》**，WordPress Post ID `180`，原文 URL：`https://blog.tangwudi.com/game/trinitycore180/`。本页依据原文对 Debian 12/PVE、依赖、CMake/genrev/Boost、编译、地图、配置、auth/characters/world、TDB、远程数据库权限、启动和 GM/realmlist 的说明整理。
+- 个人原始文章：[《Trinitycore系列 3.3.5版本npcbot常用命令》](https://blog.tangwudi.com/technology/entertainment5601/)，WordPress Post ID `5601`。本页依据原文对 NPCBot lookup/spawn/move/delete、set、command、order、distance、vehicle、dump 等常用命令的说明整理。
+- 个人原始文章：[《Trinitycore系列 3.3.5(24011)版本添加npcbots机器人》](https://blog.tangwudi.com/game/trinitycore350/)，WordPress Post ID `350`。本页依据原文对 NPCBot/Playbot 取舍、NPCBots commit 兼容、NPCBots.patch、CMake/make、worldserver.conf、world/characters/auth SQL 和重启的说明整理。
+- 个人原始文章：[《Trinitycore系列 部署魔兽世界Trinitycore 3.3.5注册网站》](https://blog.tangwudi.com/game/trinitycore225/)，WordPress Post ID `225`。本页依据原文对 WoWSimpleRegistration、PHP 7.4/扩展、gmp、config.php、数据库远程权限、宝塔/Docker Web 和数据库常开边界的说明整理。
+- 个人原始文章：[《Trinitycore系列 魔兽世界Trinitycore 3.3.5(24011)版本搭建傻瓜书》](https://blog.tangwudi.com/game/trinitycore180/)，WordPress Post ID `180`。本页依据原文对 Debian 12/PVE、依赖、CMake/genrev/Boost、编译、地图、配置、auth/characters/world、TDB、远程数据库权限、启动和 GM/realmlist 的说明整理。
 - 性质与范围：文章是作者在特定 TrinityCore 3.3.5/24011、Debian 12、PVE、MariaDB/MySQL 和客户端 12340 环境下的操作记录；当前输入未保留完整命令、配置和截图，本页未补写或外部核实当前版本兼容关系。

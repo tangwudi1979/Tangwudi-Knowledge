@@ -79,7 +79,7 @@ updated: 2026-12-27
 
 ## 来源与依据
 
-- 个人原始文章：**《用 rsync 优雅解决跨国 VPS 文件同步的顽疾》**，WordPress Post ID `13475`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13475/`。本页依据原文对 SCP 传输问题、三种方案比较、rsync 能力与版本、断点续传参数、目录同步、macOS 安装、SSH 传输、脚本重试和网络不可预测性的说明整理。
+- 个人原始文章：[《用 rsync 优雅解决跨国 VPS 文件同步的顽疾》](https://blog.tangwudi.com/technology/homedatacenter13475/)，WordPress Post ID `13475`。本页依据原文对 SCP 传输问题、三种方案比较、rsync 能力与版本、断点续传参数、目录同步、macOS 安装、SSH 传输、脚本重试和网络不可预测性的说明整理。
 - 性质与范围：文章是作者在家庭 Mac mini、芝加哥 Racknerd VPS 和特定跨境链路下的运维实践，不是 rsync 官方手册或网络服务商评测；VPS 限速原因、版本路径、传输速度和脚本细节均具有时间与环境背景，本页未开展外部核实。
 
 ## 相关知识

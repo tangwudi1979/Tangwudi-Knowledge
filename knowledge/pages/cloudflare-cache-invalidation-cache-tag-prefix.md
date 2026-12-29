@@ -88,8 +88,8 @@ Cloudflare 在把响应返回给访客前会删除 Cache-Tag 响应头，因此�
 
 ## 来源与依据
 
-- 个人原始文章：**《通过 Cloudflare 实现精准缓存清除：Cache-Tag 与前缀方式实战》**，WordPress Post ID `13224`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13224/`。本页依据原文对缓存清除方式、Cache-Tag 设置、路径前缀、API、验证方法和 APO 边界的说明整理。
-- 个人原始文章：**《Cloudflare APO 缓存失效解析：Cf-Cache-Status BYPASS 的原因与解决方案》**，WordPress Post ID `13164`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13164/`。本页依据原文对 APO 响应头、正常/硬性重载、WP Editor.md Cookie、Cookie 拦截和 Code Snippets 的说明整理。
+- 个人原始文章：[《通过 Cloudflare 实现精准缓存清除：Cache-Tag 与前缀方式实战》](https://blog.tangwudi.com/technology/homedatacenter13224/)，WordPress Post ID `13224`。本页依据原文对缓存清除方式、Cache-Tag 设置、路径前缀、API、验证方法和 APO 边界的说明整理。
+- 个人原始文章：[《Cloudflare APO 缓存失效解析：Cf-Cache-Status BYPASS 的原因与解决方案》](https://blog.tangwudi.com/technology/homedatacenter13164/)，WordPress Post ID `13164`。本页依据原文对 APO 响应头、正常/硬性重载、WP Editor.md Cookie、Cookie 拦截和 Code Snippets 的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐、WordPress 主题、APO/页面规则和测试站点下的实践，不是 Cloudflare 官方文档；套餐能力、缓存行为、API 结构和 APO 事件覆盖范围具有时间背景，当前输入未保留完整代码和请求示例，本页未补写或开展外部核实。
 
 ## 相关知识

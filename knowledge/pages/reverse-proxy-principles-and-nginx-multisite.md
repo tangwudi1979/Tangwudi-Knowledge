@@ -72,9 +72,9 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《家庭数据中心-应用发布之反向代理篇（下）》**，WordPress Post ID `488`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter488/`。本页依据原文对三级域名、动态 DNS、Host、X-Real-IP/X-Forwarded-For、多层代理和配置边界的说明整理。
-- 个人原始文章：**《家庭数据中心-应用发布之反向代理篇（上）》**，WordPress Post ID `464`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter464/`。本页依据原文对正向/反向/透明代理、IPv4/IPv6/无公网 IP 发布模式、CDN/Cloudflare 端口和动态域名的说明整理。
-- 个人原始文章：**《单容器nginx、单容器php(一个版本)之多站点共用》**，WordPress Post ID `192`，原文 URL：`https://blog.tangwudi.com/technology/docker192/`。本页依据原文对单 Nginx/单 PHP-FPM、public-net、默认文件复制、共享站点路径、每站点 conf、FastCGI 和 PHP 扩展的说明整理。
+- 个人原始文章：[《家庭数据中心-应用发布之反向代理篇（下）》](https://blog.tangwudi.com/technology/homedatacenter488/)，WordPress Post ID `488`。本页依据原文对三级域名、动态 DNS、Host、X-Real-IP/X-Forwarded-For、多层代理和配置边界的说明整理。
+- 个人原始文章：[《家庭数据中心-应用发布之反向代理篇（上）》](https://blog.tangwudi.com/technology/homedatacenter464/)，WordPress Post ID `464`。本页依据原文对正向/反向/透明代理、IPv4/IPv6/无公网 IP 发布模式、CDN/Cloudflare 端口和动态域名的说明整理。
+- 个人原始文章：[《单容器nginx、单容器php(一个版本)之多站点共用》](https://blog.tangwudi.com/technology/docker192/)，WordPress Post ID `192`。本页依据原文对单 Nginx/单 PHP-FPM、public-net、默认文件复制、共享站点路径、每站点 conf、FastCGI 和 PHP 扩展的说明整理。
 - 性质与范围：文章是作者在家庭宽带、Nginx、PHP-FPM、Docker、宝塔/1Panel 和多应用发布环境下的实践；当前输入未保留完整配置代码和拓扑图，本页未补写未出现的变量值。
 
 ## 相关知识

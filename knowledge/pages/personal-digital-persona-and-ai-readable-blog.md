@@ -90,7 +90,7 @@ AI 时代，用户越来越习惯直接提出目标，让 AI 完成检索、总�
 
 ## 来源与依据
 
-- 个人原始文章：**《AI时代个人博客的价值重构（二）：从内容记录到数字人格——如何让 AI 理解“我是谁”》**，WordPress Post ID `14690`，原文 URL：`https://blog.tangwudi.com/technology/cognition14690/`。本页依据原文对平台互联网、个人博客、SEO/GEO、JSON-LD、作者实体、AI 观察和数字孪生设想的论述整理。
+- 个人原始文章：[《AI时代个人博客的价值重构（二）：从内容记录到数字人格——如何让 AI 理解“我是谁”》](https://blog.tangwudi.com/technology/cognition14690/)，WordPress Post ID `14690`。本页依据原文对平台互联网、个人博客、SEO/GEO、JSON-LD、作者实体、AI 观察和数字孪生设想的论述整理。
 - 性质与范围：文章是作者对个人博客实践和 AI 产品观察的总结，未提供对照实验或官方标准核验；`llms.txt`、JSON-LD 和 AI 产品行为具有时间与产品背景，本页未开展外部核实，不将作者观察写成普遍规律。
 
 ## 相关知识

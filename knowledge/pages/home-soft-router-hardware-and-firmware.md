@@ -115,8 +115,8 @@ X-WRT 完整版还提供 Aria2、动态 DNS、p910nd 打印服务器、Docker CE
 
 ## 来源与依据
 
-- 个人原始文章：**《友善 NanoPi 系列软路由选型与刷机：R2S Plus + FriendlyWrt 实战》**，WordPress Post ID `13463`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13463/`。本页依据原文对 NanoPi 选型、FriendlyWrt/其他固件、SD/eMMC/USB 刷机、初始化、OpenClash 依赖和双重 NAT 问题的说明整理。
-- 个人原始文章：**《用 X-WRT 改造退役小主机：主路由的另类选择》**，WordPress Post ID `13447`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13447/`。本页依据原文对爱快多拨/Docker 局限、X-WRT 定位、镜像/引导、x86 克隆、网络防火墙、Full Cone NAT、NAT Flow、服务和固件选择的说明整理。
+- 个人原始文章：[《友善 NanoPi 系列软路由选型与刷机：R2S Plus + FriendlyWrt 实战》](https://blog.tangwudi.com/technology/homedatacenter13463/)，WordPress Post ID `13463`。本页依据原文对 NanoPi 选型、FriendlyWrt/其他固件、SD/eMMC/USB 刷机、初始化、OpenClash 依赖和双重 NAT 问题的说明整理。
+- 个人原始文章：[《用 X-WRT 改造退役小主机：主路由的另类选择》](https://blog.tangwudi.com/technology/homedatacenter13447/)，WordPress Post ID `13447`。本页依据原文对爱快多拨/Docker 局限、X-WRT 定位、镜像/引导、x86 克隆、网络防火墙、Full Cone NAT、NAT Flow、服务和固件选择的说明整理。
 - 性质与范围：文章是作者在特定 NanoPi R2S Plus、FriendlyWrt 版本、爱快主路由和家庭网络环境中的实践，不是通用硬件评测或刷机教程；硬件价格、功耗、固件版本、命令和网络拓扑均具有时间与环境背景，本页未开展外部核实。
 
 ## 相关知识

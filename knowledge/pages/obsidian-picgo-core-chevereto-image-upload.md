@@ -81,9 +81,9 @@ Post ID 8569 记录较早的图形化方案：Chevereto + PicGo App + Obsidian �
 
 ## 来源与依据
 
-- 个人原始文章：**《Obsidian 图片自动上传：PicGo-Core 对接 Chevereto 图床实战》**，WordPress Post ID `13652`，原文 URL：`https://blog.tangwudi.com/technology/skill13652/`。本页依据原文对 Chevereto/R2 容灾链路、PicGo App 通信问题、PicGo-Core 区别、本地安装、Node.js 版本、插件配置、分层验证和 Windows 边界说明的整理。
+- 个人原始文章：[《Obsidian 图片自动上传：PicGo-Core 对接 Chevereto 图床实战》](https://blog.tangwudi.com/technology/skill13652/)，WordPress Post ID `13652`。本页依据原文对 Chevereto/R2 容灾链路、PicGo App 通信问题、PicGo-Core 区别、本地安装、Node.js 版本、插件配置、分层验证和 Windows 边界说明的整理。
 - 性质与范围：文章是作者在 macOS、M 系列 Mac mini、特定 Node.js/PicGo/Chevereto 版本下的个人排障记录；当前输入未完整保留命令、JSON、API 地址和截图，本页未补写实现，也未开展外部官方文档核实。
-- 个人原始文章：**《chevereto+PicGo+Obsidian实现高效的图床图片上传及图片url获取》**，WordPress Post ID `8569`，原文 URL：`https://blog.tangwudi.com/technology/skill8569/`。本页依据原文对 Chevereto `route.api.php`/`$uploaded_id`、API Key、PicGo App、Chevereto 上传器和 Obsidian Image auto upload 的说明整理。
+- 个人原始文章：[《chevereto+PicGo+Obsidian实现高效的图床图片上传及图片url获取》](https://blog.tangwudi.com/technology/skill8569/)，WordPress Post ID `8569`。本页依据原文对 Chevereto `route.api.php`/`$uploaded_id`、API Key、PicGo App、Chevereto 上传器和 Obsidian Image auto upload 的说明整理。
 - 性质与范围：文章是作者在特定 Chevereto、PicGo App 和 Obsidian 版本下的实践；当前输入未保留完整配置/截图，本页未补写或外部核实当前插件行为。
 
 ## 相关知识

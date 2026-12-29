@@ -56,9 +56,9 @@ Post ID 5849 介绍用 Docker 部署 Pingvin Share 作为轻量级文件分享�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于go-file搭建支持用户认证的轻量级文件分享系统》**，WordPress Post ID `11092`，原文 URL：`https://blog.tangwudi.com/technology/docker11092/`。本页依据原文对 go-file 定位、Docker 部署、默认管理员/权限、文本/视频/图床、首页/自定义目录和功能缺口的说明整理。
+- 个人原始文章：[《使用docker基于go-file搭建支持用户认证的轻量级文件分享系统》](https://blog.tangwudi.com/technology/docker11092/)，WordPress Post ID `11092`。本页依据原文对 go-file 定位、Docker 部署、默认管理员/权限、文本/视频/图床、首页/自定义目录和功能缺口的说明整理。
 - 性质与范围：文章是作者在特定 Docker、反向代理、Cloudflare 和文件分享环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前项目功能。
-- 个人原始文章：**《使用docker基于pingvin-share部署轻量级文件共享平台》**，WordPress Post ID `5849`，原文 URL：`https://blog.tangwudi.com/technology/docker5849/`。本页依据原文对 Pingvin Share Docker/SQLite、初始化、通用/共享/SMTP/社交登录、文件夹分享、Reverse Share 和公网发布的说明整理。
+- 个人原始文章：[《使用docker基于pingvin-share部署轻量级文件共享平台》](https://blog.tangwudi.com/technology/docker5849/)，WordPress Post ID `5849`。本页依据原文对 Pingvin Share Docker/SQLite、初始化、通用/共享/SMTP/社交登录、文件夹分享、Reverse Share 和公网发布的说明整理。
 - 性质与范围：文章是作者在特定 Docker、Pingvin Share、SQLite 和网络环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前项目功能。
 
 ## 相关知识

@@ -74,7 +74,7 @@ Fake-IP 的价值在于把基于域名的分流信息提前到 DNS 阶段，解�
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 7.0.3 升级后联网请求失败：一次 SSRF 防护与 Fake-IP 冲突的排查》**，WordPress Post ID `14641`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14641/`。本页依据原文对问题现象、SSRF 防护、Fake-IP 机制、冲突本质、修复方案和网络复杂性的说明整理。
+- 个人原始文章：[《WordPress 7.0.3 升级后联网请求失败：一次 SSRF 防护与 Fake-IP 冲突的排查》](https://blog.tangwudi.com/technology/homedatacenter14641/)，WordPress Post ID `14641`。本页依据原文对问题现象、SSRF 防护、Fake-IP 机制、冲突本质、修复方案和网络复杂性的说明整理。
 - 性质与范围：文章是作者对具体故障的排查记录，包含 WordPress 版本、家庭网络和代理配置背景；输入中的代码片段不完整，本页未补写代码，也未查阅 WordPress 或代理软件官方文档核实现行行为，不构成通用安全配置建议。
 
 ## 相关知识

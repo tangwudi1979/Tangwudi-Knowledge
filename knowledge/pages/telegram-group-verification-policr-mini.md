@@ -56,7 +56,7 @@ Linux 下使用 Docker Compose 的 `docker-compose` 命令；macOS Docker Deskto
 
 ## 来源与依据
 
-- 个人原始文章：**《Policr Mini实战：构建安全高效的Telegram群验证系统》**，WordPress Post ID `12759`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12759/`。本页依据原文对 Group Help/Policr Mini 选择、BotFather、Docker Compose、PostgreSQL、Webhook/长轮询、本地 Bot API、Cloudflare Tunnel/WAF 和 macOS 差异的说明整理。
+- 个人原始文章：[《Policr Mini实战：构建安全高效的Telegram群验证系统》](https://blog.tangwudi.com/technology/homedatacenter12759/)，WordPress Post ID `12759`。本页依据原文对 Group Help/Policr Mini 选择、BotFather、Docker Compose、PostgreSQL、Webhook/长轮询、本地 Bot API、Cloudflare Tunnel/WAF 和 macOS 差异的说明整理。
 - 性质与范围：文章是作者在特定主机、Docker、Telegram 和网络环境下的实践记录；当前输入未保留完整配置、命令和截图，本页未补写，也未外部核实项目当前版本和平台条款。
 
 ## 相关知识

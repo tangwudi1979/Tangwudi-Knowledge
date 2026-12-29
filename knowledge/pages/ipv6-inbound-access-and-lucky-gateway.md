@@ -116,15 +116,15 @@ IPv4 通常分配单个公网地址，IPv6 则分配一个前缀（作者电信�
 
 ## 来源与依据
 
-- 个人原始文章：**《家庭宽带IPv6公网地址入向访问解决方案探讨》**，WordPress Post ID `11890`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11890/`。本页依据原文对双栈/6to4/DNS64+NAT64、路由器中心化/边缘化、Lucky、IPv6 防火墙、反代/TLS/WAF 和虚拟组网替代的说明整理。
+- 个人原始文章：[《家庭宽带IPv6公网地址入向访问解决方案探讨》](https://blog.tangwudi.com/technology/homedatacenter11890/)，WordPress Post ID `11890`。本页依据原文对双栈/6to4/DNS64+NAT64、路由器中心化/边缘化、Lucky、IPv6 防火墙、反代/TLS/WAF 和虚拟组网替代的说明整理。
 - 性质与范围：文章是作者在特定成都电信、爱快/华硕/OpenWrt、LXC 和家庭数据中心环境下的探讨；当前输入未保留完整配置/截图，本页未补写或外部核实当前运营商/设备能力。
-- 个人原始文章：**《使用docker基于lucky搭建简版公网IPv6访问入向网关》**，WordPress Post ID `11882`，原文 URL：`https://blog.tangwudi.com/technology/docker11882/`。本页依据原文对 Lucky Docker 部署、动态域名、Web/反向代理、重定向、文件/文本、端口转发、STUN、SSL 和安全管理边界说明整理。
+- 个人原始文章：[《使用docker基于lucky搭建简版公网IPv6访问入向网关》](https://blog.tangwudi.com/technology/docker11882/)，WordPress Post ID `11882`。本页依据原文对 Lucky Docker 部署、动态域名、Web/反向代理、重定向、文件/文本、端口转发、STUN、SSL 和安全管理边界说明整理。
 - 性质与范围：文章是作者在特定 IPv6 家宽、Docker/Lucky 和家庭数据中心环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前产品能力。
-- 个人原始文章：**《家庭数据中心IPv4/IPv6双栈网络架构及应用访问流程优化》**，WordPress Post ID `11772`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11772/`。本页依据原文对多线路分流、v4/v6 网关、IPv6 ACL、WAF、Nginx 主备、CDN 限频/封顶、Cloudflare 应急清洗和重拨换 IP 的说明整理。
+- 个人原始文章：[《家庭数据中心IPv4/IPv6双栈网络架构及应用访问流程优化》](https://blog.tangwudi.com/technology/homedatacenter11772/)，WordPress Post ID `11772`。本页依据原文对多线路分流、v4/v6 网关、IPv6 ACL、WAF、Nginx 主备、CDN 限频/封顶、Cloudflare 应急清洗和重拨换 IP 的说明整理。
 - 性质与范围：文章是作者在特定爱快/电信多拨、v4/v6 网关、长亭 WAF、Cloudflare/国内 CDN 和家庭数据中心环境下的架构实践；当前输入未保留完整拓扑/配置/截图，本页未补写或外部核实当前设备/套餐能力。
-- 个人原始文章：**《有公网IP的家庭宽带建站注意事项》**，WordPress Post ID `11503`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11503/`。本页依据原文可见部分对备案、HTTPS、Tunnel 优先和不备案边界说明整理；原文隐藏的告知函/聊天记录未补写。
+- 个人原始文章：[《有公网IP的家庭宽带建站注意事项》](https://blog.tangwudi.com/technology/homedatacenter11503/)，WordPress Post ID `11503`。本页依据原文可见部分对备案、HTTPS、Tunnel 优先和不备案边界说明整理；原文隐藏的告知函/聊天记录未补写。
 - 性质与范围：文章是作者在特定运营商/家庭宽带和 Cloudflare 环境下的经历；原文部分敏感内容已隐藏，本页未补写或外部核实当前监管政策。
-- 个人原始文章：**《爱快软路由系列 爱快IPv6功能配置教程》**，WordPress Post ID `11365`，原文 URL：`https://blog.tangwudi.com/technology/ikuai11365/`。本页依据原文对 IPv6 前缀/DHCPv6-PD、爱快外网/内网配置、DHCPv6 终端/ACL、动态域名和 IPv6 端口转发缺口的说明整理。
+- 个人原始文章：[《爱快软路由系列 爱快IPv6功能配置教程》](https://blog.tangwudi.com/technology/ikuai11365/)，WordPress Post ID `11365`。本页依据原文对 IPv6 前缀/DHCPv6-PD、爱快外网/内网配置、DHCPv6 终端/ACL、动态域名和 IPv6 端口转发缺口的说明整理。
 - 性质与范围：文章是作者在特定爱快/电信 IPv6 环境下的教程；当前输入未保留完整界面/配置，本页未补写或外部核实当前固件功能。
 
 ## 相关知识

@@ -38,7 +38,7 @@ Proxychains 支持三种三选一的链模式，配置时取消目标模式注�
 
 ## 来源与依据
 
-- 个人原始文章：**《强大的局部代理工具：proxychains(cli)》**，WordPress Post ID `331`，原文 URL：`https://blog.tangwudi.com/technology/skill331/`。本页依据原文对 Proxychains 的 TCP 重定向、支持协议、局部代理、虚拟组网/云服务器 Docker 拉取、严格/动态/随机代理链的说明整理。
+- 个人原始文章：[《强大的局部代理工具：proxychains(cli)》](https://blog.tangwudi.com/technology/skill331/)，WordPress Post ID `331`。本页依据原文对 Proxychains 的 TCP 重定向、支持协议、局部代理、虚拟组网/云服务器 Docker 拉取、严格/动态/随机代理链的说明整理。
 - 性质与范围：文章是作者在特定 Linux、Tailscale、家庭代理和云服务器环境下的实践；当前输入未保留完整命令、配置文件、代理地址和输出，本页未补写具体配置。
 
 ## 相关知识

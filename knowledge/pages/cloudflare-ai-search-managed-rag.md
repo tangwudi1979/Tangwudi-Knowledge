@@ -62,7 +62,7 @@ Cloudflare AI Search 把内容摄取、解析、分块、Embedding、关键词�
 
 ## 来源与依据
 
-- 个人原始文章：**《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》**，WordPress Post ID `14860`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14860/`。本页依据原文对 RAG 工作方式、AI Search 与 Vectorize 的区别、数据源和配置项、Search/Chat 测试及能力边界的说明整理。
+- 个人原始文章：[《Cloudflare AI Search 实战：从博客知识库搭建到实际应用》](https://blog.tangwudi.com/technology/homedatacenter14860/)，WordPress Post ID `14860`。本页依据原文对 RAG 工作方式、AI Search 与 Vectorize 的区别、数据源和配置项、Search/Chat 测试及能力边界的说明整理。
 - 性质与时效：RAG 工作方式部分来自原文的技术介绍；Cloudflare 产品结构、配置项和测试结果是作者当时的实践描述，本次没有查阅官方文档核实现行功能、限制或配额。输入中的界面截图与部分代码、URL 未包含在文本中，本页未据此补写具体配置值。
 
 ## 相关知识

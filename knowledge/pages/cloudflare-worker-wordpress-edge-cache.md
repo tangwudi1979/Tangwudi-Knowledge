@@ -51,7 +51,7 @@ KV 是 Cloudflare 的键值存储，适合保存 Worker 需要的轻量状态；
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(七) CF worker功能介绍及基于worker实现”乞丐版APO for WordPress”功能加速网站访问的实操、验证及相关技术原理研究》**，WordPress Post ID `12422`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12422/`。本页依据原文对 Worker/KV、流量序列、Edge Cache HTML、部署步骤、TTFB 验证、静态站点模板和额度限制的说明整理。
+- 个人原始文章：[《cloudflare教程(七) CF worker功能介绍及基于worker实现”乞丐版APO for WordPress”功能加速网站访问的实操、验证及相关技术原理研究》](https://blog.tangwudi.com/technology/homedatacenter12422/)，WordPress Post ID `12422`。本页依据原文对 Worker/KV、流量序列、Edge Cache HTML、部署步骤、TTFB 验证、静态站点模板和额度限制的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare Free、Worker/KV、WordPress 和插件版本下的实践；当前输入未保留完整脚本、规则和截图，本页未补写或外部核实当前产品支持状态。
 
 ## 相关知识

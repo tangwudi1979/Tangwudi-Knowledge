@@ -80,7 +80,7 @@ updated: 2026-12-23
 
 ## 来源与依据
 
-- 个人原始文章：**《使用Ollama自建嵌入模型 + Chatbox 知识库实战》**，WordPress Post ID `13590`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13590/`。本页依据原文对嵌入模型、云 API 与自建取舍、Ollama 模型选择、运行机制、Chatbox 知识库配置、LobeChat 对比和长中文文档兼容性问题的说明整理。
+- 个人原始文章：[《使用Ollama自建嵌入模型 + Chatbox 知识库实战》](https://blog.tangwudi.com/technology/homedatacenter13590/)，WordPress Post ID `13590`。本页依据原文对嵌入模型、云 API 与自建取舍、Ollama 模型选择、运行机制、Chatbox 知识库配置、LobeChat 对比和长中文文档兼容性问题的说明整理。
 - 性质与范围：文章是作者在 macOS、Ollama、Chatbox 和本地 Markdown 博客上的个人实践，不是 RAG 教材或产品评测；模型大小、硬件建议、token 数字、产品功能和解析器问题均具有版本与环境背景，本页未开展外部核实。
 
 ## 相关知识

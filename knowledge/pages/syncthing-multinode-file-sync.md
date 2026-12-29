@@ -55,7 +55,7 @@ Syncthing 默认使用公共发现服务器和中继服务器；在纯内网、�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用docker基于syncthing实现多点文件夹同步之详细教程》**，WordPress Post ID `11939`，原文 URL：`https://blog.tangwudi.com/technology/docker11939/`。本页依据原文对同步方案比较、Syncthing 原理、Docker 部署、权限、设备/文件夹配置、自建发现/中继和 Tailscale 的说明整理。
+- 个人原始文章：[《使用docker基于syncthing实现多点文件夹同步之详细教程》](https://blog.tangwudi.com/technology/docker11939/)，WordPress Post ID `11939`。本页依据原文对同步方案比较、Syncthing 原理、Docker 部署、权限、设备/文件夹配置、自建发现/中继和 Tailscale 的说明整理。
 - 性质与范围：文章是作者在特定 macOS/Linux、Docker、Syncthing 和腾讯云环境下的实践；当前输入未保留完整命令/配置/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

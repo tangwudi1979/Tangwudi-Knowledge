@@ -85,7 +85,7 @@ WordPress 出现数据库连接错误，可能来自两个层面：
 
 ## 来源与依据
 
-- 个人原始文章：**《为什么 WordPress 在入门级 VPS 上更容易出现”建立数据库连接时出错”？从数据库到架构的系统性分析》**，WordPress Post ID `13762`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13762/`。本页依据原文对错误分类、实际案例、Docker/裸机对比、VPS 资源波动、恢复方式和双活预防的论述整理。
+- 个人原始文章：[《为什么 WordPress 在入门级 VPS 上更容易出现”建立数据库连接时出错”？从数据库到架构的系统性分析》](https://blog.tangwudi.com/technology/homedatacenter13762/)，WordPress Post ID `13762`。本页依据原文对错误分类、实际案例、Docker/裸机对比、VPS 资源波动、恢复方式和双活预防的论述整理。
 - 性质与范围：原文是作者基于个人 Racknerd VPS、Mac mini 和双活博客运行经验形成的分析，未提供受控测试、I/O 指标或数据库日志；VPS 资源行为、Docker 存储和故障恢复具有环境与版本背景，本页未开展外部核实，不将个人归因写成通用诊断。
 
 ## 相关知识

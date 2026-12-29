@@ -75,7 +75,7 @@ updated: 2026-12-27
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 邮件机制探索：一次自嗨实验》**，WordPress Post ID `14059`，原文 URL：`https://blog.tangwudi.com/technology/skill14059/`。本页依据原文对 WordPress 默认邮件行为、事件耦合、同步副作用、多节点重复通知、节点常量、mu-plugin 拦截、验证和边界的说明整理。
+- 个人原始文章：[《WordPress 邮件机制探索：一次自嗨实验》](https://blog.tangwudi.com/technology/skill14059/)，WordPress Post ID `14059`。本页依据原文对 WordPress 默认邮件行为、事件耦合、同步副作用、多节点重复通知、节点常量、mu-plugin 拦截、验证和边界的说明整理。
 - 性质与范围：文章是作者针对个人多节点博客的运维实验，不是通用邮件架构或安全规范；原文具体代码在当前摄入输入中未完整保留，本页未补写实现，也未开展外部 WordPress 官方文档核实。
 
 ## 相关知识

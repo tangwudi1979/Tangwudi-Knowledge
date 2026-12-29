@@ -95,13 +95,13 @@ Post ID 11853 记录在 PVE 上安装官方 OpenWrt 23.05.2 的步骤。作者�
 
 ## 来源与依据
 
-- 个人原始文章：**《OpenWrt软路由系列 docker版openwrt最佳使用方式探讨》**，WordPress Post ID `11873`，原文 URL：`https://blog.tangwudi.com/technology/ikuai11873/`。本页依据原文对旁路由/单臂、Docker OpenWrt、浏览器/App/CLI 代理和原生部署稳定性的说明整理。
+- 个人原始文章：[《OpenWrt软路由系列 docker版openwrt最佳使用方式探讨》](https://blog.tangwudi.com/technology/ikuai11873/)，WordPress Post ID `11873`。本页依据原文对旁路由/单臂、Docker OpenWrt、浏览器/App/CLI 代理和原生部署稳定性的说明整理。
 - 性质与范围：文章是作者在特定家庭网络、Docker、OpenWrt 和代理工具环境下的经验；当前输入未保留完整配置/截图，本页未补写或外部核实当前工具兼容性。
-- 个人原始文章：**《软路由系列 爱快+openwrt最佳部署方案探讨(再见吧，旁路由)》**，WordPress Post ID `11859`，原文 URL：`https://blog.tangwudi.com/technology/ikuai11859/`。本页依据原文对多拨、爱快默认网关、OpenWrt 双网卡/代理节点、客户端网关选择和防火墙区域的说明整理。
+- 个人原始文章：[《软路由系列 爱快+openwrt最佳部署方案探讨(再见吧，旁路由)》](https://blog.tangwudi.com/technology/ikuai11859/)，WordPress Post ID `11859`。本页依据原文对多拨、爱快默认网关、OpenWrt 双网卡/代理节点、客户端网关选择和防火墙区域的说明整理。
 - 性质与范围：文章是作者在特定爱快/OpenWrt/PVE、多拨和家庭网络环境下的实践；当前输入未保留完整拓扑/配置/截图，本页未补写或外部核实当前设备能力。
-- 个人原始文章：**《OpenWrt软路由系列 必装软件3剑客：openclash+sftpserver+tailscale安装教程》**，WordPress Post ID `11855`，原文 URL：`https://blog.tangwudi.com/technology/ikuai11855/`。本页依据原文对 OpenClash/dnsmasq、openssh-sftp-server、Tailscale/exit node、tcpdump 和插件精简原则的说明整理。
+- 个人原始文章：[《OpenWrt软路由系列 必装软件3剑客：openclash+sftpserver+tailscale安装教程》](https://blog.tangwudi.com/technology/ikuai11855/)，WordPress Post ID `11855`。本页依据原文对 OpenClash/dnsmasq、openssh-sftp-server、Tailscale/exit node、tcpdump 和插件精简原则的说明整理。
 - 性质与范围：文章是作者在特定 OpenWrt 23.05.2、PVE 和软件包版本下的实践；当前输入未保留完整命令/版本/截图，本页未补写或外部核实当前插件维护状态。
-- 个人原始文章：**《OpenWrt软路由系列 PVE部署OpenWrt(23.05.2)详细教程》**，WordPress Post ID `11853`，原文 URL：`https://blog.tangwudi.com/technology/ikuai11853/`。本页依据原文对镜像下载/解压、PVE 磁盘导入、启动、root 密码、接口/网关配置、中文语言包和单/双网卡边界的说明整理。
+- 个人原始文章：[《OpenWrt软路由系列 PVE部署OpenWrt(23.05.2)详细教程》](https://blog.tangwudi.com/technology/ikuai11853/)，WordPress Post ID `11853`。本页依据原文对镜像下载/解压、PVE 磁盘导入、启动、root 密码、接口/网关配置、中文语言包和单/双网卡边界的说明整理。
 - 性质与范围：文章是作者在特定 PVE、OpenWrt 23.05.2 和家庭网络环境下的安装记录；当前输入未保留完整命令/截图，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

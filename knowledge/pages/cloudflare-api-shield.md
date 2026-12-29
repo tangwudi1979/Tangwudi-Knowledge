@@ -63,7 +63,7 @@ Cloudflare 提供三种添加方式：
 
 ## 来源与依据
 
-- 个人原始文章：**《“API Shield” 深度解析：构建更安全的 Cloudflare API 防护体系》**，WordPress Post ID `13215`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13215/`。本页依据原文对 API Shield 终结点、三种添加方式、手动/架构验证、失败设置、WordPress API 示例、验证、其他安全措施和 F5 对照的说明整理。
+- 个人原始文章：[《“API Shield” 深度解析：构建更安全的 Cloudflare API 防护体系》](https://blog.tangwudi.com/technology/homedatacenter13215/)，WordPress Post ID `13215`。本页依据原文对 API Shield 终结点、三种添加方式、手动/架构验证、失败设置、WordPress API 示例、验证、其他安全措施和 F5 对照的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 仪表盘、套餐和自建 Worker API 下的实践，不是 Cloudflare 官方文档或完整 API 安全规范；功能名称、Enterprise 限制、架构验证行为和 F5 方案均具有时间背景，当前输入未保留完整 YAML/命令/截图，本页未补写或开展外部核实。
 
 ## 相关知识

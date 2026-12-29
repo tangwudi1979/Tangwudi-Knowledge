@@ -69,11 +69,11 @@ Post ID 12037 记录作者第一次遭遇 DDoS：Cloudflare 在凌晨连续发�
 
 ## 来源与依据
 
-- 个人原始文章：**《压力测试成功完成！感谢兄弟的帮忙，已经可以了！》**，WordPress Post ID `12126`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12126/`。本页依据原文对持续攻击、CPU/流量/健康检查、长亭 WAF 白名单、负载均衡端口连接数限制和 Zevenet 统计的说明整理。
+- 个人原始文章：[《压力测试成功完成！感谢兄弟的帮忙，已经可以了！》](https://blog.tangwudi.com/technology/homedatacenter12126/)，WordPress Post ID `12126`。本页依据原文对持续攻击、CPU/流量/健康检查、长亭 WAF 白名单、负载均衡端口连接数限制和 Zevenet 统计的说明整理。
 - 性质与范围：文章是作者在特定家庭数据中心、Cloudflare、长亭 WAF、Zevenet 和 M1 Mac mini 环境下的攻击记录；当前输入未保留完整配置和图表，本页未补写或外部核实设备能力。
-- 个人原始文章：**《二次攻击！新形势下内部博客访问流程的优化》**，WordPress Post ID `12120`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12120/`。本页依据原文对第二次攻击规模、APO/Worker、主备切换、404/监控、Nginx 并发限制和 Zevenet 割接的说明整理。
+- 个人原始文章：[《二次攻击！新形势下内部博客访问流程的优化》](https://blog.tangwudi.com/technology/homedatacenter12120/)，WordPress Post ID `12120`。本页依据原文对第二次攻击规模、APO/Worker、主备切换、404/监控、Nginx 并发限制和 Zevenet 割接的说明整理。
 - 性质与范围：文章是作者在特定家庭数据中心、Cloudflare APO、长亭 WAF、nginxWebUI/Zevenet 和 WordPress 多节点环境下的攻击复盘；当前输入未保留完整配置和图表，本页未补写或外部核实当前产品能力。
-- 个人原始文章：**《惨遭破处！记博客第一次被DDOS攻击》**，WordPress Post ID `12037`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12037/`。本页依据原文对首次攻击时间、WAF 分类、分布式 POST、速率限制、Worker 额度、长亭白名单、Anycast 分流和本地追溯的说明整理。
+- 个人原始文章：[《惨遭破处！记博客第一次被DDOS攻击》](https://blog.tangwudi.com/technology/homedatacenter12037/)，WordPress Post ID `12037`。本页依据原文对首次攻击时间、WAF 分类、分布式 POST、速率限制、Worker 额度、长亭白名单、Anycast 分流和本地追溯的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare Free、Worker-KV、长亭 WAF、家庭数据中心和国内 CDN 经验下的攻击记录；当前输入未保留完整日志和截图，本页未补写或外部核实当前产品能力。
 
 ## 相关知识

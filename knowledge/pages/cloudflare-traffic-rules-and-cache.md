@@ -96,9 +96,9 @@ Post ID 12320 从整体上说明请求进入 Cloudflare 边缘后、发往源站
 
 ## 来源与依据
 
-- 个人原始文章：**《cloudflare教程(十)最终章 重定向功能介绍及多场景配置教程》**，WordPress Post ID `12522`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12522/`。本页依据原文对 301/302、页面规则、静态/动态重定向、批量列表、表达式字段/函数、两步跳转和 Worker/重写的说明整理。
-- 个人原始文章：**《cloudflare教程(六) CF Cache Rules(缓存规则)功能介绍及详细配置教程》**，WordPress Post ID `12361`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12361/`。本页依据原文对默认缓存、请求匹配/缓存资格、静态/WordPress 规则、TTL、辅助缓存选项和 `cf-cache-status` 验证的说明整理。
-- 个人原始文章：**《cloudflare教程(二) CF整体方案流量序列中各技术节点功能简介》**，WordPress Post ID `12320`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12320/`。本页依据原文对流量序列顺序、DDoS/URL 重写/页面规则/Origin Rules/Cache Rules/Configuration Rules/重定向/IP 访问/自动程序/WAF/标头修改/Access/Workers 路由的说明整理。
+- 个人原始文章：[《cloudflare教程(十)最终章 重定向功能介绍及多场景配置教程》](https://blog.tangwudi.com/technology/homedatacenter12522/)，WordPress Post ID `12522`。本页依据原文对 301/302、页面规则、静态/动态重定向、批量列表、表达式字段/函数、两步跳转和 Worker/重写的说明整理。
+- 个人原始文章：[《cloudflare教程(六) CF Cache Rules(缓存规则)功能介绍及详细配置教程》](https://blog.tangwudi.com/technology/homedatacenter12361/)，WordPress Post ID `12361`。本页依据原文对默认缓存、请求匹配/缓存资格、静态/WordPress 规则、TTL、辅助缓存选项和 `cf-cache-status` 验证的说明整理。
+- 个人原始文章：[《cloudflare教程(二) CF整体方案流量序列中各技术节点功能简介》](https://blog.tangwudi.com/technology/homedatacenter12320/)，WordPress Post ID `12320`。本页依据原文对流量序列顺序、DDoS/URL 重写/页面规则/Origin Rules/Cache Rules/Configuration Rules/重定向/IP 访问/自动程序/WAF/标头修改/Access/Workers 路由的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 套餐和配置下的教程；当前输入未保留完整规则表达式、截图和额度表，本页未补写或外部核实当前产品行为。
 
 ## 相关知识

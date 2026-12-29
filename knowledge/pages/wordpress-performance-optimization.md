@@ -98,10 +98,10 @@ Instant.page 的边界包括：会提前消耗带宽和缓存、可能触发不�
 
 ## 来源与依据
 
-- 个人原始文章：**《WordPress 性能优化：从请求处理到内容交付》**，WordPress Post ID `14844`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter14844/`。本页依据原文关于 OPcache、Redis 对象缓存、页面缓存、插件治理、静态资源外置、CDN、多活部署及优化取舍的论述整理。文中提及的其他文章和产品能力属于原文提供的线索，本页未另行引入或核实外部资料。
-- 个人原始文章：**《让 Cloudflare 与 WordPress 缓存联动：Super Page Cache 插件实战指南》**，WordPress Post ID `13602`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13602/`。本页依据原文对 APO、旧 Worker 方案、Super Page Cache、Cloudflare Cache Rule、自动清理、双层缓存和验证边界的说明整理。
-- 个人原始文章：**《WordPress多活架构(简版)在个人博客中的落地方案》**，WordPress Post ID `13504`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13504/`。本页仅保留其中与 APO、边缘 HTML 缓存和性能缓冲相关的背景；多节点架构演进由新页面承载。
-- 个人原始文章：**《WordPress 也能玩命令行：wp-cli 入门与实战》**，WordPress Post ID `13517`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13517/`。本页仅补充其中与全站静态导出相关的背景、插件条件、任务耗时不确定性和自动化等待问题；文章的命令行知识与部署细节由 WP-CLI 页面承载。
+- 个人原始文章：[《WordPress 性能优化：从请求处理到内容交付》](https://blog.tangwudi.com/technology/homedatacenter14844/)，WordPress Post ID `14844`。本页依据原文关于 OPcache、Redis 对象缓存、页面缓存、插件治理、静态资源外置、CDN、多活部署及优化取舍的论述整理。文中提及的其他文章和产品能力属于原文提供的线索，本页未另行引入或核实外部资料。
+- 个人原始文章：[《让 Cloudflare 与 WordPress 缓存联动：Super Page Cache 插件实战指南》](https://blog.tangwudi.com/technology/homedatacenter13602/)，WordPress Post ID `13602`。本页依据原文对 APO、旧 Worker 方案、Super Page Cache、Cloudflare Cache Rule、自动清理、双层缓存和验证边界的说明整理。
+- 个人原始文章：[《WordPress多活架构(简版)在个人博客中的落地方案》](https://blog.tangwudi.com/technology/homedatacenter13504/)，WordPress Post ID `13504`。本页仅保留其中与 APO、边缘 HTML 缓存和性能缓冲相关的背景；多节点架构演进由新页面承载。
+- 个人原始文章：[《WordPress 也能玩命令行：wp-cli 入门与实战》](https://blog.tangwudi.com/technology/homedatacenter13517/)，WordPress Post ID `13517`。本页仅补充其中与全站静态导出相关的背景、插件条件、任务耗时不确定性和自动化等待问题；文章的命令行知识与部署细节由 WP-CLI 页面承载。
 
 ## 相关知识
 

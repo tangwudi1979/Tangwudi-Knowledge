@@ -56,8 +56,8 @@ DERP 默认使用 TCP 443、STUN UDP 3478；可修改监听端口和 STUN 端口
 
 ## 来源与依据
 
-- 个人原始文章：**《虚拟组网技术的运用》**，WordPress Post ID `936`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter936/`。本页依据原文对家庭网络背景、虚拟组网原理、Tailscale 选择、内网穿透、源站、代理、NAS SMB 和跨设备传输的说明整理。
-- 个人原始文章：**《搭建tailscale DERP server(中继服务器)之傻瓜书》**，WordPress Post ID `743`，原文 URL：`https://blog.tangwudi.com/technology/skill743/`。本页依据原文对 Go/DERP 安装、域名与证书、443/非443、acme.sh fullchain、verify-clients、systemd、ACL Region ID、STUN/健康检查和家庭宽带映射的说明整理。
+- 个人原始文章：[《虚拟组网技术的运用》](https://blog.tangwudi.com/technology/homedatacenter936/)，WordPress Post ID `936`。本页依据原文对家庭网络背景、虚拟组网原理、Tailscale 选择、内网穿透、源站、代理、NAS SMB 和跨设备传输的说明整理。
+- 个人原始文章：[《搭建tailscale DERP server(中继服务器)之傻瓜书》](https://blog.tangwudi.com/technology/skill743/)，WordPress Post ID `743`。本页依据原文对 Go/DERP 安装、域名与证书、443/非443、acme.sh fullchain、verify-clients、systemd、ACL Region ID、STUN/健康检查和家庭宽带映射的说明整理。
 - 性质与范围：文章是作者在特定 Debian 11、Go、Tailscale、云主机/家庭宽带和证书环境下的实践；当前输入未保留完整命令、service/ACL 配置和输出，本页未补写或外部核实当前版本行为。
 
 ## 相关知识

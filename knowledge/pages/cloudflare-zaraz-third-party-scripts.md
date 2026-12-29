@@ -43,7 +43,7 @@ Zaraz 的适用边界是：它适合不直接影响页面核心内容渲染的�
 
 ## 来源与依据
 
-- 个人原始文章：**《优化网站加载速度：通过 Cloudflare Zaraz 实现第三方脚本的云端加载及管理》**，WordPress Post ID `13092`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter13092/`。本页依据原文对 TBT、Zaraz 模板/配置、Font Awesome/Umami/AdSense/GA4 迁移、缓存清理、性能结果和适用边界的说明整理。
+- 个人原始文章：[《优化网站加载速度：通过 Cloudflare Zaraz 实现第三方脚本的云端加载及管理》](https://blog.tangwudi.com/technology/homedatacenter13092/)，WordPress Post ID `13092`。本页依据原文对 TBT、Zaraz 模板/配置、Font Awesome/Umami/AdSense/GA4 迁移、缓存清理、性能结果和适用边界的说明整理。
 - 性质与范围：文章是作者在特定 WordPress 主题、Cloudflare Zaraz 配置和测速条件下的个人实践，不是 Zaraz 官方文档或性能基准；当前输入未保留完整界面和配置，本页未补写或开展外部核实。
 
 ## 相关知识

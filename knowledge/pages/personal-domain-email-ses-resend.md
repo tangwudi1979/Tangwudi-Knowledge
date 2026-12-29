@@ -80,11 +80,11 @@ Post ID 11562 介绍 Cloudflare 的“电子邮件路由”（Email Routing）�
 
 ## 来源与依据
 
-- 个人原始文章：**《使用Amazon SES代发邮件之详细教程》**，WordPress Post ID `12258`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12258/`。本页依据原文对 SES 初始化、邮箱/域名验证、DKIM/SPF/DMARC、MAIL FROM、SMTP 凭证、沙盒/生产访问和 SES/Resend 对比的说明整理。
+- 个人原始文章：[《使用Amazon SES代发邮件之详细教程》](https://blog.tangwudi.com/technology/homedatacenter12258/)，WordPress Post ID `12258`。本页依据原文对 SES 初始化、邮箱/域名验证、DKIM/SPF/DMARC、MAIL FROM、SMTP 凭证、沙盒/生产访问和 SES/Resend 对比的说明整理。
 - 性质与范围：文章是作者在特定 Amazon SES 账号、DNS 供应商和测试邮箱环境下的实践；当前输入未保留完整 DNS 记录、截图和邮件原文，本页未补写或外部核实当前 SES 政策。
-- 个人原始文章：**《使用cloudflare+resend+gmail打造免费的个人级企业邮箱》**，WordPress Post ID `12243`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter12243/`。本页依据原文对 Cloudflare 电子邮件路由、Resend 免费额度/域名验证/SMTP、Gmail 客户端、DKIM 分析和国内代发提示的说明整理。
+- 个人原始文章：[《使用cloudflare+resend+gmail打造免费的个人级企业邮箱》](https://blog.tangwudi.com/technology/homedatacenter12243/)，WordPress Post ID `12243`。本页依据原文对 Cloudflare 电子邮件路由、Resend 免费额度/域名验证/SMTP、Gmail 客户端、DKIM 分析和国内代发提示的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare、Resend、Gmail 和国内邮箱环境下的实践；当前输入未保留完整 DNS 记录、API Key 和截图，本页未补写或外部核实当前额度/政策。
-- 个人原始文章：**《使用cloudflare打造使用你自己域名后缀的邮箱小号》**，WordPress Post ID `11562`，原文 URL：`https://blog.tangwudi.com/technology/homedatacenter11562/`。本页依据原文对 Cloudflare 电子邮件路由、目标邮箱验证、MX/DMARC、路由规则、子域和 Gmail 代发边界的说明整理。
+- 个人原始文章：[《使用cloudflare打造使用你自己域名后缀的邮箱小号》](https://blog.tangwudi.com/technology/homedatacenter11562/)，WordPress Post ID `11562`。本页依据原文对 Cloudflare 电子邮件路由、目标邮箱验证、MX/DMARC、路由规则、子域和 Gmail 代发边界的说明整理。
 - 性质与范围：文章是作者在特定 Cloudflare 邮件路由、Gmail 和国内邮箱环境下的实践；当前输入未保留完整 DNS 记录/截图，本页未补写或外部核实当前界面/政策。
 
 ## 相关知识
