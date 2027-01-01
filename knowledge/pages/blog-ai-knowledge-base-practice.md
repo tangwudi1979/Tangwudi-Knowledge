@@ -1,7 +1,7 @@
 ---
 title: "博客知识库实践：AI Search 接入、索引维护与个人知识库决策"
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2027-01-01
 ---
 
 ## 核心说明
@@ -69,3 +69,4 @@ Cloudflare AI Search 吸引作者的地方，是用托管服务统一提供云�
 - [Cloudflare AI Search 与托管式 RAG：能力与边界](./cloudflare-ai-search-managed-rag.md)：该页说明 AI Search 的 RAG 流程、数据源与检索/生成能力；本页记录这些能力在具体博客知识库中的接入、维护、成本和决策。
 - [AI 知识库的对外供给：接口、Agent 接入与访问治理](./ai-knowledge-access-mcp-public-endpoints.md)：该页说明博客知识库通过 Public Endpoint、MCP 和 Search for Agents 对外供给时的接口差异、安全与成本边界。
 - [WordPress 性能优化：缓存复用与内容交付](./wordpress-performance-optimization.md)：该页记录作者博客的一写两读多节点架构及数据同步问题；本页说明同一架构如何促使作者选择共享托管知识索引，以避免再维护跨节点向量同步。
+- [LLM Wiki：设计原则、工程架构与知识摄入实践](./llm-wiki-design-and-practice.md)：该页以持久化、互相关联的知识页面组织博客知识；本页记录托管式 RAG 的检索、索引维护和公开服务取舍。两者都是让博客知识可供 AI 使用的方式，但知识载体、运行边界和维护对象不同。

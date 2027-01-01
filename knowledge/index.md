@@ -80,6 +80,7 @@ LLM Wiki 是一个以个人已有知识为锚点、持续积累和扩展的知�
 - [大语言模型如何生成语言：预测、训练、上下文与注意力](./pages/llm-language-generation.md)：从熟读类比、逐步预测、参数训练、上下文和注意力机制解释大语言模型的语言生成。
 - [个人数字人格与 AI 可理解的个人博客](./pages/personal-digital-persona-and-ai-readable-blog.md)：从 SEO 到 GEO、平台碎片化、个人博客载体、JSON-LD/作者实体、AI 画像观察与数字孪生边界。
 - [个人知识工程：从认知结构到可维护的知识网络](./pages/personal-knowledge-engineering.md)：认知结构、外部化方法、实体/属性/关系、知识图谱及 AI 时代的知识组织者角色。
+- [LLM Wiki：设计原则、工程架构与知识摄入实践](./pages/llm-wiki-design-and-practice.md)：从实体抽取困境转向知识页面语义层，说明 LLM Wiki 的组成、规则与工程机制、第一阶段摄入实践、模型偏差及传统博客演进边界。
 - [Cloudflare Precursor 与 AI Agent 时代的 Bot 防护](./pages/cloudflare-precursor-bot-protection.md)：JavaScript Detection、浏览器自动化与 AI Agent、Precursor 持续风险评估及两种安全策略模式。
 - [WordPress SSRF 防护与 Fake-IP 冲突：一次联网请求失败排查](./pages/wordpress-ssrf-and-fake-ip.md)：WordPress 7.0.3 SSRF 防护、透明代理 Fake-IP、冲突根因、修复方案与安全边界。
 - [语义向量与相似度：AI 如何比较文本内容](./pages/semantic-vectors-and-similarity.md)：从词到文章/主题的向量生成、位置/长度/方向、归一化、余弦相似度及其作为语义投影的边界。

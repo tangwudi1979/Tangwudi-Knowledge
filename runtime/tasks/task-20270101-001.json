@@ -1,0 +1,115 @@
+{
+  "task_id": "task-20270101-001",
+  "task_type": "ingest",
+  "created_at": "2027-01-01T10:23:22+08:00",
+  "updated_at": "2027-01-01T10:27:50+08:00",
+  "status": "completed",
+  "goal": "正式摄入 WordPress Post ID 14906《个人知识工程（三）：从博客文章到 LLM Wiki 的设计与实践》",
+  "input": {
+    "post_id": "14906",
+    "source_file": "sources/blog/json/summary-source.json",
+    "summary_file": "sources/blog/json/summary-index.json",
+    "title": "个人知识工程（三）：从博客文章到 LLM Wiki 的设计与实践",
+    "url": "/technology/homedatacenter14906/",
+    "source_version": "v1"
+  },
+  "planned_changes": [
+    "读取原文与摘要，识别 LLM Wiki 设计原则、工程架构、摄入实践和适用边界",
+    "检索并读取相关已有知识页面，确定复用、更新与新建方案",
+    "按知识组织原则创建或更新页面，维护来源与内部链接",
+    "检查索引、知识地图、质量与运行状态"
+  ],
+  "result": {
+    "knowledge_contributions": [
+      "直接实体抽取在实体/概念边界、知识价值和别名粒度上的困难，以及知识页面作为语义中间层的必要性",
+      "LLM Wiki 的原始资料、知识页面、规则体系及 Ingest、Query、Lint/Maintenance 工作流",
+      "知识来源原则、Knowledge over Documents、增量演化和知识页面组织边界",
+      "规则分层、Query 只读边界、任务状态、备份、锁、哈希、事务和版本保护等工程机制",
+      "作者第一阶段 264 篇文章、159 个页面、12 个方向、405 条内部链接的实践记录及三项初步查询验证",
+      "模型推断混入、经验泛化、知识关联与主题归属混淆，以及规则必须明确判断边界的经验",
+      "面向读者的轻量级知识索引与面向 AI 的 LLM Wiki 作为传统博客两种演进方向"
+    ],
+    "created_files": [
+      "knowledge/pages/llm-wiki-design-and-practice.md"
+    ],
+    "updated_files": [
+      "knowledge/pages/personal-knowledge-engineering.md",
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/pages/blog-ai-knowledge-base-practice.md",
+      "knowledge/index.md",
+      "knowledge/knowledge-map.md"
+    ],
+    "supplemented_pages": [
+      "knowledge/pages/personal-knowledge-engineering.md",
+      "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "knowledge/pages/blog-ai-knowledge-base-practice.md"
+    ],
+    "page_organization": "新建独立页面承载 LLM Wiki 设计、工程架构与知识摄入实践；在个人知识工程、轻量级知识索引和博客 AI 知识库页面增加双向关联，不把有关联但不同主题的内容强行合并。",
+    "internal_relations": [
+      "个人知识工程 ↔ LLM Wiki：前两篇讨论认知结构与 Entity/Relation/Evidence，第三篇转向知识页面语义层和工程实践",
+      "轻量级知识索引 ↔ LLM Wiki：分别面向人类读者的内容发现和面向 AI 的知识页面重组",
+      "博客 AI Search/RAG ↔ LLM Wiki：分别是托管式检索索引与持久化知识页面体系，知识载体和维护边界不同"
+    ],
+    "index_updated": true,
+    "knowledge_map_updated": true,
+    "knowledge_map_update_reason": "新页面扩展个人知识工程与语义组织方向，补充 LLM Wiki 与轻量索引、AI Search/RAG 的跨领域关系，并更新全局文章/页面计数及实体关系探索线索；保留已有未提交的 6.1 内容与格式。",
+    "checks": {
+      "page_exists": true,
+      "required_sections": true,
+      "source_trace": true,
+      "internal_links_valid": true,
+      "page_count_161": true,
+      "map_count_266_161": true,
+      "index_and_map_cover_all_pages": true,
+      "manual_6_1_preserved": true,
+      "git_diff_check": true
+    },
+    "input_record_sha256": "4bccf7800423bda4f004791a0d33d85ebd0c2e371555eb69abb2c9f9ac022332",
+    "knowledge_file_sha256": {
+      "knowledge/pages/llm-wiki-design-and-practice.md": "d408132f2f7499a71f6e8c9e9a50aeb38013f33f662af20da66d70cd05dba66d",
+      "knowledge/pages/personal-knowledge-engineering.md": "fa2d841f1aef10e31e88e57fe80120753d6613fb0c15903b6d0d442707654fa2",
+      "knowledge/pages/lightweight-blog-knowledge-index.md": "83b98e7c1e19e482fa4e1aa1478aa2e49b16b5f3d31c9800d5625d70d5089709",
+      "knowledge/pages/blog-ai-knowledge-base-practice.md": "494e6490659665245c3c0e0e2ab08658dc582ce8545c685a6360e99782bd114f",
+      "knowledge/index.md": "cc792d8f2f8363e24e701d5ceac56e05641f627973bd2c2e84bd55a4ab5602ad",
+      "knowledge/knowledge-map.md": "23cb43e2f27c5aabe0e6d515ab12b901ec971f23d0753eafae61fed5a2c6742e"
+    },
+    "external_sources_introduced": [],
+    "quality_self_check": {
+      "source_fidelity": "已核对原文对实体抽取问题、LLM Wiki 组成、落地条件、知识来源与页面组织、规则和工程机制、第一阶段实践、问题调整和博客演进的说明；264/159/12/405 与三项查询验证均保留为作者特定实践记录。",
+      "source_and_inference": "将 Karpathy 提出时间、LLM Wiki 组成和实践结果均按文章介绍或作者记录表述；未把三次查询验证扩写为全面能力结论，也未补写清洗输入中缺失的图片、代码或外部链接。",
+      "knowledge_organization": "新建独立 LLM Wiki 页面，与个人知识工程、轻量级知识索引和博客 AI 知识库页面建立有明确理由的双向关联；保留相关页面原有内容，未机械合并主题。",
+      "engineering_integrity": "已检查页面结构、绝对来源 URL、内部链接、索引覆盖、知识地图增量、备份、任务状态和独占锁流程，并通过 git diff --check。"
+    },
+    "limitations": [
+      "原文是作者第一阶段设计记录，不是受控实验；查询验证仅覆盖三个具体问题。",
+      "清洗后的输入未完整保留图片、代码、界面和部分链接，本页未重建这些内容。"
+    ]
+  },
+  "backups": [
+    {
+      "original": "knowledge/pages/personal-knowledge-engineering.md",
+      "backup": "runtime/tasks/task-20270101-001/backups/personal-knowledge-engineering.md",
+      "sha256": "c2b41bb8a47f2db63cba61e25c46c8a498d492c6f2fdb2f5cc7d93a2b5736305"
+    },
+    {
+      "original": "knowledge/pages/lightweight-blog-knowledge-index.md",
+      "backup": "runtime/tasks/task-20270101-001/backups/lightweight-blog-knowledge-index.md",
+      "sha256": "00a7b1fd6af4a7ae7a4b696e7427e23defa08af0427e05e8c1926ebe5c091028"
+    },
+    {
+      "original": "knowledge/pages/blog-ai-knowledge-base-practice.md",
+      "backup": "runtime/tasks/task-20270101-001/backups/blog-ai-knowledge-base-practice.md",
+      "sha256": "daee8b18f771e7d91f48a898abe3fdf1c8a619bf15f2f30767e18a1ff23a567d"
+    },
+    {
+      "original": "knowledge/index.md",
+      "backup": "runtime/tasks/task-20270101-001/backups/index.md",
+      "sha256": "8f10e896219960f3a416b8b102fc223599e2c945b01cf48296179cf6e7f4b337"
+    },
+    {
+      "original": "knowledge/knowledge-map.md",
+      "backup": "runtime/tasks/task-20270101-001/backups/knowledge-map.md",
+      "sha256": "836988e4bfaa9d8d5c28ea1c78447ad8f1e58b9b22a68ee9587945ad5aa85b37"
+    }
+  ]
+}
