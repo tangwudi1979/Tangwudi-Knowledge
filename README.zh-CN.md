@@ -64,4 +64,4 @@ Tangwudi-Knowledge/
 
 ## 6. 相关资料
 
-- **项目构建与实践介绍**：[待补充文章标题](待发布后填写博客文章链接)
+- **项目构建与实践介绍**：[个人知识工程（三）：从博客文章到 LLM Wiki 的设计与实践](https://blog.tangwudi.com/technology/homedatacenter14906/)

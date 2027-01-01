@@ -64,4 +64,4 @@ If you want to explore the knowledge already organized in this Wiki, the followi
 
 ## 6. Related Resources
 
-- **Project Development and Implementation**: [Article title to be added](Blog article URL to be added after publication)
+- **Project Development and Implementation**: [Personal Knowledge Engineering (Part 3): From Blog Posts to an LLM Wiki — Design and Practice](https://blog.tangwudi.com/en/technology/homedatacenter14906/)
